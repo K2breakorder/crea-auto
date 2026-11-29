@@ -74,7 +74,7 @@ channels:
 autodm:            # Instagramのコメントにキーワードがあれば、DMを送る（上のルールから順に判定。英字の大文字・小文字・全角は区別しない）
   enabled: true
   rules:
-    - {keywords: ["ホットペッパー", "HPB"], dm: hotpepper}   # ホットペッパーの予約ページ
+    - {keywords: ["ホットペッパー", "HPB"], dm: hotpepper}   # 予約案内（LINEの窓口つき）
     - {keywords: ["相談"], dm: line}                          # LINEのご相談窓口
   own_username: crea_mishima
   public_reply: "コメントありがとうございます！DMをお送りしましたのでご確認ください😊"
