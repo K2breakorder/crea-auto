@@ -1,5 +1,7 @@
 """Instagramのコメント自動DM
-投稿に「相談」などのキーワードをコメントしてくれた方へ、LINEのご相談窓口をDMで送る。
+投稿にキーワードをコメントしてくれた方へDMを送る（config.yaml の autodm.rules）
+- 「ホットペッパー」「HPB」→ ホットペッパーの予約ページ
+- 「相談」→ LINEのご相談窓口
 - 30分ごとの予約投稿の実行（crea.publish）の最後に呼ばれる
 - 1つのコメントに送るのは1回だけ（data/autodm.json に記録）
 - Instagramの決まりで、コメントへのDM返信はコメントから7日以内・1回まで
@@ -36,6 +38,36 @@ def dm_text(cfg):
     )
 
 
+def hpb_text(cfg):
+    c = cfg["clinic"]
+    return (
+        "コメントありがとうございます。Creaです😊\n\n"
+        "「行ってみようかな」と思ってくださったこと、とても嬉しいです。\n"
+        "ホットペッパービューティーのページはこちらです。空いている日時を見て、そのままネット予約できます。\n"
+        f"{c['hotpepper']}\n\n"
+        "メニュー選びに迷ったら、LINEで今の状態を送ってください。一緒に選びます。\n"
+        f"{c['line_url']}\n\n"
+        "Crea athlete & beauty care（JR三島駅南口 徒歩3分／完全予約制・1対1）"
+    )
+
+
+DM_TEXTS = {"line": dm_text, "hotpepper": hpb_text}
+
+
+def _norm(t):
+    """全角英字を半角にして小文字に（「ＨＰＢ」「hpb」も拾う）"""
+    import unicodedata
+    return unicodedata.normalize("NFKC", t or "").lower()
+
+
+def rules_of(a):
+    """config の autodm.rules（上から順に判定）。無ければ従来の keywords → LINE"""
+    rules = a.get("rules")
+    if rules:
+        return [(r["keywords"], r.get("dm", "line")) for r in rules]
+    return [(a.get("keywords", ["相談"]), "line")]
+
+
 def run():
     cfg = config()
     a = cfg.get("autodm") or {}
@@ -47,11 +79,12 @@ def run():
         return []
     iid = ig_user_id(tok)
     base = f"https://{IG_HOST}/{IG_VER}"
-    words = a.get("keywords", ["相談"])
+    rules = rules_of(a)
     me = (a.get("own_username") or "crea_mishima").lower()
-    text = dm_text(cfg)
-    if compliance.check(text, "instagram"):
-        return ["自動DMの文面にNG表現があるため停止しました"]
+    texts = {k: f(cfg) for k, f in DM_TEXTS.items()}
+    for k, t in texts.items():
+        if compliance.check(t, "instagram"):
+            return [f"自動DMの文面（{k}）にNG表現があるため停止しました"]
 
     st = _load()
     done = st.setdefault("replied", {})
@@ -71,8 +104,11 @@ def run():
             ts = dt.datetime.fromisoformat(c["timestamp"].replace("+0000", "+00:00"))
             if ts < since:
                 continue
-            if not any(w in (c.get("text") or "") for w in words):
+            body = _norm(c.get("text"))
+            kind = next((d for ws, d in rules if any(_norm(w) in body for w in ws)), None)
+            if not kind:
                 continue
+            text = texts.get(kind, texts["line"])
             ok, err = False, ""
             for url in (f"{base}/{iid}/messages", f"{base}/me/messages"):
                 r = requests.post(url, timeout=T, params={"access_token": tok}, json={
@@ -81,7 +117,7 @@ def run():
                     ok = True
                     break
                 err = r.text[:300]
-            rec = {"at": now().isoformat(), "user": c.get("username"), "media": m["id"], "dm": ok}
+            rec = {"at": now().isoformat(), "user": c.get("username"), "media": m["id"], "dm": ok, "kind": kind}
             if ok:
                 sent += 1
                 # コメント欄にも一言返す（失敗しても気にしない）

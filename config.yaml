@@ -71,9 +71,11 @@ channels:
     slot: {day: thu, time: "12:00"}
 
 # 安全装置
-autodm:            # Instagramのコメントにキーワードがあれば、LINEのご相談窓口をDMで送る
+autodm:            # Instagramのコメントにキーワードがあれば、DMを送る（上のルールから順に判定。英字の大文字・小文字・全角は区別しない）
   enabled: true
-  keywords: ["相談"]
+  rules:
+    - {keywords: ["ホットペッパー", "HPB"], dm: hotpepper}   # ホットペッパーの予約ページ
+    - {keywords: ["相談"], dm: line}                          # LINEのご相談窓口
   own_username: crea_mishima
   public_reply: "コメントありがとうございます！DMをお送りしましたのでご確認ください😊"
 safety:
