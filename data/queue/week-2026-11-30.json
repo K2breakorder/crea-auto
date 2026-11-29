@@ -14,8 +14,19 @@
       "channel": "instagram",
       "scheduled_at": "2026-11-29T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "image": "instagram-1130-900-2026.jpg"
+      "status": "posted",
+      "image": "instagram-1130-900-2026.jpg",
+      "posted_at": "2026-11-29T09:01:04.292938+09:00",
+      "result": {
+        "media_id": "17927692998443077"
+      },
+      "gbp_mirror": {
+        "status": "posted",
+        "posted_at": "2026-11-29T09:01:04.292917+09:00",
+        "result": {
+          "post_name": "accounts/118437616474757454249/locations/10811346000007817870/localPosts/4170613070780106154"
+        }
+      }
     },
     {
       "id": "threads-1130-x630",
