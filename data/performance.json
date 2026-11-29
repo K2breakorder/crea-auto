@@ -180,10 +180,10 @@
       "topic": "ゆらぎ肌×表情のこわばり",
       "first_line": "肌がくすんで見える日は、顔のこわばりが関係しているかも？",
       "metrics": {
-        "likes": 2,
+        "likes": 3,
         "comments": 0
       },
-      "score": 2.0
+      "score": 3.0
     },
     {
       "id": "threads-1119-830",
@@ -217,10 +217,10 @@
       "topic": "3連休前に、どこに相談すればいいか分からない不調へ",
       "first_line": "「どこに相談すればいいか分からない」そんな不調、ありませんか？",
       "metrics": {
-        "likes": 0,
+        "likes": 2,
         "comments": 0
       },
-      "score": 0.0
+      "score": 2.0
     },
     {
       "id": "threads-1121-830",
@@ -241,12 +241,602 @@
       "topic": "連休の夜のひとこと・口コミのお願い",
       "first_line": "日曜の夜。雨と寒暖差の一週間、体はがんばっていたかもしれません。",
       "metrics": {
+        "views": 5,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1123-830",
+      "channel": "threads",
+      "topic": "三島フードフェスの日の首元・足首",
+      "first_line": "今日は三島フードフェスティバル（10時〜15時）。食べ歩きで長く歩く方も多そうですね。",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "instagram-1123-900",
+      "channel": "instagram",
+      "topic": "三島フードフェスの日の歩き疲れ対策（足首・ふくらはぎ）",
+      "first_line": "歩く日は、足首から冷えていませんか？",
+      "metrics": {
+        "likes": 1,
+        "comments": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1124-830",
+      "channel": "threads",
+      "topic": "お腹の冷えと肩こりのつながり",
+      "first_line": "三島で肩こりが気になる方、お腹まわりは冷えていませんか？",
+      "metrics": {
         "views": 1,
         "likes": 1,
         "replies": 0,
         "reposts": 0
       },
       "score": 1.0
+    },
+    {
+      "id": "instagram-1124-900",
+      "channel": "instagram",
+      "topic": "暖房の乾燥と表情のこわばり／どこに相談すればいいか分からない不調／口コミのお願い",
+      "first_line": "夕方、顔がこわばっていませんか？",
+      "metrics": {
+        "likes": 2,
+        "comments": 0
+      },
+      "score": 2.0
+    },
+    {
+      "id": "threads-1125-830",
+      "channel": "threads",
+      "topic": "歩いた日の脚と腰・足首の1分ケア",
+      "first_line": "歩いた日の夜、ふくらはぎや腰が重くなる方は多い時期です。足首が冷えると脚の巡りが滞りやすく、腰まわりもこわばりやすいと言",
+      "metrics": {
+        "views": 1,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "instagram-1125-900",
+      "channel": "instagram",
+      "topic": "肩こりとお腹の冷え：どこをなぜどう見るか（両方の国家資格）",
+      "first_line": "肩こりなのに、お腹が冷えていませんか？",
+      "metrics": {
+        "likes": 3,
+        "comments": 0
+      },
+      "score": 3.0
+    },
+    {
+      "id": "threads-1126-830",
+      "channel": "threads",
+      "topic": "暖房の乾燥と表情のこわばり",
+      "first_line": "暖房の乾燥が始まると、頬や口まわりがこわばって、気づけば眉間にシワ…ということはありませんか？",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1126-x1030",
+      "channel": "threads",
+      "topic": "顔の力みと首肩のつながり",
+      "first_line": "気づくと、奥歯をぐっと噛んでる。",
+      "metrics": {
+        "views": 7,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1126-x1230",
+      "channel": "threads",
+      "topic": "昼休みの肩と首のゆるめ方",
+      "first_line": "午後になると、肩が上がったまま戻らない。",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1126-x1430",
+      "channel": "threads",
+      "topic": "保湿してもつっぱる理由のQ&A",
+      "first_line": "Q.「ちゃんと保湿しているのに、頬のつっぱりが続きます」",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1126-x1630",
+      "channel": "threads",
+      "topic": "結露にたとえた冷えと肌",
+      "first_line": "顔だけ丁寧にケアしているのに、なんだかすっきりしない。",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1126-x1830",
+      "channel": "threads",
+      "topic": "帰り道の疲れへの共感と口コミのお願い",
+      "first_line": "今日も「おつかれさま」と言われないまま、帰り道。",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1126-x2030",
+      "channel": "threads",
+      "topic": "「年齢のせい」の思い込みを静かに崩す",
+      "first_line": "「もう年だから、乾燥もこわばりも仕方ない」",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1126-x2230",
+      "channel": "threads",
+      "topic": "寝る前の呼吸ストレッチ",
+      "first_line": "寝る前なのに、まだ肩に力が入っている気がする。",
+      "metrics": {
+        "views": 8,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1126-x030",
+      "channel": "threads",
+      "topic": "明日のテーマ予告",
+      "first_line": "どこに相談したらいいのか分からないまま、過ごしている不調はありませんか？",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1127-x630",
+      "channel": "threads",
+      "topic": "朝のひとこと：起きても重いからだ",
+      "first_line": "目は覚めたのに、からだがまだ起きてくれない。",
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1127-830",
+      "channel": "threads",
+      "topic": "どこに相談すればいいか分からない不調",
+      "first_line": "「どこに相談すればいいか分からない不調」ってありませんか。",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1127-x1030",
+      "channel": "threads",
+      "topic": "気づき：痛む場所と負担のかかる場所は同じとは限らない",
+      "first_line": "「どこに相談すればいいか分からない」まま、ひとりで我慢してきませんでしたか。",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1127-x1230",
+      "channel": "threads",
+      "topic": "昼休みのセルフケア：座ったままの足首まわし",
+      "first_line": "「午後もこの肩の重さ、続くのかな…」",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1127-x1430",
+      "channel": "threads",
+      "topic": "Q&A：異常なしと言われたのにつらいのはなぜ？",
+      "first_line": "Q. 病院で「異常なし」と言われたのに、つらいのはなぜ？",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1127-x1630",
+      "channel": "threads",
+      "topic": "たとえ話：立て付けの悪いドアと土台",
+      "first_line": "「ちゃんとケアしているのに、また戻る…」",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1127-x1830",
+      "channel": "threads",
+      "topic": "夕方の共感：帰り道のどっと疲れ",
+      "first_line": "今日も一日、ちゃんとやりきったのに、帰り道でどっと疲れが出る。",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1127-x2030",
+      "channel": "threads",
+      "topic": "思い込み：年齢のせい、我慢するしかない",
+      "first_line": "「この年だから、仕方ないよね」",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1127-x2230",
+      "channel": "threads",
+      "topic": "寝る前の呼吸：お腹に手を当てて",
+      "first_line": "「今日も一日おつかれさま」って、誰も言ってくれなかったな。",
+      "metrics": {
+        "views": 12,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1127-x030",
+      "channel": "threads",
+      "topic": "しめくくり：明日の菊まつりと足元の予告",
+      "first_line": "歩いたあとのふくらはぎや腰が重い。でも、楽しみは我慢したくない。",
+      "metrics": {
+        "views": 5,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1128-x630",
+      "channel": "threads",
+      "topic": "朝の足先の冷え",
+      "first_line": "ちゃんと寝たのに、足先が冷たいまま起きた朝。",
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1128-830",
+      "channel": "threads",
+      "topic": "菊まつりの歩き疲れと口コミのお願い",
+      "first_line": "楽寿園の菊まつりは11/30まで。ゆっくり歩いて楽しむ週末前、足元は冷えていませんか？",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1128-x1030",
+      "channel": "threads",
+      "topic": "ふくらはぎと足元の冷え",
+      "first_line": "ちょっと歩いただけなのに、脚が重い。",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1128-x1230",
+      "channel": "threads",
+      "topic": "座ったままできる足元ケア",
+      "first_line": "午後の仕事の前に、もう脚がだるい。",
+      "metrics": {
+        "views": 6,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1128-x1430",
+      "channel": "threads",
+      "topic": "足の冷えと腰の重さの関係",
+      "first_line": "Q. 足が冷えると、腰まで重くなるのはなぜ？",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1128-x1630",
+      "channel": "threads",
+      "topic": "めぐりをホースにたとえる",
+      "first_line": "靴下を重ねても、足先だけ冷たいまま。",
+      "metrics": {
+        "views": 5,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1128-x1830",
+      "channel": "threads",
+      "topic": "夕方の帰り道への共感",
+      "first_line": "今日も一日、動きっぱなし。帰り道、足が重くて歩幅が小さくなる。",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1128-x2030",
+      "channel": "threads",
+      "topic": "「年齢のせい」という思い込み",
+      "first_line": "「もう年だから、脚が重いのは仕方ない」",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1128-x2230",
+      "channel": "threads",
+      "topic": "寝る前の足首と呼吸",
+      "first_line": "布団に入っても、脚が重くて落ち着かない夜。",
+      "metrics": {
+        "views": 11,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1128-x030",
+      "channel": "threads",
+      "topic": "明日のテーマ予告（帰宅後のお風呂）",
+      "first_line": "今日も一日おつかれさまでした。",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1129-x630",
+      "channel": "threads",
+      "topic": "朝のひとこと",
+      "first_line": "起きた瞬間から、ふくらはぎが重い…。",
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1129-830",
+      "channel": "threads",
+      "topic": "特別公開の日の歩き疲れと入浴",
+      "first_line": "今日は旧小松宮別邸などの特別公開日。歩いて、立って、写真を撮って…夕方にはふくらはぎも肩も重くなりがちです。",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1129-x1030",
+      "channel": "threads",
+      "topic": "動かない疲れへの気づき",
+      "first_line": "ずっと歩いたわけじゃないのに、夕方になるとどっと疲れる。",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1129-x1230",
+      "channel": "threads",
+      "topic": "座ったままできる足と肩のケア",
+      "first_line": "午後になると、靴がきつい。足が重い。",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1129-x1430",
+      "channel": "threads",
+      "topic": "お風呂に入っても重さが残る理由のQ&A",
+      "first_line": "Q. お風呂に入っているのに、重さが何日も残るのはなぜ？",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1129-x1630",
+      "channel": "threads",
+      "topic": "ふくらはぎはポンプのたとえ",
+      "first_line": "夕方になると足が重いの、なんでだろう。",
+      "metrics": {
+        "views": 12,
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 2.1
+    },
+    {
+      "id": "threads-1129-x1830",
+      "channel": "threads",
+      "topic": "帰り道の共感と口コミのお願い",
+      "first_line": "今日もよく動いたな。帰り道、足が重くて一歩が遠い。",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1129-x2030",
+      "channel": "threads",
+      "topic": "「年齢のせい」の思い込み",
+      "first_line": "「この疲れは、もう年齢のせい」",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1129-x2230",
+      "channel": "threads",
+      "topic": "寝る前の呼吸と足首ぷらぷら",
+      "first_line": "布団に入っても、足も肩もまだ重い…そんな夜に、1分だけ。",
+      "metrics": {
+        "views": 6,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1129-x030",
+      "channel": "threads",
+      "topic": "明日の予告とコメント誘導",
+      "first_line": "ちゃんと寝たのに、朝から体が重い。そんな日、ありませんか？",
+      "metrics": {
+        "views": 7,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "instagram-1130-900",
+      "channel": "instagram",
+      "topic": "眠りの浅さと朝晩の冷え",
+      "first_line": "ちゃんと寝たはずなのに、朝から体が重い。",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      },
+      "score": 0.0
     }
   ]
 }
