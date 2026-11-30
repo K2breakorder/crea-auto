@@ -266,8 +266,12 @@
       "channel": "threads",
       "scheduled_at": "2026-12-01T08:30:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "extras": 9
+      "status": "posted",
+      "extras": 9,
+      "posted_at": "2026-12-01T08:31:26.379770+09:00",
+      "result": {
+        "media_id": "18122228827785643"
+      }
     },
     {
       "id": "instagram-1202-900",
