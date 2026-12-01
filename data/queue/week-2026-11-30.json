@@ -462,8 +462,12 @@
       "channel": "threads",
       "scheduled_at": "2026-12-02T08:30:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "extras": 9
+      "status": "posted",
+      "extras": 9,
+      "posted_at": "2026-12-02T08:31:31.865761+09:00",
+      "result": {
+        "media_id": "17914643724309152"
+      }
     },
     {
       "id": "threads-1202-x1030",
