@@ -284,8 +284,19 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-01T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "image": "instagram-1202-900-2026.jpg"
+      "status": "posted",
+      "image": "instagram-1202-900-2026.jpg",
+      "posted_at": "2026-12-01T09:01:06.542929+09:00",
+      "result": {
+        "media_id": "17918928819514915"
+      },
+      "gbp_mirror": {
+        "status": "posted",
+        "posted_at": "2026-12-01T09:01:06.542912+09:00",
+        "result": {
+          "post_name": "accounts/118437616474757454249/locations/10811346000007817870/localPosts/3043601123387251010"
+        }
+      }
     },
     {
       "id": "gbp-1201-1000",
