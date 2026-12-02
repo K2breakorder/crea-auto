@@ -632,7 +632,11 @@
       "channel": "ameblo",
       "scheduled_at": "2026-12-03T08:05:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-12-03T08:30:44.582647+09:00",
+      "result": {
+        "emailed": true
+      }
     },
     {
       "id": "threads-1203-830",
@@ -645,8 +649,12 @@
       "channel": "threads",
       "scheduled_at": "2026-12-03T08:30:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "extras": 9
+      "status": "posted",
+      "extras": 9,
+      "posted_at": "2026-12-03T08:31:21.361186+09:00",
+      "result": {
+        "media_id": "18111391781209039"
+      }
     },
     {
       "id": "gbp-1203-1000",
