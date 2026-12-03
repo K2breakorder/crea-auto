@@ -837,8 +837,12 @@
       "channel": "threads",
       "scheduled_at": "2026-12-04T08:30:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "extras": 9
+      "status": "posted",
+      "extras": 9,
+      "posted_at": "2026-12-04T08:31:19.810808+09:00",
+      "result": {
+        "media_id": "18028170224933415"
+      }
     },
     {
       "id": "threads-1204-x1030",
