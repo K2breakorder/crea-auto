@@ -668,7 +668,9 @@
       "scheduled_at": "2026-12-03T10:00:00+09:00",
       "compliance": [],
       "status": "pending",
-      "image": "gbp-1203-1000-2026.jpg"
+      "image": "gbp-1203-1000-2026.jpg",
+      "attempts": 1,
+      "last_error": "400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
     },
     {
       "id": "threads-1203-x1030",
