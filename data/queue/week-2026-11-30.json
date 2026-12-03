@@ -667,10 +667,14 @@
       "channel": "gbp",
       "scheduled_at": "2026-12-03T10:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "posted",
       "image": "gbp-1203-1000-2026.jpg",
       "attempts": 1,
-      "last_error": "400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+      "last_error": "400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+      "posted_at": "2026-12-03T10:30:46.450264+09:00",
+      "result": {
+        "post_name": "accounts/118437616474757454249/locations/10811346000007817870/localPosts/8496314539577577544"
+      }
     },
     {
       "id": "threads-1203-x1030",
@@ -680,8 +684,12 @@
       "title": "",
       "text": "忙しそうな人を見ると、休んでいる自分に罪悪感が出る。\nそれ、全然悪いことじゃありません。\n\nまわりに気をくばれる人ほど、無意識に肩や首に力が入り、呼吸が浅くなりがちです。\n気を張る時間が長いと、からだも「まだ休めない」と受け取ってしまうのかもしれません。\n\nまずは、今の呼吸の深さに気づくところから。",
       "scheduled_at": "2026-12-03T10:30:00+09:00",
-      "status": "pending",
-      "compliance": []
+      "status": "posted",
+      "compliance": [],
+      "posted_at": "2026-12-03T10:31:21.734418+09:00",
+      "result": {
+        "media_id": "18156230455552771"
+      }
     },
     {
       "id": "line_broadcast-1203-1200",
