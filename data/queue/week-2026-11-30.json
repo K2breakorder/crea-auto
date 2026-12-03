@@ -702,7 +702,9 @@
       "channel": "line_broadcast",
       "scheduled_at": "2026-12-03T12:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "attempts": 1,
+      "last_error": "LINEの残り通数が足りないため配信を見送りました（残り197通／必要721通）"
     },
     {
       "id": "threads-1203-x1230",
