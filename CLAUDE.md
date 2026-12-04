@@ -9,10 +9,14 @@ Claude Code で作業するときは、まずこのファイルを守ってく�
 |---|---|---|
 | 毎週日曜 18:17 | 反応を集める → 最新情報を検索 → 来週分を作成 → 法規チェック → 画像作成 → メール | `.github/workflows/weekly-generate.yml` → `crea/insights.py` `crea/generate.py` |
 | 30分ごと | 予約時刻を過ぎた投稿を公開 | `publish.yml` → `crea/publish.py` |
+| 毎晩 21:43 | 反応を1日1回集める（取れない理由はメール）・Googleマップの店舗全体の日別の数字 | `daily-insights.yml` → `crea/insights.py` `crea/gbp_perf.py` |
+| 30分ごと（同上） | 投稿から24時間・72時間・7日を過ぎたものだけ、その時点の反応を記録 | `crea/insights.py` の `capture_due` |
+| 毎週日曜（生成の直前） | 改善会議：先週の改善を判定 → 数字の根拠つきで改善を最大3つ → メール | `crea/improve.py` → `data/improvements.json` |
 | 月2回 | Instagram・Threadsのトークン更新 | `refresh-tokens.yml` |
 
 - 作られた投稿の予約一覧：`data/queue/week-YYYY-MM-DD.json`（`items[]` の `status` が `pending` のものがこれから公開される）
-- 反応の記録：`data/performance.json`
+- 反応の記録：`data/performance.json`（投稿ごとの `checkpoints` に 24h・72h・7d の値。比べるのは同じ経過時間どうしだけ）
+- Googleマップの日別の数字：`data/gbp_daily.json`／改善ルールと判定：`data/improvements.json`（法規・config.yaml の事実・投稿の本数は改善ルールで変えられない）
 - 投稿画像：`data/images/`
 
 ## 2. 正しい情報の置き場所（ここ以外から事実を作らない）

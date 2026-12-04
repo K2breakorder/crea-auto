@@ -1,6 +1,7 @@
 name: 毎日の反応集め
-# 毎晩、公開済みの投稿の反応を data/performance.json に記録する（メールは送らない）。
-# 23時台の「毎日の改善」（Claude）がこの数字を読んで、これからの投稿を直す。
+# 毎晩1回、公開済みの投稿の反応を data/performance.json に、Googleマップの店舗全体の数字を data/gbp_daily.json に記録する。
+# 数字が取れなかったときは、新しい理由が出た日だけメールで知らせる（黙って捨てない）。
+# 投稿ごとの「24時間後・72時間後・7日後」の値は、30分ごとの予約投稿（publish.py）が区切りを過ぎた時に記録する。
 on:
   schedule:
     - cron: "43 12 * * *"   # 毎日 21:43（日本時間）
@@ -15,17 +16,25 @@ jobs:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
       THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      GBP_CLIENT_ID: ${{ secrets.GBP_CLIENT_ID }}
+      GBP_CLIENT_SECRET: ${{ secrets.GBP_CLIENT_SECRET }}
+      GBP_REFRESH_TOKEN: ${{ secrets.GBP_REFRESH_TOKEN }}
+      GBP_ACCOUNT_ID: ${{ secrets.GBP_ACCOUNT_ID }}
+      GBP_LOCATION_ID: ${{ secrets.GBP_LOCATION_ID }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
-      - name: 反応を集める（crea/insights.py をそのまま使う。メールの鍵は渡さないので通知は送られない）
-        run: python -m crea.insights
+      - name: 反応を集める（1日1回。取れなかった理由はメールで知らせる。TOP3のレポートは送らない）
+        run: python -c "from crea import insights; insights.main(report=False)"
       - name: 結果を保存
         run: |
           git config user.name "crea-bot"
           git config user.email "crea-bot@users.noreply.github.com"
-          git add data/performance.json
+          git add data/performance.json data/gbp_daily.json data/fetch_alert.json
           git diff --cached --quiet || git commit -m "auto: 毎日の反応集め $(date +%F)"
           git pull --rebase && git push

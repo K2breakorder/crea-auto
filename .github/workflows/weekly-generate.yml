@@ -35,12 +35,15 @@ jobs:
       - name: 先週の反応を集める
         run: python -m crea.insights
         continue-on-error: true
+      - name: 改善会議（先週の改善を判定 → 数字の根拠つきで今週の改善を最大3つ → メール）
+        run: python -m crea.improve
+        continue-on-error: true
       - name: 来週分を作る（最新情報の検索→作文→法規チェック→画像）
         run: python -m crea.generate
       - name: 結果を保存
         run: |
           git config user.name "crea-bot"
           git config user.email "crea-bot@users.noreply.github.com"
-          git add data
+          git add data knowledge/learnings.md
           git diff --cached --quiet || git commit -m "auto: $GITHUB_WORKFLOW $(date +%F_%H%M)"
           git pull --rebase && git push

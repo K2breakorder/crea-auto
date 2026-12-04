@@ -148,14 +148,11 @@ def main():
             save_json(path, q)
 
     print("投稿:", posted or "なし")
-    # 反応の数字を1日1回集める（朝6時以降の最初の実行）→ 毎朝の改善タスクが使う
+    # 投稿から24時間・72時間・7日を過ぎたものだけ、その時点の反応を記録する
+    # （全体の取り直しは1日1回の「毎日の反応集め」で行う）
     try:
-        from .common import DATA, load_json
         from . import insights
-        last = (load_json(DATA / "performance.json", {}).get("updated_at") or "")[:10]
-        if t.hour >= 6 and last != t.date().isoformat():
-            insights.main(report=False)
-            print("反応の数字を更新しました")
+        insights.capture_due(t)
     except Exception as e:
         print("反応の取得でエラー:", e)
     # Instagramのコメント「相談」へ自動DM（失敗しても投稿処理には影響させない）

@@ -82,6 +82,42 @@ def improvements_block():
     return f"## 数字から割り出した改善ルール（最優先で守る。法規ルールとは矛盾させない）\n{txt[:3000]}" if txt else ""
 
 
+def improvement_rules_block(ch):
+    """毎週の改善会議で決めた改善ルール（data/improvements.json の「続ける」「試し中」）"""
+    try:
+        from .improve import active_rules
+        rules = active_rules(ch)
+    except Exception:
+        return ""
+    if not rules:
+        return ""
+    lines = [f"- 【{r['status']}】{r['change']}（対象: {r['dim']}={r['value']}／根拠: {r['evidence']['numbers']}）"
+             for r in rules]
+    return ("## 毎週の改善会議で決めた書き方（法規ルールと店舗情報が常に優先。矛盾する場合はこのルールを無視する。"
+            "投稿の本数・曜日・事実は変えない）\n" + "\n".join(lines))
+
+
+def apply_slot_moves(slots, rules=None):
+    """改善ルールの時刻の移動を、同じ日の中だけで当てはめる（本数・曜日は変えない）。"""
+    if rules is None:
+        try:
+            from .improve import active_rules
+            rules = active_rules()
+        except Exception:
+            rules = []
+    moves = {(r["channel"], r["slot_move"]["from"]): r["slot_move"]["to"] for r in rules if r.get("slot_move")}
+    taken = set(slots)
+    out = []
+    for ch, d, t in slots:
+        to = moves.get((ch, t))
+        if to and (ch, d, to) not in taken:
+            taken.discard((ch, d, t)); taken.add((ch, d, to))
+            out.append((ch, d, to))
+        else:
+            out.append((ch, d, t))
+    return sorted(out, key=lambda x: (x[1], x[2].zfill(5)))
+
+
 def best_example(ch):
     """この媒体で一番反応が良かった投稿の本文を、型の手本として1本だけ返す"""
     perf = load_json(DATA / "performance.json", {"posts": []})
@@ -271,6 +307,8 @@ def build_channel_prompt(cfg, ch, slots, theme, notes):
 
 {improvements_block()}
 
+{improvement_rules_block(ch)}
+
 ## 書き方
 {CHANNEL_GUIDE[ch]}
 {threads_set_block(cfg) if ch == "threads" else ""}
@@ -365,7 +403,7 @@ def main():
     if out_path.exists() and os.environ.get("FORCE") != "1":
         print(f"既に作成済み: {out_path.name}"); return
 
-    slots = week_slots(cfg, start)
+    slots = apply_slot_moves(week_slots(cfg, start))   # 改善ルールの時刻の移動（同じ日の中だけ）
     if DRY_RUN and not os.environ.get("ANTHROPIC_API_KEY"):
         plan = mock_plan(slots)
     else:

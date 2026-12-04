@@ -22,7 +22,7 @@ EXTRA = [
 
 
 def _prompt(cfg, main, day, nxt):
-    from .generate import clinic_block, strategy_block, rules_block, improvements_block
+    from .generate import clinic_block, strategy_block, rules_block, improvements_block, improvement_rules_block
     roles = "\n".join(f"- id=threads-{day:%m%d}-x{t.replace(':','')} / {t} / 役割: {r}" for t, _, r in EXTRA)
     return f"""あなたは「{cfg['clinic']['name']}」のThreads担当です。
 今日（{day:%m月%d日}）の本投稿は下のとおりです。このテーマに沿って、同じ日に流す追加投稿を{len(EXTRA)}本作ってください。
@@ -38,6 +38,8 @@ def _prompt(cfg, main, day, nxt):
 {strategy_block(cfg)}
 
 {improvements_block()}
+
+{improvement_rules_block('threads')}
 
 ## 書き方（全投稿共通）
 - 話し言葉で1文を短く、1〜2行ごとに改行。宣伝色は薄く、URLは書かない。ハッシュタグ（トピックタグ）は付けても1つだけ（付けるかどうかは改善ルールに従う）
