@@ -67,7 +67,7 @@
       "topic": "入浴のタイミングと温度",
       "first_line": "日中は20℃まで上がっても、朝晩はぐっと冷える今週。夜はお風呂で温まりたくなりますよね。",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -742,7 +742,7 @@
       "topic": "座ったままできる足と肩のケア",
       "first_line": "午後になると、靴がきつい。足が重い。",
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -768,7 +768,7 @@
       "topic": "ふくらはぎはポンプのたとえ",
       "first_line": "夕方になると足が重いの、なんでだろう。",
       "metrics": {
-        "views": 12,
+        "views": 13,
         "likes": 2,
         "replies": 0,
         "reposts": 0
@@ -781,12 +781,12 @@
       "topic": "帰り道の共感と口コミのお願い",
       "first_line": "今日もよく動いたな。帰り道、足が重くて一歩が遠い。",
       "metrics": {
-        "views": 2,
-        "likes": 0,
+        "views": 3,
+        "likes": 1,
         "replies": 0,
         "reposts": 0
       },
-      "score": 0.0
+      "score": 1.0
     },
     {
       "id": "threads-1129-x2030",
@@ -807,7 +807,7 @@
       "topic": "寝る前の呼吸と足首ぷらぷら",
       "first_line": "布団に入っても、足も肩もまだ重い…そんな夜に、1分だけ。",
       "metrics": {
-        "views": 6,
+        "views": 9,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -820,7 +820,7 @@
       "topic": "明日の予告とコメント誘導",
       "first_line": "ちゃんと寝たのに、朝から体が重い。そんな日、ありませんか？",
       "metrics": {
-        "views": 7,
+        "views": 8,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -835,6 +835,587 @@
       "metrics": {
         "likes": 0,
         "comments": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1130-x630",
+      "channel": "threads",
+      "topic": "朝のひとこと",
+      "first_line": "目覚ましを止めたあと、布団の中でもう一度ため息。",
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1130-830",
+      "channel": "threads",
+      "topic": "ちゃんと休んだのに疲れが抜けない（A：大げさかなの我慢）",
+      "first_line": "「ちゃんと寝たのに朝から重い、くらいで相談するのは大げさかな」",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "instagram-1201-900",
+      "channel": "instagram",
+      "topic": "呼吸の浅さと胸まわり",
+      "first_line": "最近、ため息ばかり出ている気がする。",
+      "metrics": {
+        "likes": 2,
+        "comments": 0
+      },
+      "score": 2.0
+    },
+    {
+      "id": "threads-1130-x1030",
+      "channel": "threads",
+      "topic": "朝の重さと夜のあいだの力み",
+      "first_line": "朝の体の重さには、寝ている間の「力み」が関わっていることがあります。",
+      "metrics": {
+        "views": 7,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1130-x1230",
+      "channel": "threads",
+      "topic": "昼休みの肩ストンセルフケア",
+      "first_line": "昼休みの30秒ケアです。",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1130-x1430",
+      "channel": "threads",
+      "topic": "Q&A：寝ても疲れが残る理由",
+      "first_line": "Q. 7時間寝たのに、朝から疲れが残っているのはなぜ？",
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1130-x1630",
+      "channel": "threads",
+      "topic": "こぶしのたとえ話",
+      "first_line": "一晩中こぶしを握ったまま過ごしたら、朝は手が重くてだるいですよね。",
+      "metrics": {
+        "views": 5,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1130-x1830",
+      "channel": "threads",
+      "topic": "夕方の疲れへの共感",
+      "first_line": "帰り道、足も肩もなんだか重い。",
+      "metrics": {
+        "views": 5,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1130-x2030",
+      "channel": "threads",
+      "topic": "「年齢のせい」を静かに崩す",
+      "first_line": "「年齢のせいだから、仕方ない」と思っていませんか？",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1130-x2230",
+      "channel": "threads",
+      "topic": "寝る前の1分呼吸",
+      "first_line": "寝る前の1分呼吸です。",
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1130-x030",
+      "channel": "threads",
+      "topic": "明日のテーマ予告",
+      "first_line": "今日も1日、おつかれさまでした。",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1201-x630",
+      "channel": "threads",
+      "topic": "朝の重だるさに共感",
+      "first_line": "起きた瞬間から、もう肩が重い。",
+      "metrics": {
+        "views": 6,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1201-830",
+      "channel": "threads",
+      "topic": "ちゃんと休んだのに疲れが抜けない（B：ただの疲れ？を呼吸の仕組みで）",
+      "first_line": "「ため息が多いのは、ただの疲れでしょ」",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "instagram-1202-900",
+      "channel": "instagram",
+      "topic": "入浴前後の温度差",
+      "first_line": "お風呂は好きなのに、服を脱ぐ瞬間だけ身がすくむ。",
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1201-x1030",
+      "channel": "threads",
+      "topic": "ため息は気づきのサイン",
+      "first_line": "ため息が出るたび、「また出ちゃった…」と気にしていませんか？",
+      "metrics": {
+        "views": 12,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1201-x1230",
+      "channel": "threads",
+      "topic": "昼休みの胸まわりほぐし",
+      "first_line": "午後もこの姿勢のままかな…と思いながらデスクに戻っていませんか？",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1201-x1430",
+      "channel": "threads",
+      "topic": "肩こりが戻るのは年齢のせい？",
+      "first_line": "Q. 肩こりが何度も戻ってくるのは、年齢のせいですか？",
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1201-x1630",
+      "channel": "threads",
+      "topic": "呼吸を風船にたとえる",
+      "first_line": "深呼吸しようとしても、途中でつかえる感じ。",
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1201-x1830",
+      "channel": "threads",
+      "topic": "帰り道のため息に共感",
+      "first_line": "帰り道、ふーっと長いため息が出る。",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1201-x2030",
+      "channel": "threads",
+      "topic": "我慢するしかないという思い込み",
+      "first_line": "師走だから、疲れは仕方ない。",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1201-x2230",
+      "channel": "threads",
+      "topic": "寝る前の呼吸",
+      "first_line": "布団に入っても、頭が止まらない夜。",
+      "metrics": {
+        "views": 15,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1201-x030",
+      "channel": "threads",
+      "topic": "明日のテーマ予告",
+      "first_line": "お風呂に入るのが、ちょっとおっくう。",
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1202-x630",
+      "channel": "threads",
+      "topic": "起きた瞬間の体の重さへの共感",
+      "first_line": "起きた瞬間から、なんだか体が重い。",
+      "metrics": {
+        "views": 9,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1202-830",
+      "channel": "threads",
+      "topic": "ちゃんと休んだのに疲れが抜けない（C：湯上がりから軽い朝へ＋LINE）",
+      "first_line": "寒い脱衣所でも、ぶるっと身をすくめずに服を脱げる。",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1202-x1030",
+      "channel": "threads",
+      "topic": "脱衣所の寒さで体が力む気づき",
+      "first_line": "お風呂は好きなのに、服を脱ぐ瞬間だけが憂うつ。",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1202-x1230",
+      "channel": "threads",
+      "topic": "昼休みの1分温めケア",
+      "first_line": "お昼なのに、もう夕方みたいに体が冷えている。",
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1202-x1430",
+      "channel": "threads",
+      "topic": "熱いお風呂は温まる？のQ&A",
+      "first_line": "Q. 熱めのお風呂のほうが、しっかり温まりますか？",
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1202-x1630",
+      "channel": "threads",
+      "topic": "車の暖機運転のたとえ",
+      "first_line": "冬の朝の車は、エンジンをかけてすぐ走るより、少し温めてから出たほうがスムーズです。",
+      "metrics": {
+        "views": 6,
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 2.1
+    },
+    {
+      "id": "threads-1202-x1830",
+      "channel": "threads",
+      "topic": "帰り道の疲れへの共感と口コミのお願い",
+      "first_line": "帰り道、今日もよくやったなと思いながら、足だけが重い。",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1202-x2030",
+      "channel": "threads",
+      "topic": "「冬は我慢するもの」の思い込みを崩す",
+      "first_line": "「冬は寒いものだから、我慢するしかない」",
+      "metrics": {
+        "views": 6,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1202-x2230",
+      "channel": "threads",
+      "topic": "布団の中でできる呼吸",
+      "first_line": "湯上がりのぽかぽかが残っているうちに、布団の中で1つだけ。",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1202-x030",
+      "channel": "threads",
+      "topic": "明日のテーマ予告",
+      "first_line": "今日も一日、おつかれさまでした。",
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1203-x630",
+      "channel": "threads",
+      "topic": "朝のひとこと：起きた瞬間の肩の重さ",
+      "first_line": "起きた瞬間から、もう肩が重い。",
+      "metrics": {
+        "views": 7,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1
+    },
+    {
+      "id": "threads-1203-830",
+      "channel": "threads",
+      "topic": "自分のことはいつも後回し（A：休むのは悪い気がする）",
+      "first_line": "「みんな忙しいのに、私だけ休むのは悪い気がする」",
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1203-x1030",
+      "channel": "threads",
+      "topic": "休むことへの罪悪感と、からだの力み",
+      "first_line": "忙しそうな人を見ると、休んでいる自分に罪悪感が出る。",
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1203-x1230",
+      "channel": "threads",
+      "topic": "昼休みの肩ストンセルフケア",
+      "first_line": "午後もまだ長い…と、お昼なのにため息が出る。",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1203-x1430",
+      "channel": "threads",
+      "topic": "Q&A：検査で異常なしでも続くだるさ",
+      "first_line": "Q.「検査では異常なしと言われたのに、だるさや重さが続くのはなぜ？」",
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1203-x1630",
+      "channel": "threads",
+      "topic": "たとえ話：バックグラウンドで動くアプリ",
+      "first_line": "ちゃんと座って休んでいるのに、なぜか回復しない。",
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1203-x1830",
+      "channel": "threads",
+      "topic": "夕方の帰り道への共感",
+      "first_line": "今日もなんとか一日が終わった。でも、自分のために何かしたかな。",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1203-x2030",
+      "channel": "threads",
+      "topic": "「年齢のせい」を静かにほどく",
+      "first_line": "「もう年齢のせいだから、仕方ないよね」",
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1203-x2230",
+      "channel": "threads",
+      "topic": "寝る前の吐く息の呼吸法",
+      "first_line": "布団に入っても、頭もからだも静まらない。",
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1
+    },
+    {
+      "id": "threads-1203-x030",
+      "channel": "threads",
+      "topic": "明日のテーマ予告（週末に寝れば戻る？）",
+      "first_line": "週末に寝れば戻ると思っていたのに、休みの日ほどどっと重い。",
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0
+    },
+    {
+      "id": "threads-1204-x630",
+      "channel": "threads",
+      "topic": "朝のひとこと",
+      "first_line": "目は覚めたのに、からだはまだ布団の中にいるみたい。",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1204-830",
+      "channel": "threads",
+      "topic": "自分のことはいつも後回し（B：週末に寝れば戻る？を緊張モードで）",
+      "first_line": "「疲れなんて、週末に寝れば戻るでしょ」",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0
+    },
+    {
+      "id": "threads-1204-x1030",
+      "channel": "threads",
+      "topic": "息を止めている小さな気づき",
+      "first_line": "気づいたら、息を止めてスマホを見ていた。",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
       },
       "score": 0.0
     }
