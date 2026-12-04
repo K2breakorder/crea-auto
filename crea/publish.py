@@ -57,6 +57,9 @@ def mirror_to_gbp(it, cfg):
     """Instagramと同じ内容・同じ時刻でGoogleマップにも投稿する（失敗してもInstagramには影響させない）"""
     if not cfg["channels"]["instagram"].get("mirror_to_gbp", True) or it.get("gbp_mirror"):
         return None
+    from . import mirror
+    if mirror.mark(it, cfg):   # 同じ日にGoogleマップ投稿がある・meo-nightの日 → 転載しない（1日1本まで）
+        return None
     g = {"text": ig_to_gbp_text(it, cfg), "image": it.get("image")}
     ng = compliance.check(g["text"], "gbp")
     if ng:

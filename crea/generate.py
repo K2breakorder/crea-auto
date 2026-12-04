@@ -402,8 +402,14 @@ def main():
     out_path = QUEUE / f"week-{start:%Y-%m-%d}.json"
     if out_path.exists() and os.environ.get("FORCE") != "1":
         print(f"既に作成済み: {out_path.name}"); return
+    # FORCE=1 でも、既にある投稿（pending・公開済み・手で足した分）は消さない。空いている枠だけ作って足す
+    existing = load_json(out_path, {"items": []}) if out_path.exists() else {"items": []}
+    have = {it.get("id") for it in existing.get("items", [])}
 
     slots = apply_slot_moves(week_slots(cfg, start))   # 改善ルールの時刻の移動（同じ日の中だけ）
+    slots = [s for s in slots if f"{s[0]}-{s[1]:%m%d}-{s[2].replace(':', '')}" not in have]
+    if not slots:
+        print(f"空いている枠がありません: {out_path.name}"); return
     if DRY_RUN and not os.environ.get("ANTHROPIC_API_KEY"):
         plan = mock_plan(slots)
     else:
@@ -447,14 +453,21 @@ def main():
         it["status"] = "held" if (issues and cfg["safety"]["hold_on_any_ng"]) else "pending"
         if it["status"] == "held":
             held.append(it)
+        if ch == "instagram":
+            from . import mirror   # Googleマップが1日2本にならない日は転載しない印
+            mirror.mark(it, cfg, extra_items=items + [dict(channel=c, scheduled_at=str(dd), id=f"{c}-{dd:%m%d}")
+                                                      for c, dd, _ in slots if c == "gbp"])
         if ch in ("instagram", "gbp"):
             fn = f"{sid}-{start:%Y}.jpg"
             make_card(fn, it.get("headline") or it.get("topic", ""), it.get("sub", ""), it.get("tag", ""))
             it["image"] = fn
         items.append(it)
 
-    save_json(out_path, {"week_start": str(start), "week_theme": plan.get("week_theme"),
-                         "research_notes": plan.get("research_notes"), "items": items})
+    keep = existing.get("items", [])
+    save_json(out_path, {"week_start": str(start),
+                         "week_theme": existing.get("week_theme") or plan.get("week_theme"),
+                         "research_notes": existing.get("research_notes") or plan.get("research_notes"),
+                         "items": sorted(keep + items, key=lambda x: x.get("scheduled_at", ""))})
 
     lines = [f"来週（{start:%m/%d}〜）の投稿 {len(items)}件を作成し、予約しました。",
              f"週のテーマ: {plan.get('week_theme')}", "", "▼調べた最新情報", str(plan.get("research_notes")), ""]

@@ -48,8 +48,11 @@ ai:
 channels:
   instagram:
     enabled: true
-    slots: [{day: mon, time: "9:00"}, {day: tue, time: "9:00"}, {day: wed, time: "9:00"}]   # 月・火・水の朝9:00
-    mirror_to_gbp: true   # Instagramと同じ内容・同時刻でGoogleマップにも投稿
+    slots: [{day: mon, time: "9:00"}, {day: tue, time: "9:00"}, {day: wed, time: "9:00"},
+            {day: thu, time: "9:00"}, {day: fri, time: "9:00"}, {day: sat, time: "9:00"},
+            {day: sun, time: "9:00"}]   # 毎日 朝9:00（2026-12-05から）
+    mirror_to_gbp: true   # Instagramと同じ内容・同時刻でGoogleマップにも投稿（Googleマップは1日1本まで。下の曜日とgbpの枠の日は転載しない）
+    no_mirror_weekdays: [fri, sun]   # crea-meo-night がGoogleマップに投稿する曜日（この日のInstagramは転載しない）
   threads:
     enabled: true
     slots: [{day: mon, time: "8:30"}, {day: tue, time: "8:30"}, {day: wed, time: "8:30"},
