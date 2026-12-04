@@ -1,0 +1,31 @@
+name: 毎日の反応集め
+# 毎晩、公開済みの投稿の反応を data/performance.json に記録する（メールは送らない）。
+# 23時台の「毎日の改善」（Claude）がこの数字を読んで、これからの投稿を直す。
+on:
+  schedule:
+    - cron: "43 12 * * *"   # 毎日 21:43（日本時間）
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: crea-data, cancel-in-progress: false }
+jobs:
+  insights:
+    runs-on: ubuntu-latest
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: 反応を集める（crea/insights.py をそのまま使う。メールの鍵は渡さないので通知は送られない）
+        run: python -m crea.insights
+      - name: 結果を保存
+        run: |
+          git config user.name "crea-bot"
+          git config user.email "crea-bot@users.noreply.github.com"
+          git add data/performance.json
+          git diff --cached --quiet || git commit -m "auto: 毎日の反応集め $(date +%F)"
+          git pull --rebase && git push
