@@ -990,8 +990,12 @@
       "channel": "threads",
       "scheduled_at": "2026-12-05T08:30:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "extras": 9
+      "status": "posted",
+      "extras": 9,
+      "posted_at": "2026-12-05T08:31:34.703549+09:00",
+      "result": {
+        "media_id": "18124978252954200"
+      }
     },
     {
       "id": "gbp-1205-900",
