@@ -1,1 +1,1814 @@
-{"days": {}, "post_windows": {}}
+{
+  "days": {
+    "2026-11-14": {
+      "maps": 5,
+      "search": 10,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 15
+    },
+    "2026-11-15": {
+      "maps": 10,
+      "search": 16,
+      "calls": 0,
+      "directions": 1,
+      "website": 0,
+      "impressions": 26
+    },
+    "2026-11-16": {
+      "maps": 4,
+      "search": 11,
+      "calls": 0,
+      "directions": 0,
+      "website": 2,
+      "impressions": 15
+    },
+    "2026-11-17": {
+      "maps": 6,
+      "search": 14,
+      "calls": 0,
+      "directions": 3,
+      "website": 1,
+      "impressions": 20
+    },
+    "2026-11-18": {
+      "maps": 11,
+      "search": 19,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 30
+    },
+    "2026-11-19": {
+      "maps": 6,
+      "search": 7,
+      "calls": 0,
+      "directions": 2,
+      "website": 2,
+      "impressions": 13
+    },
+    "2026-11-20": {
+      "maps": 4,
+      "search": 10,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 14
+    },
+    "2026-11-21": {
+      "maps": 8,
+      "search": 10,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 18
+    },
+    "2026-11-22": {
+      "maps": 2,
+      "search": 13,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 15
+    },
+    "2026-11-23": {
+      "maps": 1,
+      "search": 10,
+      "calls": 0,
+      "directions": 3,
+      "website": 0,
+      "impressions": 11
+    },
+    "2026-11-24": {
+      "maps": 6,
+      "search": 11,
+      "calls": 0,
+      "directions": 2,
+      "website": 1,
+      "impressions": 17
+    },
+    "2026-11-25": {
+      "maps": 7,
+      "search": 8,
+      "calls": 0,
+      "directions": 1,
+      "website": 0,
+      "impressions": 15
+    },
+    "2026-11-26": {
+      "maps": 9,
+      "search": 9,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 18
+    },
+    "2026-11-27": {
+      "maps": 5,
+      "search": 8,
+      "calls": 0,
+      "directions": 1,
+      "website": 0,
+      "impressions": 13
+    },
+    "2026-11-28": {
+      "maps": 9,
+      "search": 9,
+      "calls": 0,
+      "directions": 1,
+      "website": 2,
+      "impressions": 18
+    },
+    "2026-11-29": {
+      "maps": 7,
+      "search": 13,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 20
+    },
+    "2026-11-30": {
+      "maps": 10,
+      "search": 6,
+      "calls": 0,
+      "directions": 0,
+      "website": 3,
+      "impressions": 16
+    },
+    "2026-12-01": {
+      "maps": 3,
+      "search": 9,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 12
+    },
+    "2026-12-02": {
+      "maps": 9,
+      "search": 0,
+      "calls": 0,
+      "directions": 2,
+      "website": 0,
+      "impressions": 9
+    },
+    "2026-12-03": {
+      "maps": 0,
+      "search": 0,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 0
+    },
+    "2026-12-04": {
+      "maps": 0,
+      "search": 0,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 0
+    }
+  },
+  "post_windows": {
+    "gbp-meo-1127-1000": {
+      "date": "2026-11-27",
+      "kind": "meo-night",
+      "topic": "三島 整体 駐車場あり",
+      "days": [
+        {
+          "maps": 6,
+          "search": 11,
+          "calls": 0,
+          "directions": 2,
+          "website": 1,
+          "impressions": 17,
+          "date": "2026-11-24",
+          "offset": -3
+        },
+        {
+          "maps": 7,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-25",
+          "offset": -2
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-26",
+          "offset": -1
+        },
+        {
+          "maps": 5,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 13,
+          "date": "2026-11-27",
+          "offset": 0
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 1,
+          "website": 2,
+          "impressions": 18,
+          "date": "2026-11-28",
+          "offset": 1
+        },
+        {
+          "maps": 7,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 20,
+          "date": "2026-11-29",
+          "offset": 2
+        },
+        {
+          "maps": 10,
+          "search": 6,
+          "calls": 0,
+          "directions": 0,
+          "website": 3,
+          "impressions": 16,
+          "date": "2026-11-30",
+          "offset": 3
+        }
+      ],
+      "before_avg": 16.7,
+      "after_avg": 16.8,
+      "complete": true
+    },
+    "gbp-1110-1000": {
+      "date": "2026-11-10",
+      "kind": "gbp",
+      "topic": "寒暖差×肩・首の1分セルフケア",
+      "days": [
+        {
+          "date": "2026-11-07",
+          "offset": -3
+        },
+        {
+          "date": "2026-11-08",
+          "offset": -2
+        },
+        {
+          "date": "2026-11-09",
+          "offset": -1
+        },
+        {
+          "date": "2026-11-10",
+          "offset": 0
+        },
+        {
+          "date": "2026-11-11",
+          "offset": 1
+        },
+        {
+          "date": "2026-11-12",
+          "offset": 2
+        },
+        {
+          "date": "2026-11-13",
+          "offset": 3
+        }
+      ],
+      "before_avg": null,
+      "after_avg": null,
+      "complete": false
+    },
+    "gbp-1112-1240": {
+      "date": "2026-11-12",
+      "kind": "gbp",
+      "topic": "夕方の首・目の重さ×3分ケア（追加分）",
+      "days": [
+        {
+          "date": "2026-11-09",
+          "offset": -3
+        },
+        {
+          "date": "2026-11-10",
+          "offset": -2
+        },
+        {
+          "date": "2026-11-11",
+          "offset": -1
+        },
+        {
+          "date": "2026-11-12",
+          "offset": 0
+        },
+        {
+          "date": "2026-11-13",
+          "offset": 1
+        },
+        {
+          "maps": 5,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-14",
+          "offset": 2
+        },
+        {
+          "maps": 10,
+          "search": 16,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 26,
+          "date": "2026-11-15",
+          "offset": 3
+        }
+      ],
+      "before_avg": null,
+      "after_avg": 20.5,
+      "complete": false
+    },
+    "gbp-1113-1850": {
+      "date": "2026-11-13",
+      "kind": "gbp",
+      "topic": "週末の前に肩と首をゆるめる（Instagramと同じ内容）",
+      "days": [
+        {
+          "date": "2026-11-10",
+          "offset": -3
+        },
+        {
+          "date": "2026-11-11",
+          "offset": -2
+        },
+        {
+          "date": "2026-11-12",
+          "offset": -1
+        },
+        {
+          "date": "2026-11-13",
+          "offset": 0
+        },
+        {
+          "maps": 5,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-14",
+          "offset": 1
+        },
+        {
+          "maps": 10,
+          "search": 16,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 26,
+          "date": "2026-11-15",
+          "offset": 2
+        },
+        {
+          "maps": 4,
+          "search": 11,
+          "calls": 0,
+          "directions": 0,
+          "website": 2,
+          "impressions": 15,
+          "date": "2026-11-16",
+          "offset": 3
+        }
+      ],
+      "before_avg": null,
+      "after_avg": 18.7,
+      "complete": false
+    },
+    "gbp-1114-900": {
+      "date": "2026-11-14",
+      "kind": "gbp",
+      "topic": "三島の週末ひとこと（おでかけ前のからだ整え）",
+      "days": [
+        {
+          "date": "2026-11-11",
+          "offset": -3
+        },
+        {
+          "date": "2026-11-12",
+          "offset": -2
+        },
+        {
+          "date": "2026-11-13",
+          "offset": -1
+        },
+        {
+          "maps": 5,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-14",
+          "offset": 0
+        },
+        {
+          "maps": 10,
+          "search": 16,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 26,
+          "date": "2026-11-15",
+          "offset": 1
+        },
+        {
+          "maps": 4,
+          "search": 11,
+          "calls": 0,
+          "directions": 0,
+          "website": 2,
+          "impressions": 15,
+          "date": "2026-11-16",
+          "offset": 2
+        },
+        {
+          "maps": 6,
+          "search": 14,
+          "calls": 0,
+          "directions": 3,
+          "website": 1,
+          "impressions": 20,
+          "date": "2026-11-17",
+          "offset": 3
+        }
+      ],
+      "before_avg": null,
+      "after_avg": 19.0,
+      "complete": false
+    },
+    "gbp-1117-1000": {
+      "date": "2026-11-17",
+      "kind": "gbp",
+      "topic": "雨の日の頭と首の重さを耳まわりから",
+      "days": [
+        {
+          "maps": 5,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-14",
+          "offset": -3
+        },
+        {
+          "maps": 10,
+          "search": 16,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 26,
+          "date": "2026-11-15",
+          "offset": -2
+        },
+        {
+          "maps": 4,
+          "search": 11,
+          "calls": 0,
+          "directions": 0,
+          "website": 2,
+          "impressions": 15,
+          "date": "2026-11-16",
+          "offset": -1
+        },
+        {
+          "maps": 6,
+          "search": 14,
+          "calls": 0,
+          "directions": 3,
+          "website": 1,
+          "impressions": 20,
+          "date": "2026-11-17",
+          "offset": 0
+        },
+        {
+          "maps": 11,
+          "search": 19,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 30,
+          "date": "2026-11-18",
+          "offset": 1
+        },
+        {
+          "maps": 6,
+          "search": 7,
+          "calls": 0,
+          "directions": 2,
+          "website": 2,
+          "impressions": 13,
+          "date": "2026-11-19",
+          "offset": 2
+        },
+        {
+          "maps": 4,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 14,
+          "date": "2026-11-20",
+          "offset": 3
+        }
+      ],
+      "before_avg": 18.7,
+      "after_avg": 19.2,
+      "complete": true
+    },
+    "instagram-1118-1210-gbp": {
+      "date": "2026-11-18",
+      "kind": "instagram転載",
+      "topic": "ゆらぎ肌×表情のこわばり",
+      "days": [
+        {
+          "maps": 10,
+          "search": 16,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 26,
+          "date": "2026-11-15",
+          "offset": -3
+        },
+        {
+          "maps": 4,
+          "search": 11,
+          "calls": 0,
+          "directions": 0,
+          "website": 2,
+          "impressions": 15,
+          "date": "2026-11-16",
+          "offset": -2
+        },
+        {
+          "maps": 6,
+          "search": 14,
+          "calls": 0,
+          "directions": 3,
+          "website": 1,
+          "impressions": 20,
+          "date": "2026-11-17",
+          "offset": -1
+        },
+        {
+          "maps": 11,
+          "search": 19,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 30,
+          "date": "2026-11-18",
+          "offset": 0
+        },
+        {
+          "maps": 6,
+          "search": 7,
+          "calls": 0,
+          "directions": 2,
+          "website": 2,
+          "impressions": 13,
+          "date": "2026-11-19",
+          "offset": 1
+        },
+        {
+          "maps": 4,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 14,
+          "date": "2026-11-20",
+          "offset": 2
+        },
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-21",
+          "offset": 3
+        }
+      ],
+      "before_avg": 20.3,
+      "after_avg": 18.8,
+      "complete": true
+    },
+    "gbp-1119-1000": {
+      "date": "2026-11-19",
+      "kind": "gbp",
+      "topic": "3連休前に整える・寒暖差と秋のおでかけ",
+      "days": [
+        {
+          "maps": 4,
+          "search": 11,
+          "calls": 0,
+          "directions": 0,
+          "website": 2,
+          "impressions": 15,
+          "date": "2026-11-16",
+          "offset": -3
+        },
+        {
+          "maps": 6,
+          "search": 14,
+          "calls": 0,
+          "directions": 3,
+          "website": 1,
+          "impressions": 20,
+          "date": "2026-11-17",
+          "offset": -2
+        },
+        {
+          "maps": 11,
+          "search": 19,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 30,
+          "date": "2026-11-18",
+          "offset": -1
+        },
+        {
+          "maps": 6,
+          "search": 7,
+          "calls": 0,
+          "directions": 2,
+          "website": 2,
+          "impressions": 13,
+          "date": "2026-11-19",
+          "offset": 0
+        },
+        {
+          "maps": 4,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 14,
+          "date": "2026-11-20",
+          "offset": 1
+        },
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-21",
+          "offset": 2
+        },
+        {
+          "maps": 2,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-22",
+          "offset": 3
+        }
+      ],
+      "before_avg": 21.7,
+      "after_avg": 15.0,
+      "complete": true
+    },
+    "gbp-1119-1300": {
+      "date": "2026-11-19",
+      "kind": "gbp",
+      "topic": "食事は「抜く」より「整える」（院長作成）",
+      "days": [
+        {
+          "maps": 4,
+          "search": 11,
+          "calls": 0,
+          "directions": 0,
+          "website": 2,
+          "impressions": 15,
+          "date": "2026-11-16",
+          "offset": -3
+        },
+        {
+          "maps": 6,
+          "search": 14,
+          "calls": 0,
+          "directions": 3,
+          "website": 1,
+          "impressions": 20,
+          "date": "2026-11-17",
+          "offset": -2
+        },
+        {
+          "maps": 11,
+          "search": 19,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 30,
+          "date": "2026-11-18",
+          "offset": -1
+        },
+        {
+          "maps": 6,
+          "search": 7,
+          "calls": 0,
+          "directions": 2,
+          "website": 2,
+          "impressions": 13,
+          "date": "2026-11-19",
+          "offset": 0
+        },
+        {
+          "maps": 4,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 14,
+          "date": "2026-11-20",
+          "offset": 1
+        },
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-21",
+          "offset": 2
+        },
+        {
+          "maps": 2,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-22",
+          "offset": 3
+        }
+      ],
+      "before_avg": 21.7,
+      "after_avg": 15.0,
+      "complete": true
+    },
+    "instagram-1120-1930-gbp": {
+      "date": "2026-11-20",
+      "kind": "instagram転載",
+      "topic": "3連休前に、どこに相談すればいいか分からない不調へ",
+      "days": [
+        {
+          "maps": 6,
+          "search": 14,
+          "calls": 0,
+          "directions": 3,
+          "website": 1,
+          "impressions": 20,
+          "date": "2026-11-17",
+          "offset": -3
+        },
+        {
+          "maps": 11,
+          "search": 19,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 30,
+          "date": "2026-11-18",
+          "offset": -2
+        },
+        {
+          "maps": 6,
+          "search": 7,
+          "calls": 0,
+          "directions": 2,
+          "website": 2,
+          "impressions": 13,
+          "date": "2026-11-19",
+          "offset": -1
+        },
+        {
+          "maps": 4,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 14,
+          "date": "2026-11-20",
+          "offset": 0
+        },
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-21",
+          "offset": 1
+        },
+        {
+          "maps": 2,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-22",
+          "offset": 2
+        },
+        {
+          "maps": 1,
+          "search": 10,
+          "calls": 0,
+          "directions": 3,
+          "website": 0,
+          "impressions": 11,
+          "date": "2026-11-23",
+          "offset": 3
+        }
+      ],
+      "before_avg": 21.0,
+      "after_avg": 14.5,
+      "complete": true
+    },
+    "gbp-1121-900": {
+      "date": "2026-11-21",
+      "kind": "gbp",
+      "topic": "どこに相談すればいいか分からない不調・来院のきっかけ",
+      "days": [
+        {
+          "maps": 11,
+          "search": 19,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 30,
+          "date": "2026-11-18",
+          "offset": -3
+        },
+        {
+          "maps": 6,
+          "search": 7,
+          "calls": 0,
+          "directions": 2,
+          "website": 2,
+          "impressions": 13,
+          "date": "2026-11-19",
+          "offset": -2
+        },
+        {
+          "maps": 4,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 14,
+          "date": "2026-11-20",
+          "offset": -1
+        },
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-21",
+          "offset": 0
+        },
+        {
+          "maps": 2,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-22",
+          "offset": 1
+        },
+        {
+          "maps": 1,
+          "search": 10,
+          "calls": 0,
+          "directions": 3,
+          "website": 0,
+          "impressions": 11,
+          "date": "2026-11-23",
+          "offset": 2
+        },
+        {
+          "maps": 6,
+          "search": 11,
+          "calls": 0,
+          "directions": 2,
+          "website": 1,
+          "impressions": 17,
+          "date": "2026-11-24",
+          "offset": 3
+        }
+      ],
+      "before_avg": 19.0,
+      "after_avg": 15.2,
+      "complete": true
+    },
+    "instagram-1123-900-gbp": {
+      "date": "2026-11-23",
+      "kind": "instagram転載",
+      "topic": "三島フードフェスの日の歩き疲れ対策（足首・ふくらはぎ）",
+      "days": [
+        {
+          "maps": 4,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 14,
+          "date": "2026-11-20",
+          "offset": -3
+        },
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-21",
+          "offset": -2
+        },
+        {
+          "maps": 2,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-22",
+          "offset": -1
+        },
+        {
+          "maps": 1,
+          "search": 10,
+          "calls": 0,
+          "directions": 3,
+          "website": 0,
+          "impressions": 11,
+          "date": "2026-11-23",
+          "offset": 0
+        },
+        {
+          "maps": 6,
+          "search": 11,
+          "calls": 0,
+          "directions": 2,
+          "website": 1,
+          "impressions": 17,
+          "date": "2026-11-24",
+          "offset": 1
+        },
+        {
+          "maps": 7,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-25",
+          "offset": 2
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-26",
+          "offset": 3
+        }
+      ],
+      "before_avg": 15.7,
+      "after_avg": 15.2,
+      "complete": true
+    },
+    "instagram-1124-900-gbp": {
+      "date": "2026-11-24",
+      "kind": "instagram転載",
+      "topic": "暖房の乾燥と表情のこわばり／どこに相談すればいいか分からない不調／口コミのお願い",
+      "days": [
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-21",
+          "offset": -3
+        },
+        {
+          "maps": 2,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-22",
+          "offset": -2
+        },
+        {
+          "maps": 1,
+          "search": 10,
+          "calls": 0,
+          "directions": 3,
+          "website": 0,
+          "impressions": 11,
+          "date": "2026-11-23",
+          "offset": -1
+        },
+        {
+          "maps": 6,
+          "search": 11,
+          "calls": 0,
+          "directions": 2,
+          "website": 1,
+          "impressions": 17,
+          "date": "2026-11-24",
+          "offset": 0
+        },
+        {
+          "maps": 7,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-25",
+          "offset": 1
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-26",
+          "offset": 2
+        },
+        {
+          "maps": 5,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 13,
+          "date": "2026-11-27",
+          "offset": 3
+        }
+      ],
+      "before_avg": 14.7,
+      "after_avg": 15.8,
+      "complete": true
+    },
+    "gbp-1124-1000": {
+      "date": "2026-11-24",
+      "kind": "gbp",
+      "topic": "祝日に歩いた翌日の腰・脚のだるさ",
+      "days": [
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-21",
+          "offset": -3
+        },
+        {
+          "maps": 2,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-22",
+          "offset": -2
+        },
+        {
+          "maps": 1,
+          "search": 10,
+          "calls": 0,
+          "directions": 3,
+          "website": 0,
+          "impressions": 11,
+          "date": "2026-11-23",
+          "offset": -1
+        },
+        {
+          "maps": 6,
+          "search": 11,
+          "calls": 0,
+          "directions": 2,
+          "website": 1,
+          "impressions": 17,
+          "date": "2026-11-24",
+          "offset": 0
+        },
+        {
+          "maps": 7,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-25",
+          "offset": 1
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-26",
+          "offset": 2
+        },
+        {
+          "maps": 5,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 13,
+          "date": "2026-11-27",
+          "offset": 3
+        }
+      ],
+      "before_avg": 14.7,
+      "after_avg": 15.8,
+      "complete": true
+    },
+    "instagram-1125-900-gbp": {
+      "date": "2026-11-25",
+      "kind": "instagram転載",
+      "topic": "肩こりとお腹の冷え：どこをなぜどう見るか（両方の国家資格）",
+      "days": [
+        {
+          "maps": 2,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-22",
+          "offset": -3
+        },
+        {
+          "maps": 1,
+          "search": 10,
+          "calls": 0,
+          "directions": 3,
+          "website": 0,
+          "impressions": 11,
+          "date": "2026-11-23",
+          "offset": -2
+        },
+        {
+          "maps": 6,
+          "search": 11,
+          "calls": 0,
+          "directions": 2,
+          "website": 1,
+          "impressions": 17,
+          "date": "2026-11-24",
+          "offset": -1
+        },
+        {
+          "maps": 7,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-25",
+          "offset": 0
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-26",
+          "offset": 1
+        },
+        {
+          "maps": 5,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 13,
+          "date": "2026-11-27",
+          "offset": 2
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 1,
+          "website": 2,
+          "impressions": 18,
+          "date": "2026-11-28",
+          "offset": 3
+        }
+      ],
+      "before_avg": 14.3,
+      "after_avg": 16.0,
+      "complete": true
+    },
+    "gbp-1126-1000": {
+      "date": "2026-11-26",
+      "kind": "gbp",
+      "topic": "お腹と足首を温める1分セルフケア",
+      "days": [
+        {
+          "maps": 1,
+          "search": 10,
+          "calls": 0,
+          "directions": 3,
+          "website": 0,
+          "impressions": 11,
+          "date": "2026-11-23",
+          "offset": -3
+        },
+        {
+          "maps": 6,
+          "search": 11,
+          "calls": 0,
+          "directions": 2,
+          "website": 1,
+          "impressions": 17,
+          "date": "2026-11-24",
+          "offset": -2
+        },
+        {
+          "maps": 7,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-25",
+          "offset": -1
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-26",
+          "offset": 0
+        },
+        {
+          "maps": 5,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 13,
+          "date": "2026-11-27",
+          "offset": 1
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 1,
+          "website": 2,
+          "impressions": 18,
+          "date": "2026-11-28",
+          "offset": 2
+        },
+        {
+          "maps": 7,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 20,
+          "date": "2026-11-29",
+          "offset": 3
+        }
+      ],
+      "before_avg": 14.3,
+      "after_avg": 17.2,
+      "complete": true
+    },
+    "gbp-1128-900": {
+      "date": "2026-11-28",
+      "kind": "gbp",
+      "topic": "暖房の乾燥と表情のこわばり・お出かけ前後の来院",
+      "days": [
+        {
+          "maps": 7,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 15,
+          "date": "2026-11-25",
+          "offset": -3
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-26",
+          "offset": -2
+        },
+        {
+          "maps": 5,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 13,
+          "date": "2026-11-27",
+          "offset": -1
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 1,
+          "website": 2,
+          "impressions": 18,
+          "date": "2026-11-28",
+          "offset": 0
+        },
+        {
+          "maps": 7,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 20,
+          "date": "2026-11-29",
+          "offset": 1
+        },
+        {
+          "maps": 10,
+          "search": 6,
+          "calls": 0,
+          "directions": 0,
+          "website": 3,
+          "impressions": 16,
+          "date": "2026-11-30",
+          "offset": 2
+        },
+        {
+          "maps": 3,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 12,
+          "date": "2026-12-01",
+          "offset": 3
+        }
+      ],
+      "before_avg": 15.3,
+      "after_avg": 16.5,
+      "complete": true
+    },
+    "instagram-1130-900-gbp": {
+      "date": "2026-11-29",
+      "kind": "instagram転載",
+      "topic": "眠りの浅さと朝晩の冷え",
+      "days": [
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-11-26",
+          "offset": -3
+        },
+        {
+          "maps": 5,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 13,
+          "date": "2026-11-27",
+          "offset": -2
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 1,
+          "website": 2,
+          "impressions": 18,
+          "date": "2026-11-28",
+          "offset": -1
+        },
+        {
+          "maps": 7,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 20,
+          "date": "2026-11-29",
+          "offset": 0
+        },
+        {
+          "maps": 10,
+          "search": 6,
+          "calls": 0,
+          "directions": 0,
+          "website": 3,
+          "impressions": 16,
+          "date": "2026-11-30",
+          "offset": 1
+        },
+        {
+          "maps": 3,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 12,
+          "date": "2026-12-01",
+          "offset": 2
+        },
+        {
+          "maps": 9,
+          "search": 0,
+          "calls": 0,
+          "directions": 2,
+          "website": 0,
+          "impressions": 9,
+          "date": "2026-12-02",
+          "offset": 3
+        }
+      ],
+      "before_avg": 16.3,
+      "after_avg": 14.2,
+      "complete": true
+    },
+    "instagram-1201-900-gbp": {
+      "date": "2026-11-30",
+      "kind": "instagram転載",
+      "topic": "呼吸の浅さと胸まわり",
+      "days": [
+        {
+          "maps": 5,
+          "search": 8,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 13,
+          "date": "2026-11-27",
+          "offset": -3
+        },
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 1,
+          "website": 2,
+          "impressions": 18,
+          "date": "2026-11-28",
+          "offset": -2
+        },
+        {
+          "maps": 7,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 20,
+          "date": "2026-11-29",
+          "offset": -1
+        },
+        {
+          "maps": 10,
+          "search": 6,
+          "calls": 0,
+          "directions": 0,
+          "website": 3,
+          "impressions": 16,
+          "date": "2026-11-30",
+          "offset": 0
+        },
+        {
+          "maps": 3,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 12,
+          "date": "2026-12-01",
+          "offset": 1
+        },
+        {
+          "maps": 9,
+          "search": 0,
+          "calls": 0,
+          "directions": 2,
+          "website": 0,
+          "impressions": 9,
+          "date": "2026-12-02",
+          "offset": 2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-03",
+          "offset": 3
+        }
+      ],
+      "before_avg": 17.0,
+      "after_avg": 9.2,
+      "complete": true
+    },
+    "instagram-1202-900-gbp": {
+      "date": "2026-12-01",
+      "kind": "instagram転載",
+      "topic": "入浴前後の温度差",
+      "days": [
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 1,
+          "website": 2,
+          "impressions": 18,
+          "date": "2026-11-28",
+          "offset": -3
+        },
+        {
+          "maps": 7,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 20,
+          "date": "2026-11-29",
+          "offset": -2
+        },
+        {
+          "maps": 10,
+          "search": 6,
+          "calls": 0,
+          "directions": 0,
+          "website": 3,
+          "impressions": 16,
+          "date": "2026-11-30",
+          "offset": -1
+        },
+        {
+          "maps": 3,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 12,
+          "date": "2026-12-01",
+          "offset": 0
+        },
+        {
+          "maps": 9,
+          "search": 0,
+          "calls": 0,
+          "directions": 2,
+          "website": 0,
+          "impressions": 9,
+          "date": "2026-12-02",
+          "offset": 1
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-03",
+          "offset": 2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-04",
+          "offset": 3
+        }
+      ],
+      "before_avg": 18.0,
+      "after_avg": 5.2,
+      "complete": true
+    },
+    "gbp-1201-1000": {
+      "date": "2026-12-01",
+      "kind": "gbp",
+      "topic": "朝晩の冷えと眠りの浅さ（師走の疲れ）",
+      "days": [
+        {
+          "maps": 9,
+          "search": 9,
+          "calls": 0,
+          "directions": 1,
+          "website": 2,
+          "impressions": 18,
+          "date": "2026-11-28",
+          "offset": -3
+        },
+        {
+          "maps": 7,
+          "search": 13,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 20,
+          "date": "2026-11-29",
+          "offset": -2
+        },
+        {
+          "maps": 10,
+          "search": 6,
+          "calls": 0,
+          "directions": 0,
+          "website": 3,
+          "impressions": 16,
+          "date": "2026-11-30",
+          "offset": -1
+        },
+        {
+          "maps": 3,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 12,
+          "date": "2026-12-01",
+          "offset": 0
+        },
+        {
+          "maps": 9,
+          "search": 0,
+          "calls": 0,
+          "directions": 2,
+          "website": 0,
+          "impressions": 9,
+          "date": "2026-12-02",
+          "offset": 1
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-03",
+          "offset": 2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-04",
+          "offset": 3
+        }
+      ],
+      "before_avg": 18.0,
+      "after_avg": 5.2,
+      "complete": true
+    },
+    "gbp-1203-1000": {
+      "date": "2026-12-03",
+      "kind": "gbp",
+      "topic": "呼吸の浅さと胸まわりの1分セルフケア",
+      "days": [
+        {
+          "maps": 10,
+          "search": 6,
+          "calls": 0,
+          "directions": 0,
+          "website": 3,
+          "impressions": 16,
+          "date": "2026-11-30",
+          "offset": -3
+        },
+        {
+          "maps": 3,
+          "search": 9,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 12,
+          "date": "2026-12-01",
+          "offset": -2
+        },
+        {
+          "maps": 9,
+          "search": 0,
+          "calls": 0,
+          "directions": 2,
+          "website": 0,
+          "impressions": 9,
+          "date": "2026-12-02",
+          "offset": -1
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-03",
+          "offset": 0
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-04",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-05",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-06",
+          "offset": 3
+        }
+      ],
+      "before_avg": 12.3,
+      "after_avg": 0.0,
+      "complete": false
+    }
+  },
+  "status": {
+    "ok": true,
+    "at": "2026-12-05T06:14:15.047572+09:00",
+    "reason": null
+  },
+  "updated_at": "2026-12-05T06:14:15.049371+09:00"
+}

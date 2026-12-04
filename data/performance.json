@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:31:58.361201+09:00",
+  "updated_at": "2026-12-05T06:13:41.633701+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -15,7 +15,8 @@
       "posted_at": "2026-11-09T18:49:34.144397+09:00",
       "kind": "main",
       "chars": 715,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1109-2030",
@@ -33,7 +34,8 @@
       "posted_at": "2026-11-09T20:31:18.510198+09:00",
       "kind": "main",
       "chars": 178,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1110-2030",
@@ -51,7 +53,8 @@
       "posted_at": "2026-11-10T20:31:20.458860+09:00",
       "kind": "main",
       "chars": 173,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1111-1210",
@@ -67,7 +70,8 @@
       "posted_at": "2026-11-11T12:30:55.712270+09:00",
       "kind": "main",
       "chars": 736,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1111-2030",
@@ -85,7 +89,8 @@
       "posted_at": "2026-11-11T20:31:18.000899+09:00",
       "kind": "main",
       "chars": 180,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1112-830",
@@ -103,7 +108,8 @@
       "posted_at": "2026-11-12T08:31:21.360440+09:00",
       "kind": "main",
       "chars": 168,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1113-830",
@@ -121,7 +127,8 @@
       "posted_at": "2026-11-13T08:31:16.916858+09:00",
       "kind": "main",
       "chars": 181,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1113-1930",
@@ -137,7 +144,8 @@
       "posted_at": "2026-11-13T10:01:08.523937+09:00",
       "kind": "main",
       "chars": 713,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1114-830",
@@ -155,7 +163,8 @@
       "posted_at": "2026-11-14T08:31:27.174445+09:00",
       "kind": "main",
       "chars": 170,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1115-830",
@@ -173,7 +182,8 @@
       "posted_at": "2026-11-15T08:31:17.848482+09:00",
       "kind": "main",
       "chars": 159,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1116-830",
@@ -191,7 +201,8 @@
       "posted_at": "2026-11-16T08:31:17.144242+09:00",
       "kind": "main",
       "chars": 227,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1116-1210",
@@ -207,7 +218,8 @@
       "posted_at": "2026-11-16T09:01:07.023373+09:00",
       "kind": "main",
       "chars": 651,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1117-830",
@@ -225,7 +237,8 @@
       "posted_at": "2026-11-17T08:31:18.676692+09:00",
       "kind": "main",
       "chars": 188,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1118-830",
@@ -243,7 +256,8 @@
       "posted_at": "2026-11-18T08:31:17.730534+09:00",
       "kind": "main",
       "chars": 233,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1118-1210",
@@ -259,7 +273,8 @@
       "posted_at": "2026-11-18T09:01:14.440763+09:00",
       "kind": "main",
       "chars": 664,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1119-830",
@@ -277,7 +292,8 @@
       "posted_at": "2026-11-19T08:31:17.575609+09:00",
       "kind": "main",
       "chars": 222,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1120-830",
@@ -295,7 +311,8 @@
       "posted_at": "2026-11-20T08:31:18.250706+09:00",
       "kind": "main",
       "chars": 218,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1120-1930",
@@ -311,7 +328,8 @@
       "posted_at": "2026-11-20T09:01:00.920269+09:00",
       "kind": "main",
       "chars": 687,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1121-830",
@@ -329,7 +347,8 @@
       "posted_at": "2026-11-21T08:31:18.459040+09:00",
       "kind": "main",
       "chars": 210,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1122-830",
@@ -347,7 +366,8 @@
       "posted_at": "2026-11-22T08:31:18.398214+09:00",
       "kind": "main",
       "chars": 201,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1123-830",
@@ -365,7 +385,8 @@
       "posted_at": "2026-11-23T08:31:19.489332+09:00",
       "kind": "main",
       "chars": 197,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1123-900",
@@ -381,7 +402,8 @@
       "posted_at": "2026-11-23T09:01:10.059854+09:00",
       "kind": "main",
       "chars": 712,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1124-830",
@@ -399,7 +421,8 @@
       "posted_at": "2026-11-24T08:31:22.572043+09:00",
       "kind": "main",
       "chars": 209,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1124-900",
@@ -415,7 +438,8 @@
       "posted_at": "2026-11-24T09:01:15.830229+09:00",
       "kind": "main",
       "chars": 709,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1125-830",
@@ -433,7 +457,8 @@
       "posted_at": "2026-11-25T08:31:19.647836+09:00",
       "kind": "main",
       "chars": 203,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1125-900",
@@ -449,7 +474,8 @@
       "posted_at": "2026-11-25T09:01:00.299624+09:00",
       "kind": "main",
       "chars": 723,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1126-830",
@@ -467,7 +493,8 @@
       "posted_at": "2026-11-26T08:31:26.330818+09:00",
       "kind": "main",
       "chars": 230,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1126-x1030",
@@ -989,7 +1016,8 @@
       "posted_at": "2026-11-28T06:31:22.619207+09:00",
       "kind": "extra",
       "chars": 97,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-830",
@@ -1007,7 +1035,8 @@
       "posted_at": "2026-11-28T08:31:25.148401+09:00",
       "kind": "main",
       "chars": 191,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-x1030",
@@ -1025,7 +1054,8 @@
       "posted_at": "2026-11-28T10:31:18.336514+09:00",
       "kind": "extra",
       "chars": 160,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-x1230",
@@ -1043,7 +1073,8 @@
       "posted_at": "2026-11-28T12:31:26.074052+09:00",
       "kind": "extra",
       "chars": 149,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-x1430",
@@ -1061,7 +1092,8 @@
       "posted_at": "2026-11-28T14:31:27.924011+09:00",
       "kind": "extra",
       "chars": 201,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-x1630",
@@ -1079,7 +1111,8 @@
       "posted_at": "2026-11-28T16:31:17.222652+09:00",
       "kind": "extra",
       "chars": 158,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-x1830",
@@ -1097,7 +1130,8 @@
       "posted_at": "2026-11-28T18:31:23.518803+09:00",
       "kind": "extra",
       "chars": 152,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-x2030",
@@ -1115,7 +1149,8 @@
       "posted_at": "2026-11-28T20:31:21.121443+09:00",
       "kind": "extra",
       "chars": 184,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-x2230",
@@ -1133,7 +1168,8 @@
       "posted_at": "2026-11-28T22:31:21.394422+09:00",
       "kind": "extra",
       "chars": 140,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1128-x030",
@@ -1151,7 +1187,8 @@
       "posted_at": "2026-11-29T00:31:23.296629+09:00",
       "kind": "extra",
       "chars": 114,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x630",
@@ -1169,7 +1206,8 @@
       "posted_at": "2026-11-29T06:31:20.458673+09:00",
       "kind": "extra",
       "chars": 93,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-830",
@@ -1187,7 +1225,8 @@
       "posted_at": "2026-11-29T08:31:18.260365+09:00",
       "kind": "main",
       "chars": 204,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1130-900",
@@ -1203,7 +1242,8 @@
       "posted_at": "2026-11-29T09:01:04.292938+09:00",
       "kind": "main",
       "chars": 886,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x1030",
@@ -1221,7 +1261,8 @@
       "posted_at": "2026-11-29T10:31:28.732260+09:00",
       "kind": "extra",
       "chars": 161,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x1230",
@@ -1239,7 +1280,8 @@
       "posted_at": "2026-11-29T12:31:50.283835+09:00",
       "kind": "extra",
       "chars": 137,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x1430",
@@ -1257,7 +1299,8 @@
       "posted_at": "2026-11-29T14:31:19.196533+09:00",
       "kind": "extra",
       "chars": 165,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x1630",
@@ -1275,7 +1318,8 @@
       "posted_at": "2026-11-29T16:31:21.426859+09:00",
       "kind": "extra",
       "chars": 135,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x1830",
@@ -1293,7 +1337,8 @@
       "posted_at": "2026-11-29T18:31:27.382300+09:00",
       "kind": "extra",
       "chars": 167,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x2030",
@@ -1311,7 +1356,8 @@
       "posted_at": "2026-11-29T20:31:18.030873+09:00",
       "kind": "extra",
       "chars": 166,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x2230",
@@ -1329,7 +1375,8 @@
       "posted_at": "2026-11-29T22:31:18.742754+09:00",
       "kind": "extra",
       "chars": 150,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1129-x030",
@@ -1347,7 +1394,8 @@
       "posted_at": "2026-11-30T00:31:20.102746+09:00",
       "kind": "extra",
       "chars": 110,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-x630",
@@ -1365,7 +1413,8 @@
       "posted_at": "2026-11-30T06:31:18.489698+09:00",
       "kind": "extra",
       "chars": 88,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-830",
@@ -1383,7 +1432,8 @@
       "posted_at": "2026-11-30T08:31:21.079959+09:00",
       "kind": "main",
       "chars": 249,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "instagram-1201-900",
@@ -1391,15 +1441,16 @@
       "topic": "呼吸の浅さと胸まわり",
       "first_line": "最近、ため息ばかり出ている気がする。",
       "metrics": {
-        "likes": 2,
+        "likes": 3,
         "comments": 0
       },
-      "score": 2.0,
+      "score": 3.0,
       "scheduled_at": "2026-11-30T09:00:00+09:00",
       "posted_at": "2026-11-30T09:01:02.743734+09:00",
       "kind": "main",
       "chars": 873,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-x1030",
@@ -1417,7 +1468,8 @@
       "posted_at": "2026-11-30T10:31:19.533780+09:00",
       "kind": "extra",
       "chars": 145,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-x1230",
@@ -1435,7 +1487,8 @@
       "posted_at": "2026-11-30T12:31:26.505615+09:00",
       "kind": "extra",
       "chars": 132,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-x1430",
@@ -1453,7 +1506,8 @@
       "posted_at": "2026-11-30T14:31:26.444658+09:00",
       "kind": "extra",
       "chars": 163,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-x1630",
@@ -1471,7 +1525,8 @@
       "posted_at": "2026-11-30T16:31:23.573026+09:00",
       "kind": "extra",
       "chars": 142,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-x1830",
@@ -1489,7 +1544,8 @@
       "posted_at": "2026-11-30T18:31:23.321976+09:00",
       "kind": "extra",
       "chars": 147,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-x2030",
@@ -1507,7 +1563,8 @@
       "posted_at": "2026-11-30T20:31:21.225874+09:00",
       "kind": "extra",
       "chars": 161,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1130-x2230",
@@ -1885,7 +1942,8 @@
       "posted_at": "2026-12-02T06:31:25.544649+09:00",
       "kind": "extra",
       "chars": 100,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-830",
@@ -1903,7 +1961,8 @@
       "posted_at": "2026-12-02T08:31:31.865761+09:00",
       "kind": "main",
       "chars": 233,
-      "has_url": true
+      "has_url": true,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x1030",
@@ -1921,7 +1980,8 @@
       "posted_at": "2026-12-02T10:31:29.147017+09:00",
       "kind": "extra",
       "chars": 163,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x1230",
@@ -1939,7 +1999,8 @@
       "posted_at": "2026-12-02T12:31:22.448081+09:00",
       "kind": "extra",
       "chars": 140,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x1430",
@@ -1957,7 +2018,8 @@
       "posted_at": "2026-12-02T14:31:20.986813+09:00",
       "kind": "extra",
       "chars": 157,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x1630",
@@ -1975,7 +2037,8 @@
       "posted_at": "2026-12-02T16:31:17.467995+09:00",
       "kind": "extra",
       "chars": 154,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x1830",
@@ -1993,7 +2056,8 @@
       "posted_at": "2026-12-02T18:31:20.198308+09:00",
       "kind": "extra",
       "chars": 150,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x2030",
@@ -2011,7 +2075,8 @@
       "posted_at": "2026-12-02T20:31:22.337567+09:00",
       "kind": "extra",
       "chars": 147,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x2230",
@@ -2029,7 +2094,8 @@
       "posted_at": "2026-12-02T22:31:20.239602+09:00",
       "kind": "extra",
       "chars": 136,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x030",
@@ -2047,7 +2113,8 @@
       "posted_at": "2026-12-03T00:31:31.393858+09:00",
       "kind": "extra",
       "chars": 117,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1203-x630",
@@ -2065,7 +2132,8 @@
       "posted_at": "2026-12-03T06:31:20.418565+09:00",
       "kind": "extra",
       "chars": 86,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1203-830",
@@ -2083,7 +2151,8 @@
       "posted_at": "2026-12-03T08:31:21.361186+09:00",
       "kind": "main",
       "chars": 204,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1203-x1030",
@@ -2315,17 +2384,18 @@
       "topic": "朝のひとこと",
       "first_line": "目は覚めたのに、からだはまだ布団の中にいるみたい。",
       "metrics": {
-        "views": 1,
-        "likes": 0,
+        "views": 2,
+        "likes": 1,
         "replies": 0,
         "reposts": 0
       },
-      "score": 0.0,
+      "score": 1.0,
       "scheduled_at": "2026-12-04T06:30:00+09:00",
       "posted_at": "2026-12-04T06:31:20.819011+09:00",
       "kind": "extra",
       "chars": 83,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1204-830",
@@ -2343,7 +2413,8 @@
       "posted_at": "2026-12-04T08:31:19.810808+09:00",
       "kind": "main",
       "chars": 238,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1204-x1030",
@@ -2351,7 +2422,7 @@
       "topic": "息を止めている小さな気づき",
       "first_line": "気づいたら、息を止めてスマホを見ていた。",
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -2361,7 +2432,8 @@
       "posted_at": "2026-12-04T10:31:24.364408+09:00",
       "kind": "extra",
       "chars": 165,
-      "has_url": false
+      "has_url": false,
+      "checkpoints": {}
     },
     {
       "id": "threads-1204-x1230",
@@ -2369,31 +2441,146 @@
       "topic": "昼休みの肩まわし",
       "first_line": "午後のだるさ、昼休みに少しだけゆるめてみませんか。",
       "metrics": {
-        "views": 0,
+        "views": 1,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "scheduled_at": "2026-12-04T12:30:00+09:00",
+      "posted_at": "2026-12-04T12:31:21.306123+09:00",
+      "kind": "extra",
+      "chars": 151,
+      "has_url": false,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1204-x1430",
+      "channel": "threads",
+      "topic": "マッサージ後に戻る理由のQ&A",
+      "first_line": "Q. マッサージのあとは楽なのに、数日でまた重くなるのはなぜ？",
+      "scheduled_at": "2026-12-04T14:30:00+09:00",
+      "posted_at": "2026-12-04T14:31:22.085980+09:00",
+      "kind": "extra",
+      "chars": 154,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0
       },
       "score": 0.0,
-      "scheduled_at": "2026-12-04T12:30:00+09:00",
-      "posted_at": "2026-12-04T12:31:21.306123+09:00",
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1204-x1630",
+      "channel": "threads",
+      "topic": "スマホの裏アプリのたとえ",
+      "first_line": "画面を閉じたはずなのに、スマホの電池がどんどん減っている。",
+      "scheduled_at": "2026-12-04T16:30:00+09:00",
+      "posted_at": "2026-12-04T16:31:19.300610+09:00",
       "kind": "extra",
-      "chars": 151,
-      "has_url": false
+      "chars": 186,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1204-x1830",
+      "channel": "threads",
+      "topic": "帰り道の共感",
+      "first_line": "三島・沼津で働くみなさん、今日も一日おつかれさまでした。",
+      "scheduled_at": "2026-12-04T18:30:00+09:00",
+      "posted_at": "2026-12-04T18:31:19.450642+09:00",
+      "kind": "extra",
+      "chars": 139,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1204-x2030",
+      "channel": "threads",
+      "topic": "年齢のせいという思い込み",
+      "first_line": "「もう年だから、疲れが抜けないのは仕方ない」",
+      "scheduled_at": "2026-12-04T20:30:00+09:00",
+      "posted_at": "2026-12-04T20:31:21.856263+09:00",
+      "kind": "extra",
+      "chars": 164,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1204-x2230",
+      "channel": "threads",
+      "topic": "寝る前の呼吸",
+      "first_line": "布団に入ったら、片手をおなかに置いて。",
+      "scheduled_at": "2026-12-04T22:30:00+09:00",
+      "posted_at": "2026-12-04T22:31:24.137533+09:00",
+      "kind": "extra",
+      "chars": 126,
+      "has_url": false,
+      "metrics": {
+        "views": 21,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1204-x030",
+      "channel": "threads",
+      "topic": "夜の保存用セルフケア（足首）＋明日の予告",
+      "first_line": "【保存用】布団に入っても、足先が冷たくて眠れない夜に。",
+      "scheduled_at": "2026-12-05T00:30:00+09:00",
+      "posted_at": "2026-12-05T00:31:21.249064+09:00",
+      "kind": "extra",
+      "chars": 150,
+      "has_url": false,
+      "metrics": {
+        "views": 8,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
-    "threads": {
-      "ok": 38,
-      "failed": 0,
-      "reasons": []
-    },
     "instagram": {
       "ok": 0,
-      "failed": 1,
+      "failed": 12,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
+    },
+    "threads": {
+      "ok": 106,
+      "failed": 0,
+      "reasons": []
     }
   }
 }
