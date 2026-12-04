@@ -22,7 +22,7 @@ EXTRA = [
 
 
 def _prompt(cfg, main, day, nxt):
-    from .generate import clinic_block, strategy_block, rules_block
+    from .generate import clinic_block, strategy_block, rules_block, improvements_block
     roles = "\n".join(f"- id=threads-{day:%m%d}-x{t.replace(':','')} / {t} / 役割: {r}" for t, _, r in EXTRA)
     return f"""あなたは「{cfg['clinic']['name']}」のThreads担当です。
 今日（{day:%m月%d日}）の本投稿は下のとおりです。このテーマに沿って、同じ日に流す追加投稿を{len(EXTRA)}本作ってください。
@@ -37,8 +37,10 @@ def _prompt(cfg, main, day, nxt):
 
 {strategy_block(cfg)}
 
+{improvements_block()}
+
 ## 書き方（全投稿共通）
-- 話し言葉で1文を短く、1〜2行ごとに改行。宣伝色は薄く、URLは書かない。ハッシュタグは付けない
+- 話し言葉で1文を短く、1〜2行ごとに改行。宣伝色は薄く、URLは書かない。ハッシュタグ（トピックタグ）は付けても1つだけ（付けるかどうかは改善ルールに従う）
 - 地域名（三島・三島駅・沼津・長泉など）を全投稿に必ず1つ入れる（SEO・AI検索対策）。「三島駅南口のCreaでは」「三島で働く方も」のように自然に
 - 1投稿に1つのことだけ。同じ書き出し・同じ締めを繰り返さない
 - お客様の声・体験談・実在しない出来事や数字は書かない

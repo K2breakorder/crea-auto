@@ -72,6 +72,16 @@ def performance_summary():
     return top + "\n" + low
 
 
+def improvements_block():
+    """毎朝の改善タスクが数字から割り出した改善ルール（knowledge/improvements.md）"""
+    f = DATA.parent / "knowledge" / "improvements.md"
+    try:
+        txt = f.read_text(encoding="utf-8").strip()
+    except Exception:
+        return ""
+    return f"## 数字から割り出した改善ルール（最優先で守る。法規ルールとは矛盾させない）\n{txt[:3000]}" if txt else ""
+
+
 def best_example(ch):
     """この媒体で一番反応が良かった投稿の本文を、型の手本として1本だけ返す"""
     perf = load_json(DATA / "performance.json", {"posts": []})
@@ -258,6 +268,8 @@ def build_channel_prompt(cfg, ch, slots, theme, notes):
 </latest_notes>
 
 {best_example(ch)}
+
+{improvements_block()}
 
 ## 書き方
 {CHANNEL_GUIDE[ch]}

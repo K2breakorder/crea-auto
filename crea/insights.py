@@ -1,7 +1,7 @@
 """投稿の反応を集めて data/performance.json に記録 → 次週の生成で「伸びた型」を増やす
 （毎週の生成の直前に実行）"""
 import os, requests
-from .common import DATA, DRY_RUN, all_queue_items, save_json, notify
+from .common import DATA, DRY_RUN, all_queue_items, save_json, load_json, notify, now
 
 IG_VER = os.environ.get("IG_API_VERSION", "v23.0")
 IG_HOST = os.environ.get("IG_API_HOST") or "graph.facebook.com"
@@ -36,7 +36,7 @@ def threads_metrics(mid, tok):
     return m, round(score, 1)
 
 
-def main():
+def main(report=True):
     if DRY_RUN:
         print("DRY_RUN: 実績取得はスキップ"); return
     ig_tok, th_tok = os.environ.get("IG_ACCESS_TOKEN"), os.environ.get("THREADS_ACCESS_TOKEN")
@@ -53,9 +53,12 @@ def main():
             else:
                 continue
             posts.append({"id": it["id"], "channel": it["channel"], "topic": it.get("topic"),
-                          "first_line": it["text"].split("\n")[0][:60], "metrics": m, "score": s})
-    save_json(DATA / "performance.json", {"posts": posts[-200:]})
-    if posts:
+                          "first_line": it["text"].split("\n")[0][:60], "metrics": m, "score": s,
+                          "scheduled_at": it.get("scheduled_at"), "posted_at": it.get("posted_at"),
+                          "kind": "extra" if it.get("extra_of") else "main",
+                          "chars": len(it["text"]), "has_url": "http" in it["text"]})
+    save_json(DATA / "performance.json", {"updated_at": now().isoformat(), "posts": posts[-300:]})
+    if posts and report:
         top = sorted(posts, key=lambda p: p["score"], reverse=True)[:3]
         notify("先週までの反応レポート", "伸びた投稿 TOP3\n" + "\n".join(
             f"・[{p['channel']}] {p['topic']} … {p['metrics']}" for p in top))
