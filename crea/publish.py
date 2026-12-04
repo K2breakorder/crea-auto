@@ -9,6 +9,16 @@ from . import compliance, publishers as P
 GRACE_HOURS = 12  # 予約時刻から12時間以上遅れたものは出さない（古い話題を防ぐ）
 
 
+def ensure_region(text, it, cfg):
+    """地域名（SEO・AI検索対策で全媒体必須）が本文に無ければ、最後に一言足す（取りこぼし防止）"""
+    kws = (cfg.get("strategy") or {}).get("local_keywords") or ["三島"]
+    full = it.get("title", "") + text
+    if any(k in full for k in kws):
+        return text
+    return text.rstrip() + ("\n\n📍三島駅南口のCreaより" if it["channel"] == "threads"
+                            else "\n\n📍三島駅南口 徒歩3分のCreaより")
+
+
 def clean_text(t):
     """店舗情報から電話番号の行と、LINEの後ろの特典カッコ書きを取り除く"""
     t = re.sub(r"^.*(TEL|電話|☎)[^\n]*\d{2,4}-\d{2,4}-\d{3,4}.*\n?", "", t, flags=re.M)
@@ -90,7 +100,7 @@ def main():
                 it["status"] = "expired"; changed = True; continue
             if done_today >= cfg["safety"]["max_posts_per_day"]:
                 break
-            it["text"] = clean_text(it["text"])
+            it["text"] = ensure_region(clean_text(it["text"]), it, cfg)
             # 投稿直前にもう一度NGチェック（手で直した場合も安全に）
             full = (it.get("title", "") + "\n" + it["text"]) if it["channel"] in ("hpb_blog", "ameblo") else it["text"]
             ng = compliance.check(full, it["channel"])
