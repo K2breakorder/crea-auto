@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:13:41.633701+09:00",
+  "updated_at": "2026-12-06T05:56:22.226408+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -2564,7 +2564,7 @@
       "topic": "朝のひとこと",
       "first_line": "目は覚めたのに、からだはまだ布団の中にいるみたい。",
       "metrics": {
-        "views": 2,
+        "views": 4,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -2837,18 +2837,225 @@
           "at": "2026-12-06T01:00:50.826451+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1205-x630",
+      "channel": "threads",
+      "topic": "朝の心の声",
+      "first_line": "ちゃんと寝たはずなのに、起き上がる前からもう肩が重い。",
+      "scheduled_at": "2026-12-05T06:30:00+09:00",
+      "posted_at": "2026-12-05T06:31:20.228896+09:00",
+      "kind": "extra",
+      "chars": 97,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-830",
+      "channel": "threads",
+      "topic": "自分のことはいつも後回し（C：自分のための休日＋LINE）",
+      "first_line": "土曜の朝、予定を詰め込まずに、まずは温かいお茶を一杯。",
+      "scheduled_at": "2026-12-05T08:30:00+09:00",
+      "posted_at": "2026-12-05T08:31:34.703549+09:00",
+      "kind": "main",
+      "chars": 204,
+      "has_url": true,
+      "metrics": {
+        "views": 1,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-1205-900",
+      "channel": "instagram",
+      "topic": "夕方の目の奥の重さ｜しのぐ道と整える道",
+      "first_line": "夕方になると、目の奥がズーンと重くないですか？",
+      "scheduled_at": "2026-12-05T09:00:00+09:00",
+      "posted_at": "2026-12-05T09:01:01.414866+09:00",
+      "kind": "main",
+      "chars": 820,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-x1030",
+      "channel": "threads",
+      "topic": "予定を埋めるくせ",
+      "first_line": "空いた時間を見つけると、つい何かで埋めていませんか？",
+      "scheduled_at": "2026-12-05T10:30:00+09:00",
+      "posted_at": "2026-12-05T10:31:35.035702+09:00",
+      "kind": "extra",
+      "chars": 169,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-x1230",
+      "channel": "threads",
+      "topic": "昼休みの肩セルフケア",
+      "first_line": "気づいたら、肩が耳に近づいていませんか？",
+      "scheduled_at": "2026-12-05T12:30:00+09:00",
+      "posted_at": "2026-12-05T12:31:17.231797+09:00",
+      "kind": "extra",
+      "chars": 167,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-x1430",
+      "channel": "threads",
+      "topic": "異常なしでも続く不調",
+      "first_line": "Q. 病院で「異常なし」と言われたのに、肩や腰の重さが続くのは気のせいですか？",
+      "scheduled_at": "2026-12-05T14:30:00+09:00",
+      "posted_at": "2026-12-05T14:31:28.379617+09:00",
+      "kind": "extra",
+      "chars": 192,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-x1630",
+      "channel": "threads",
+      "topic": "服の裾のたとえ",
+      "first_line": "セーターの裾を片側だけ引っぱると、反対の肩のあたりにシワが寄りませんか？",
+      "scheduled_at": "2026-12-05T16:30:00+09:00",
+      "posted_at": "2026-12-05T16:31:23.976746+09:00",
+      "kind": "extra",
+      "chars": 155,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-x1830",
+      "channel": "threads",
+      "topic": "帰り道の足の重さ",
+      "first_line": "今日もちゃんとやりきった。なのに、三島駅からの帰り道、足がやけに重い。",
+      "scheduled_at": "2026-12-05T18:30:00+09:00",
+      "posted_at": "2026-12-05T18:31:23.733827+09:00",
+      "kind": "extra",
+      "chars": 144,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 2.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-x2030",
+      "channel": "threads",
+      "topic": "年齢のせいという思い込み",
+      "first_line": "「もう年だから、仕方ない」",
+      "scheduled_at": "2026-12-05T20:30:00+09:00",
+      "posted_at": "2026-12-05T20:31:21.373601+09:00",
+      "kind": "extra",
+      "chars": 167,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-x2230",
+      "channel": "threads",
+      "topic": "寝る前の呼吸",
+      "first_line": "布団に入っても、頭が動き続けている夜に。",
+      "scheduled_at": "2026-12-05T22:30:00+09:00",
+      "posted_at": "2026-12-05T22:31:17.278069+09:00",
+      "kind": "extra",
+      "chars": 184,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1205-x030",
+      "channel": "threads",
+      "topic": "夜の保存用セルフケア（首の後ろ）＋明日の予告",
+      "first_line": "【保存用】寝る前、首の後ろを手のひらで温める30秒。",
+      "scheduled_at": "2026-12-06T00:30:00+09:00",
+      "posted_at": "2026-12-06T00:31:17.851938+09:00",
+      "kind": "extra",
+      "chars": 151,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 12,
+      "failed": 13,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
     },
     "threads": {
-      "ok": 136,
+      "ok": 116,
       "failed": 0,
       "reasons": []
     }

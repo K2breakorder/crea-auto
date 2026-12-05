@@ -146,13 +146,21 @@
     },
     "2026-12-02": {
       "maps": 9,
-      "search": 0,
+      "search": 14,
       "calls": 0,
       "directions": 2,
-      "website": 0,
-      "impressions": 9
+      "website": 2,
+      "impressions": 23
     },
     "2026-12-03": {
+      "maps": 0,
+      "search": 0,
+      "calls": 0,
+      "directions": 1,
+      "website": 0,
+      "impressions": 0
+    },
+    "2026-12-04": {
       "maps": 0,
       "search": 0,
       "calls": 0,
@@ -160,7 +168,7 @@
       "website": 0,
       "impressions": 0
     },
-    "2026-12-04": {
+    "2026-12-05": {
       "maps": 0,
       "search": 0,
       "calls": 0,
@@ -1483,17 +1491,17 @@
         },
         {
           "maps": 9,
-          "search": 0,
+          "search": 14,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 9,
+          "website": 2,
+          "impressions": 23,
           "date": "2026-12-02",
           "offset": 3
         }
       ],
       "before_avg": 16.3,
-      "after_avg": 14.2,
+      "after_avg": 17.8,
       "complete": true
     },
     "instagram-1201-900-gbp": {
@@ -1553,11 +1561,11 @@
         },
         {
           "maps": 9,
-          "search": 0,
+          "search": 14,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 9,
+          "website": 2,
+          "impressions": 23,
           "date": "2026-12-02",
           "offset": 2
         },
@@ -1565,7 +1573,7 @@
           "maps": 0,
           "search": 0,
           "calls": 0,
-          "directions": 0,
+          "directions": 1,
           "website": 0,
           "impressions": 0,
           "date": "2026-12-03",
@@ -1573,7 +1581,7 @@
         }
       ],
       "before_avg": 17.0,
-      "after_avg": 9.2,
+      "after_avg": 12.8,
       "complete": true
     },
     "instagram-1202-900-gbp": {
@@ -1623,11 +1631,11 @@
         },
         {
           "maps": 9,
-          "search": 0,
+          "search": 14,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 9,
+          "website": 2,
+          "impressions": 23,
           "date": "2026-12-02",
           "offset": 1
         },
@@ -1635,7 +1643,7 @@
           "maps": 0,
           "search": 0,
           "calls": 0,
-          "directions": 0,
+          "directions": 1,
           "website": 0,
           "impressions": 0,
           "date": "2026-12-03",
@@ -1653,7 +1661,7 @@
         }
       ],
       "before_avg": 18.0,
-      "after_avg": 5.2,
+      "after_avg": 8.8,
       "complete": true
     },
     "gbp-1201-1000": {
@@ -1703,11 +1711,11 @@
         },
         {
           "maps": 9,
-          "search": 0,
+          "search": 14,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 9,
+          "website": 2,
+          "impressions": 23,
           "date": "2026-12-02",
           "offset": 1
         },
@@ -1715,7 +1723,7 @@
           "maps": 0,
           "search": 0,
           "calls": 0,
-          "directions": 0,
+          "directions": 1,
           "website": 0,
           "impressions": 0,
           "date": "2026-12-03",
@@ -1733,7 +1741,7 @@
         }
       ],
       "before_avg": 18.0,
-      "after_avg": 5.2,
+      "after_avg": 8.8,
       "complete": true
     },
     "gbp-1203-1000": {
@@ -1763,11 +1771,11 @@
         },
         {
           "maps": 9,
-          "search": 0,
+          "search": 14,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 9,
+          "website": 2,
+          "impressions": 23,
           "date": "2026-12-02",
           "offset": -1
         },
@@ -1775,7 +1783,7 @@
           "maps": 0,
           "search": 0,
           "calls": 0,
-          "directions": 0,
+          "directions": 1,
           "website": 0,
           "impressions": 0,
           "date": "2026-12-03",
@@ -1792,6 +1800,12 @@
           "offset": 1
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-05",
           "offset": 2
         },
@@ -1800,15 +1814,77 @@
           "offset": 3
         }
       ],
-      "before_avg": 12.3,
+      "before_avg": 17.0,
+      "after_avg": 0.0,
+      "complete": false
+    },
+    "gbp-1205-900": {
+      "date": "2026-12-05",
+      "kind": "gbp",
+      "topic": "入浴前後の温度差と、原因がはっきりしない不調の相談",
+      "days": [
+        {
+          "maps": 9,
+          "search": 14,
+          "calls": 0,
+          "directions": 2,
+          "website": 2,
+          "impressions": 23,
+          "date": "2026-12-02",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-03",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-04",
+          "offset": -1
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-05",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-06",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-07",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-08",
+          "offset": 3
+        }
+      ],
+      "before_avg": 7.7,
       "after_avg": 0.0,
       "complete": false
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-05T06:14:15.047572+09:00",
+    "at": "2026-12-06T05:56:58.378245+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-05T06:14:15.049371+09:00"
+  "updated_at": "2026-12-06T05:56:58.380591+09:00"
 }
