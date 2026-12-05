@@ -1008,8 +1008,12 @@
       "channel": "gbp",
       "scheduled_at": "2026-12-05T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "image": "gbp-1205-900-2026.jpg"
+      "status": "posted",
+      "image": "gbp-1205-900-2026.jpg",
+      "posted_at": "2026-12-05T09:00:53.073833+09:00",
+      "result": {
+        "post_name": "accounts/118437616474757454249/locations/10811346000007817870/localPosts/3643231383901144738"
+      }
     },
     {
       "id": "instagram-1205-900",
@@ -1022,12 +1026,16 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-05T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "posted",
       "stage": "③",
       "image": "instagram-1205-900-2026.jpg",
       "gbp_mirror": {
         "status": "skip",
         "reason": "同じ日にGoogleマップ投稿（gbp-1205-900）があるため"
+      },
+      "posted_at": "2026-12-05T09:01:01.414866+09:00",
+      "result": {
+        "media_id": "18150591157569901"
       }
     },
     {
