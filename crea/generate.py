@@ -15,6 +15,7 @@ CHANNEL_GUIDE = {
                  "キャプションは1行目で手を止めさせる→共感→からだの仕組みの解説→今日からできるセルフケア1つ→"
                  "行動のお願いは『💬コメントに「相談」と書いてくださった方に、LINEのご相談窓口をDMでお送りします』を基本にする（保存のお願いを添えてもよい）→店舗情報→ハッシュタグ5個以内（#三島 #三島駅 など地域名を含める）。600〜1000字。",
     "threads": "Threads投稿。350字以内（絶対に400字を超えない）。話し言葉で1文を短くし、1〜2行ごとに改行する。1つの気づきだけを伝える。ハッシュタグは0〜1個。"
+               "1行目で誰に何の話か分かるようにし（40字以内）、3〜5行ごとに空行を入れ、本文の最後は読者への問いかけ（？）で終える（ハッシュタグ・URLはその後ろ）。AIっぽい言い回しは使わない。"
                "宣伝色は薄くする。Threadsは『3日セット』でLINE登録につなげる（各枠の担当段階A/B/C/Dの役割は下の『Threadsの3日セット』に従う）。"
                "LINEのURLを書くのは担当段階Cの枠だけ。それ以外の枠はURLを書かない。"
                "地域名（三島・三島駅など）を必ず1つ入れる。",
@@ -449,6 +450,16 @@ def main():
             it["text"] = ai_fix(cfg, it, issues)
             full = (it.get("title", "") + "\n" + it["text"]) if ch in ("hpb_blog", "ameblo") else it["text"]
             issues = compliance.check(full, ch)
+        if ch == "threads" and not issues and not (DRY_RUN and not os.environ.get("ANTHROPIC_API_KEY")):
+            from . import threads_style
+            st = threads_style.check(it["text"])
+            if st:  # 読まれる型（5点チェック）に合わなければAIで直す。直した結果が法規NGなら元に戻す
+                try:
+                    fixed = call_claude(threads_style.fix_prompt(it["text"], st), cfg["ai"]["review_model"], max_tokens=2000).strip()
+                    if fixed and not compliance.check(fixed, ch):
+                        it["text"] = fixed
+                except Exception:
+                    pass
         it["compliance"] = issues
         it["status"] = "held" if (issues and cfg["safety"]["hold_on_any_ng"]) else "pending"
         if it["status"] == "held":

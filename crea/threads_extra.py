@@ -5,7 +5,7 @@
 """
 import datetime as dt, json
 from .common import config, now, all_queue_items, save_json, notify
-from . import compliance
+from . import compliance, threads_style
 
 # 追加投稿の時刻と役割（本投稿8:30と合わせて1日10本・2時間おき）
 EXTRA = [
@@ -17,7 +17,7 @@ EXTRA = [
     ("18:30", 0, "夕方の疲れ・帰り道の心の声への共感。否定せず、頑張りを肯定する（100〜200字）"),
     ("20:30", 0, "思い込みを静かに崩す一言（「年齢のせい」「我慢するしかない」など）。数字や断言は使わない（120〜220字）"),
     ("22:30", 0, "寝る前にできる呼吸かストレッチ1つ（100〜200字）"),
-    ("0:30",  1, "1日のしめくくり。明日の本投稿のテーマを予告し、「当てはまる人はコメントで教えてください」と結ぶ（80〜160字）"),
+    ("0:30",  1, "1日のしめくくり。明日の本投稿のテーマを予告し、最後は「当てはまる人はいますか？」のような問いかけで結ぶ（80〜160字）"),
 ]
 
 
@@ -48,6 +48,8 @@ def _prompt(cfg, main, day, nxt):
 - お客様の声・体験談・実在しない出来事や数字は書かない
 
 {rules_block()}
+
+{threads_style.RULES}
 
 ## 投稿枠
 {roles}
@@ -105,6 +107,16 @@ def fill(cfg=None, days_ahead=2):
                     ng = compliance.check(item["text"], "threads")
                 except Exception:
                     pass
+            if not ng:
+                st = threads_style.check(item["text"])
+                if st:  # 5点チェックに合わなければAIで直す（法規NGになるなら元のまま）
+                    try:
+                        fixed = call_claude(threads_style.fix_prompt(item["text"], st),
+                                            cfg["ai"]["review_model"], max_tokens=2000).strip()
+                        if fixed and not compliance.check(fixed, "threads"):
+                            item["text"] = fixed
+                    except Exception:
+                        pass
             if ng:
                 item.update(status="held", compliance=ng)
             q["items"].append(item)
