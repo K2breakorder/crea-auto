@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:56:22.226408+09:00",
+  "updated_at": "2026-12-07T02:53:20.350469+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -3220,7 +3220,7 @@
       "chars": 144,
       "has_url": false,
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 2,
         "replies": 0,
         "reposts": 0
@@ -3320,18 +3320,225 @@
           "at": "2026-12-07T00:31:41.865077+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1206-x630",
+      "channel": "threads",
+      "topic": "朝のひとこと",
+      "first_line": "「ちゃんと寝たのに、起きた瞬間からだが重い」",
+      "scheduled_at": "2026-12-06T06:30:00+09:00",
+      "posted_at": "2026-12-06T06:31:22.561232+09:00",
+      "kind": "extra",
+      "chars": 104,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-830",
+      "channel": "threads",
+      "topic": "D：我慢する私から、からだを大切にする私へ",
+      "first_line": "日曜の朝、肩が少しでも下がっていますか？",
+      "scheduled_at": "2026-12-06T08:30:00+09:00",
+      "posted_at": "2026-12-06T09:01:38.155970+09:00",
+      "kind": "main",
+      "chars": 163,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-1206-900",
+      "channel": "instagram",
+      "topic": "朝、靴下を履くときの腰｜気づきの物語",
+      "first_line": "朝、靴下を履くときに腰がピキッと固まりませんか？",
+      "scheduled_at": "2026-12-06T09:00:00+09:00",
+      "posted_at": "2026-12-06T09:01:48.812198+09:00",
+      "kind": "main",
+      "chars": 761,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-x1030",
+      "channel": "threads",
+      "topic": "休みの日も動いてしまうくせ",
+      "first_line": "休みの日なのに、結局ずっと動いていた。",
+      "scheduled_at": "2026-12-06T10:30:00+09:00",
+      "posted_at": "2026-12-06T10:31:18.704281+09:00",
+      "kind": "extra",
+      "chars": 183,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-x1230",
+      "channel": "threads",
+      "topic": "昼休みの座ったままリセット",
+      "first_line": "昼休み、座ったまま肩をストンと落として。",
+      "scheduled_at": "2026-12-06T12:30:00+09:00",
+      "posted_at": "2026-12-06T12:31:23.789912+09:00",
+      "kind": "extra",
+      "chars": 176,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-x1430",
+      "channel": "threads",
+      "topic": "休んでも疲れが抜けないのは年のせい？",
+      "first_line": "Q.「ちゃんと休んでるのに抜けない…年のせい？」",
+      "scheduled_at": "2026-12-06T14:30:00+09:00",
+      "posted_at": "2026-12-06T14:31:16.325937+09:00",
+      "kind": "extra",
+      "chars": 199,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-x1630",
+      "channel": "threads",
+      "topic": "充電のたとえ話",
+      "first_line": "日曜の夕方、横になっていたのに肩が重いまま。",
+      "scheduled_at": "2026-12-06T16:30:00+09:00",
+      "posted_at": "2026-12-06T16:31:20.365985+09:00",
+      "kind": "extra",
+      "chars": 200,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-x1830",
+      "channel": "threads",
+      "topic": "帰り道の共感と口コミのお願い",
+      "first_line": "日曜の夕方、ふくらはぎがパンパンのまま家に着いた。",
+      "scheduled_at": "2026-12-06T18:30:00+09:00",
+      "posted_at": "2026-12-06T18:31:21.991733+09:00",
+      "kind": "extra",
+      "chars": 178,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-x2030",
+      "channel": "threads",
+      "topic": "我慢するしかないという思い込み",
+      "first_line": "お風呂上がり、肩に力が入ったままなのに気づく夜。",
+      "scheduled_at": "2026-12-06T20:30:00+09:00",
+      "posted_at": "2026-12-06T20:31:19.039149+09:00",
+      "kind": "extra",
+      "chars": 211,
+      "has_url": false,
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-x2230",
+      "channel": "threads",
+      "topic": "寝る前のお腹の呼吸",
+      "first_line": "布団に入ったら、両手をお腹にのせて。",
+      "scheduled_at": "2026-12-06T22:30:00+09:00",
+      "posted_at": "2026-12-06T22:31:22.399581+09:00",
+      "kind": "extra",
+      "chars": 181,
+      "has_url": false,
+      "metrics": {
+        "views": 5,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1206-x030",
+      "channel": "threads",
+      "topic": "日曜の夜の肩のリセット＋明日の予告",
+      "first_line": "【保存用】寝る前の30秒、肩を耳に近づけてストン。",
+      "scheduled_at": "2026-12-07T00:30:00+09:00",
+      "posted_at": "2026-12-07T00:32:17.413771+09:00",
+      "kind": "extra",
+      "chars": 143,
+      "has_url": false,
+      "metrics": {
+        "views": 6,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 15,
+      "failed": 14,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
     },
     "threads": {
-      "ok": 146,
+      "ok": 126,
       "failed": 0,
       "reasons": []
     }

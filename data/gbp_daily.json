@@ -153,12 +153,12 @@
       "impressions": 23
     },
     "2026-12-03": {
-      "maps": 0,
-      "search": 0,
+      "maps": 11,
+      "search": 16,
       "calls": 0,
       "directions": 1,
       "website": 0,
-      "impressions": 0
+      "impressions": 27
     },
     "2026-12-04": {
       "maps": 0,
@@ -175,9 +175,79 @@
       "directions": 0,
       "website": 0,
       "impressions": 0
+    },
+    "2026-12-06": {
+      "maps": 0,
+      "search": 0,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 0
     }
   },
   "post_windows": {
+    "gbp-mirror-1206-900": {
+      "date": "2026-12-06",
+      "kind": "gbp",
+      "topic": "朝、靴下を履くときの腰｜気づきの物語",
+      "days": [
+        {
+          "maps": 11,
+          "search": 16,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 27,
+          "date": "2026-12-03",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-04",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-05",
+          "offset": -1
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-06",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-07",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-08",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-09",
+          "offset": 3
+        }
+      ],
+      "before_avg": 9.0,
+      "after_avg": 0.0,
+      "complete": false
+    },
     "gbp-meo-1127-1000": {
       "date": "2026-11-27",
       "kind": "meo-night",
@@ -257,6 +327,68 @@
       "before_avg": 16.7,
       "after_avg": 16.8,
       "complete": true
+    },
+    "gbp-meo-1206-1000": {
+      "date": "2026-12-06",
+      "kind": "meo-night",
+      "topic": "裾野 整体 鍼灸 三島",
+      "days": [
+        {
+          "maps": 11,
+          "search": 16,
+          "calls": 0,
+          "directions": 1,
+          "website": 0,
+          "impressions": 27,
+          "date": "2026-12-03",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-04",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-05",
+          "offset": -1
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-06",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-07",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-08",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-09",
+          "offset": 3
+        }
+      ],
+      "before_avg": 9.0,
+      "after_avg": 0.0,
+      "complete": false
     },
     "gbp-1110-1000": {
       "date": "2026-11-10",
@@ -1570,18 +1702,18 @@
           "offset": 2
         },
         {
-          "maps": 0,
-          "search": 0,
+          "maps": 11,
+          "search": 16,
           "calls": 0,
           "directions": 1,
           "website": 0,
-          "impressions": 0,
+          "impressions": 27,
           "date": "2026-12-03",
           "offset": 3
         }
       ],
       "before_avg": 17.0,
-      "after_avg": 12.8,
+      "after_avg": 19.5,
       "complete": true
     },
     "instagram-1202-900-gbp": {
@@ -1640,12 +1772,12 @@
           "offset": 1
         },
         {
-          "maps": 0,
-          "search": 0,
+          "maps": 11,
+          "search": 16,
           "calls": 0,
           "directions": 1,
           "website": 0,
-          "impressions": 0,
+          "impressions": 27,
           "date": "2026-12-03",
           "offset": 2
         },
@@ -1661,7 +1793,7 @@
         }
       ],
       "before_avg": 18.0,
-      "after_avg": 8.8,
+      "after_avg": 15.5,
       "complete": true
     },
     "gbp-1201-1000": {
@@ -1720,12 +1852,12 @@
           "offset": 1
         },
         {
-          "maps": 0,
-          "search": 0,
+          "maps": 11,
+          "search": 16,
           "calls": 0,
           "directions": 1,
           "website": 0,
-          "impressions": 0,
+          "impressions": 27,
           "date": "2026-12-03",
           "offset": 2
         },
@@ -1741,7 +1873,7 @@
         }
       ],
       "before_avg": 18.0,
-      "after_avg": 8.8,
+      "after_avg": 15.5,
       "complete": true
     },
     "gbp-1203-1000": {
@@ -1780,12 +1912,12 @@
           "offset": -1
         },
         {
-          "maps": 0,
-          "search": 0,
+          "maps": 11,
+          "search": 16,
           "calls": 0,
           "directions": 1,
           "website": 0,
-          "impressions": 0,
+          "impressions": 27,
           "date": "2026-12-03",
           "offset": 0
         },
@@ -1810,13 +1942,19 @@
           "offset": 2
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-06",
           "offset": 3
         }
       ],
       "before_avg": 17.0,
-      "after_avg": 0.0,
-      "complete": false
+      "after_avg": 6.8,
+      "complete": true
     },
     "gbp-1205-900": {
       "date": "2026-12-05",
@@ -1834,12 +1972,12 @@
           "offset": -3
         },
         {
-          "maps": 0,
-          "search": 0,
+          "maps": 11,
+          "search": 16,
           "calls": 0,
           "directions": 1,
           "website": 0,
-          "impressions": 0,
+          "impressions": 27,
           "date": "2026-12-03",
           "offset": -2
         },
@@ -1864,6 +2002,12 @@
           "offset": 0
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-06",
           "offset": 1
         },
@@ -1876,15 +2020,15 @@
           "offset": 3
         }
       ],
-      "before_avg": 7.7,
+      "before_avg": 16.7,
       "after_avg": 0.0,
       "complete": false
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-06T05:56:58.378245+09:00",
+    "at": "2026-12-07T02:54:25.572610+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-06T05:56:58.380591+09:00"
+  "updated_at": "2026-12-07T02:54:25.575315+09:00"
 }

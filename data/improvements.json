@@ -1,1 +1,57 @@
-{"items": []}
+{
+  "items": [
+    {
+      "title": "セルフケアのテーマを増やす",
+      "channel": "threads",
+      "dim": "theme_type",
+      "value": "セルフケア",
+      "change": "「その他」や「思い込みを崩す」にあたる投稿の一部を、すぐ試せる具体的なセルフケアの紹介に切り替える。やり方を1つに絞って短く書く。",
+      "metric": {
+        "name": "views",
+        "checkpoint": "7d"
+      },
+      "slot_move": null,
+      "baseline": {
+        "value": 8,
+        "n": 5
+      },
+      "evidence": {
+        "claude": "セルフケアはviews=6(8件・24h)、6(10件・72h)、8(5件・7d)で、全体の3.61/4.84/3.95を3つの時点とも上回っている。",
+        "numbers": "threads の theme_type=セルフケア: views（7d）平均 8（5件）／threads全体 平均 3.95（38件）"
+      },
+      "id": "imp-20261207-1",
+      "created": "2026-12-07",
+      "started": "2026-12-07",
+      "status": "試し中",
+      "judge_on": "2026-12-21",
+      "history": []
+    },
+    {
+      "title": "1行目を「体の場所＋場面」にそろえる",
+      "channel": "threads",
+      "dim": "first_line_style",
+      "value": "体の場所＋場面",
+      "change": "「その他」の1行目の一部を、体の場所と困る場面を組み合わせた書き出しに変える（例：「デスクで固まる肩〜」のように具体的な場面を入れる）。",
+      "metric": {
+        "name": "views",
+        "checkpoint": "7d"
+      },
+      "slot_move": null,
+      "baseline": {
+        "value": 5.2,
+        "n": 15
+      },
+      "evidence": {
+        "claude": "体の場所＋場面は72hでviews=7.67(6件)、7dで5.2(15件)と全体(4.84/3.95)より高く、「その他」は7dで2.6(10件)にとどまる。24hは2.67(3件)で全体より低く、時点によって差がある。",
+        "numbers": "threads の first_line_style=体の場所＋場面: views（7d）平均 5.2（15件）／threads全体 平均 3.95（38件）"
+      },
+      "id": "imp-20261207-2",
+      "created": "2026-12-07",
+      "started": "2026-12-07",
+      "status": "試し中",
+      "judge_on": "2026-12-21",
+      "history": []
+    }
+  ],
+  "updated_at": "2026-12-07T02:54:39.718151+09:00"
+}
