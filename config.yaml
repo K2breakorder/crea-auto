@@ -51,8 +51,8 @@ channels:
     slots: [{day: mon, time: "9:00"}, {day: tue, time: "9:00"}, {day: wed, time: "9:00"},
             {day: thu, time: "9:00"}, {day: fri, time: "9:00"}, {day: sat, time: "9:00"},
             {day: sun, time: "9:00"}]   # 毎日 朝9:00（2026-12-05から）
-    mirror_to_gbp: true   # Instagramと同じ内容・同時刻でGoogleマップにも投稿（Googleマップは1日1本まで。下の曜日とgbpの枠の日は転載しない）
-    no_mirror_weekdays: [fri, sun]   # crea-meo-night がGoogleマップに投稿する曜日（この日のInstagramは転載しない）
+    mirror_to_gbp: true   # 毎回、Instagramと同じ内容・同時刻でGoogleマップにも投稿する（2026-12-06〜 毎日。専用投稿・MEO夜間の日も転載する）
+    no_mirror_weekdays: [fri, sun]   # gbp.one_per_day: true の時だけ使う（crea-meo-night の投稿曜日は転載しない）
   threads:
     enabled: true
     slots: [{day: mon, time: "8:30"}, {day: tue, time: "8:30"}, {day: wed, time: "8:30"},
@@ -62,6 +62,7 @@ channels:
   gbp:            # Googleマップ（Googleビジネスプロフィール）
     enabled: true
     slots: [{day: tue, time: "10:00"}, {day: thu, time: "10:00"}, {day: sat, time: "9:00"}]  # MEO重視で週3本
+    one_per_day: false   # false＝Instagram転載と専用投稿・MEO夜間を両方出す（その日は2本）。true にすると1日1本に戻り、専用投稿の日は転載しない（2026-12-06 院長の判断で false）
   hpb_blog:       # ホットペッパーはAPIがないため、完成原稿をメールで届ける（貼り付け1分）
     enabled: true
     slots: [{day: mon, time: "8:00"}, {day: thu, time: "8:00"}]

@@ -193,11 +193,7 @@
       "scheduled_at": "2026-12-08T09:00:00+09:00",
       "compliance": [],
       "status": "pending",
-      "image": "instagram-1208-900-2026.jpg",
-      "gbp_mirror": {
-        "status": "skip",
-        "reason": "同じ日にGoogleマップ投稿（gbp-1208-1000）があるため"
-      }
+      "image": "instagram-1208-900-2026.jpg"
     },
     {
       "id": "gbp-1208-1000",
@@ -380,11 +376,7 @@
       "compliance": [],
       "status": "pending",
       "stage": "①",
-      "image": "instagram-1210-900-2026.jpg",
-      "gbp_mirror": {
-        "status": "skip",
-        "reason": "同じ日にGoogleマップ投稿（gbp-1210-1000）があるため"
-      }
+      "image": "instagram-1210-900-2026.jpg"
     },
     {
       "id": "gbp-1210-1000",
@@ -426,11 +418,7 @@
       "compliance": [],
       "status": "pending",
       "stage": "②",
-      "image": "instagram-1211-900-2026.jpg",
-      "gbp_mirror": {
-        "status": "skip",
-        "reason": "crea-meo-night のGoogleマップ投稿日（fri）のため"
-      }
+      "image": "instagram-1211-900-2026.jpg"
     },
     {
       "id": "threads-1212-830",
@@ -472,11 +460,7 @@
       "compliance": [],
       "status": "pending",
       "stage": "③",
-      "image": "instagram-1212-900-2026.jpg",
-      "gbp_mirror": {
-        "status": "skip",
-        "reason": "同じ日にGoogleマップ投稿（gbp-1212-900）があるため"
-      }
+      "image": "instagram-1212-900-2026.jpg"
     },
     {
       "id": "threads-1213-830",
@@ -504,11 +488,7 @@
       "compliance": [],
       "status": "pending",
       "stage": "①",
-      "image": "instagram-1213-900-2026.jpg",
-      "gbp_mirror": {
-        "status": "skip",
-        "reason": "crea-meo-night のGoogleマップ投稿日（sun）のため"
-      }
+      "image": "instagram-1213-900-2026.jpg"
     }
   ]
 }

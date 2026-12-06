@@ -1,4 +1,4 @@
-"""Instagram 毎日9:00・Googleマップ1日1本まで・週ファイルを上書きしない・1日の上限"""
+"""Instagram 毎日9:00・Googleマップへ毎回転載（one_per_day: false）／1日1本モード・週ファイルを上書きしない・1日の上限"""
 import datetime as dt
 import json
 
@@ -10,6 +10,21 @@ MON = dt.date(2026, 12, 14)
 
 def cfg():
     return common.config()
+
+
+def cfg_one():
+    """Googleマップ1日1本モード（one_per_day: true）の設定"""
+    c = common.config()
+    c["channels"]["gbp"]["one_per_day"] = True
+    return c
+
+
+def test_mirror_every_day_when_two_allowed(sandbox):
+    c = cfg()
+    assert c["channels"]["gbp"]["one_per_day"] is False   # 2026-12-06 院長の判断：毎回Instagramと同じ内容を出す
+    sandbox.put_queue("week-2026-12-14.json", [
+        {"id": "gbp-1215-1000", "channel": "gbp", "status": "pending", "scheduled_at": "2026-12-15T10:00:00+09:00"}])
+    assert all(mirror.skip_reason(MON + dt.timedelta(days=d), c) is None for d in range(7))
 
 
 def test_instagram_is_daily_at_nine():
@@ -26,12 +41,13 @@ def test_posts_per_day_within_limit():
         for ch, d, t in generate.week_slots(c, start):
             per_day[d] = per_day.get(d, 0) + 1 + (len(threads_extra.EXTRA) if ch == "threads" else 0)
         for d in per_day:
-            per_day[d] += 1 if mirror.DAYS[d.weekday()] in c["channels"]["instagram"]["no_mirror_weekdays"] else 0
+            per_day[d] += 1   # meo-night の1本
+            per_day[d] += 1   # Instagramの毎日のGoogleマップ転載
         assert max(per_day.values()) <= limit, per_day   # meo-night の1本も足して上限以内
 
 
 def test_skip_reason_by_day(sandbox):
-    c = cfg()
+    c = cfg_one()
     sandbox.put_queue("week-2026-12-14.json", [
         {"id": "gbp-1215-1000", "channel": "gbp", "status": "pending", "scheduled_at": "2026-12-15T10:00:00+09:00"},
         {"id": "gbp-1216-1000", "channel": "gbp", "status": "skip", "scheduled_at": "2026-12-16T10:00:00+09:00"}])
@@ -45,16 +61,16 @@ def test_skip_reason_by_day(sandbox):
 def test_mark_keeps_text_and_time(sandbox):
     it = {"id": "instagram-1218-900", "channel": "instagram", "text": "本文", "scheduled_at": "2026-12-18T09:00:00+09:00"}
     before = dict(it)
-    assert mirror.mark(it, cfg())
+    assert mirror.mark(it, cfg_one())
     assert it["gbp_mirror"]["status"] == "skip" and {k: it[k] for k in before} == before
     done = {"id": "x", "channel": "instagram", "scheduled_at": "2026-12-18T09:00:00+09:00", "gbp_mirror": {"status": "posted"}}
-    assert not mirror.mark(done, cfg()) and done["gbp_mirror"]["status"] == "posted"
+    assert not mirror.mark(done, cfg_one()) and done["gbp_mirror"]["status"] == "posted"
 
 
 def test_publish_mirror_respects_mark_and_busy_days(sandbox, monkeypatch):
     calls = []
     monkeypatch.setattr(publishers, "post_gbp", lambda g, url: calls.append(g) or {"post_name": "p"})
-    c = cfg()
+    c = cfg_one()
     marked = {"id": "instagram-1219-900", "channel": "instagram", "text": "三島", "scheduled_at": "2026-12-19T09:00:00+09:00",
               "gbp_mirror": {"status": "skip", "reason": "x"}}
     assert publish.mirror_to_gbp(marked, c) is None and calls == []
@@ -82,7 +98,7 @@ def test_weekly_generation_makes_seven_instagram(sandbox, monkeypatch):
     ig = [x for x in items if x["channel"] == "instagram"]
     assert len(ig) == 7 and all(x["scheduled_at"][11:16] == "09:00" for x in ig)
     mirrored = sorted(x["id"] for x in ig if not x.get("gbp_mirror"))
-    assert mirrored == ["instagram-1214-900", "instagram-1216-900"]   # 月・水だけ転載（Googleマップは1日1本）
+    assert len(mirrored) == 7   # 毎回Instagramと同じ内容をGoogleマップにも（2026-12-06〜）
 
 
 def test_existing_week_is_never_wiped(sandbox, monkeypatch):
