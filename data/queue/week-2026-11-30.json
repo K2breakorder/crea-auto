@@ -1184,8 +1184,12 @@
       "channel": "threads",
       "scheduled_at": "2026-12-06T08:30:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "extras": 9
+      "status": "posted",
+      "extras": 9,
+      "posted_at": "2026-12-06T09:01:38.155970+09:00",
+      "result": {
+        "media_id": "18386762398236086"
+      }
     },
     {
       "id": "instagram-1206-900",
@@ -1198,12 +1202,16 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-06T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "posted",
       "stage": "①",
       "image": "instagram-1206-900-2026.jpg",
       "gbp_mirror": {
         "status": "skip",
         "reason": "crea-meo-night のGoogleマップ投稿日（sun）のため"
+      },
+      "posted_at": "2026-12-06T09:01:48.812198+09:00",
+      "result": {
+        "media_id": "17886750141627670"
       }
     },
     {

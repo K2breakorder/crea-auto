@@ -1325,7 +1325,16 @@
       "kind": "main",
       "chars": 204,
       "has_url": false,
-      "checkpoints": {}
+      "checkpoints": {
+        "7d": {
+          "views": 2,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 168.5,
+          "at": "2026-12-06T09:01:00.942474+09:00"
+        }
+      }
     },
     {
       "id": "instagram-1130-900",
@@ -2350,7 +2359,16 @@
       "kind": "main",
       "chars": 204,
       "has_url": false,
-      "checkpoints": {}
+      "checkpoints": {
+        "72h": {
+          "views": 3,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-06T09:01:00.942474+09:00"
+        }
+      }
     },
     {
       "id": "threads-1203-x1030",
@@ -2901,7 +2919,16 @@
         "reposts": 0
       },
       "score": 1.0,
-      "checkpoints": {}
+      "checkpoints": {
+        "24h": {
+          "views": 1,
+          "likes": 1,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-06T09:01:00.942474+09:00"
+        }
+      }
     },
     {
       "id": "instagram-1205-900",
@@ -3082,7 +3109,7 @@
       ]
     },
     "threads": {
-      "ok": 119,
+      "ok": 122,
       "failed": 0,
       "reasons": []
     }
