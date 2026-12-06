@@ -1206,8 +1206,9 @@
       "stage": "①",
       "image": "instagram-1206-900-2026.jpg",
       "gbp_mirror": {
-        "status": "skip",
-        "reason": "crea-meo-night のGoogleマップ投稿日（sun）のため"
+        "status": "queued",
+        "gbp_id": "gbp-mirror-1206-900",
+        "reason": "院長の指示で manual.json から転載"
       },
       "posted_at": "2026-12-06T09:01:48.812198+09:00",
       "result": {

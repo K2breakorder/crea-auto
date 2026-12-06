@@ -40,6 +40,9 @@ def ig_to_gbp_text(it, cfg):
             continue
         if "保存" in ln and ln.strip().startswith(("▶", "▷", "→", "📌", "＼")):  # 「保存してね」の呼びかけ
             continue
+        if "コメント" in ln and "DM" in ln:   # Googleマップにはコメント欄がないので、LINEの相談窓口の案内に置き換える
+            lines.append("💬ご相談はLINEからお気軽にどうぞ（下の「予約」ボタンからも開けます）")
+            continue
         lines.append(ln)
     t = "\n".join(lines).strip()
     head = it.get("headline", "").replace("\n", "")

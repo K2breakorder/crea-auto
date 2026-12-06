@@ -117,3 +117,9 @@ def test_existing_week_is_never_wiped(sandbox, monkeypatch):
     assert len([x for x in items if x["channel"] == "instagram"]) == 7
     _gen(sandbox, monkeypatch, "1")                                     # 2回目は空き枠がないので変わらない
     assert len(sandbox.read("queue/week-2026-12-14.json")["items"]) == len(items)
+
+
+def test_gbp_text_replaces_comment_dm_call():
+    it = {"text": "朝の腰\n💬コメントに「相談」と書いてくださった方に、LINEのご相談窓口をDMでお送りします\n#三島", "headline": ""}
+    t = publish.ig_to_gbp_text(it, cfg())
+    assert "コメント" not in t and "LINEからお気軽に" in t and "#三島" not in t
