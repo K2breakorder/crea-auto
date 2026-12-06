@@ -1351,7 +1351,14 @@
       "kind": "main",
       "chars": 886,
       "has_url": true,
-      "checkpoints": {}
+      "checkpoints": {
+        "7d": {
+          "likes": 0,
+          "comments": 0,
+          "elapsed_h": 168.5,
+          "at": "2026-12-06T09:30:44.076496+09:00"
+        }
+      }
     },
     {
       "id": "threads-1129-x1030",
@@ -2941,11 +2948,18 @@
       "chars": 820,
       "has_url": true,
       "metrics": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0
       },
-      "score": 0.0,
-      "checkpoints": {}
+      "score": 1.0,
+      "checkpoints": {
+        "24h": {
+          "likes": 1,
+          "comments": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-06T09:30:44.076496+09:00"
+        }
+      }
     },
     {
       "id": "threads-1205-x1030",
@@ -3103,7 +3117,7 @@
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 13,
+      "failed": 15,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
