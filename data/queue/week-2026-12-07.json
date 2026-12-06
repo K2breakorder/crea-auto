@@ -192,8 +192,9 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-08T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "image": "instagram-1208-900-2026.jpg"
+      "status": "skip",
+      "image": "instagram-1208-900-2026.jpg",
+      "skip_reason": "院長の指示（2026-12-06）：12/7の投稿後に3日空ける。12/11から毎日に戻す"
     },
     {
       "id": "gbp-1208-1000",
@@ -321,8 +322,9 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-09T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "image": "instagram-1209-900-2026.jpg"
+      "status": "skip",
+      "image": "instagram-1209-900-2026.jpg",
+      "skip_reason": "院長の指示（2026-12-06）：12/7の投稿後に3日空ける。12/11から毎日に戻す"
     },
     {
       "id": "hpb_blog-1210-800",
@@ -374,9 +376,10 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-10T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "skip",
       "stage": "①",
-      "image": "instagram-1210-900-2026.jpg"
+      "image": "instagram-1210-900-2026.jpg",
+      "skip_reason": "院長の指示（2026-12-06）：12/7の投稿後に3日空ける。12/11から毎日に戻す"
     },
     {
       "id": "gbp-1210-1000",
