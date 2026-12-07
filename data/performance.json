@@ -1655,7 +1655,14 @@
       "kind": "main",
       "chars": 873,
       "has_url": true,
-      "checkpoints": {}
+      "checkpoints": {
+        "7d": {
+          "likes": 3,
+          "comments": 0,
+          "elapsed_h": 168.5,
+          "at": "2026-12-07T09:30:42.075861+09:00"
+        }
+      }
     },
     {
       "id": "threads-1130-x1030",
@@ -3394,13 +3401,22 @@
       "chars": 163,
       "has_url": false,
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0
       },
       "score": 0.0,
-      "checkpoints": {}
+      "checkpoints": {
+        "24h": {
+          "views": 2,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-07T09:30:42.075861+09:00"
+        }
+      }
     },
     {
       "id": "instagram-1206-900",
@@ -3417,7 +3433,14 @@
         "comments": 0
       },
       "score": 0.0,
-      "checkpoints": {}
+      "checkpoints": {
+        "24h": {
+          "likes": 0,
+          "comments": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-07T09:30:42.075861+09:00"
+        }
+      }
     },
     {
       "id": "threads-1206-x1030",
@@ -3575,13 +3598,13 @@
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 14,
+      "failed": 16,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
     },
     "threads": {
-      "ok": 131,
+      "ok": 132,
       "failed": 0,
       "reasons": []
     }
