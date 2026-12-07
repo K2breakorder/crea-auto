@@ -28,7 +28,7 @@ HPB_NG = {
                   r"整骨", r"接骨", r"施術所", r"症状"],
 }
 
-LIMITS = {"threads": 500, "instagram": 2200, "gbp": 1500, "line_broadcast": 5000, "hpb_blog": 10000, "ameblo": 30000}
+LIMITS = {"threads": 500, "instagram": 2200, "gbp": 1500, "line_broadcast": 5000, "hpb_blog": 1000, "ameblo": 30000}
 
 
 def check(text: str, channel: str) -> list[dict]:
@@ -42,8 +42,11 @@ def check(text: str, channel: str) -> list[dict]:
             for m in re.finditer(p, text, flags=re.IGNORECASE):
                 issues.append({"category": category, "word": m.group(0), "pos": m.start()})
     limit = LIMITS.get(channel)
-    if limit and len(text) > limit:
-        issues.append({"category": "文字数オーバー", "word": f"{len(text)}文字（上限{limit}）", "pos": -1})
+    n = len(text)
+    if channel == "hpb_blog" and "\n" in text:
+        n = len(text.split("\n", 1)[1])   # HPBは「タイトル\n本文」で渡される → 本文だけを数える（院長のルール：本文1000字以内 2026-12-07）
+    if limit and n > limit:
+        issues.append({"category": "文字数オーバー", "word": f"{n}文字（上限{limit}）", "pos": -1})
     return issues
 
 

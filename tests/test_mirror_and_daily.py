@@ -123,3 +123,11 @@ def test_gbp_text_replaces_comment_dm_call():
     it = {"text": "朝の腰\n💬コメントに「相談」と書いてくださった方に、LINEのご相談窓口をDMでお送りします\n#三島", "headline": ""}
     t = publish.ig_to_gbp_text(it, cfg())
     assert "コメント" not in t and "LINEからお気軽に" in t and "#三島" not in t
+
+
+def test_hpb_body_limit_1000():
+    from crea import compliance
+    ok = "タイトル三島\n" + "あ" * 1000
+    over = "タイトル三島\n" + "あ" * 1001
+    assert not [i for i in compliance.check(ok, "hpb_blog") if i["category"] == "文字数オーバー"]
+    assert [i for i in compliance.check(over, "hpb_blog") if i["category"] == "文字数オーバー"]
