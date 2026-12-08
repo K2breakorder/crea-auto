@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:53:20.350469+09:00",
+  "updated_at": "2026-12-08T11:37:02.290483+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -3967,18 +3967,208 @@
           "at": "2026-12-08T11:00:47.175594+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1207-x1230",
+      "channel": "threads",
+      "topic": "デスクでできる肩と足元のリセット",
+      "first_line": "昼休み、デスクで首の付け根が固まってきたら。",
+      "scheduled_at": "2026-12-07T12:30:00+09:00",
+      "posted_at": "2026-12-07T12:31:31.411788+09:00",
+      "kind": "extra",
+      "chars": 190,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1207-x1430",
+      "channel": "threads",
+      "topic": "Q&A 寝たのに朝からだるい理由",
+      "first_line": "Q. ちゃんと寝たのに、朝からだるいのはどうして？",
+      "scheduled_at": "2026-12-07T14:30:00+09:00",
+      "posted_at": "2026-12-07T14:31:28.189277+09:00",
+      "kind": "extra",
+      "chars": 213,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1207-x1630",
+      "channel": "threads",
+      "topic": "ハンガーのたとえで全身バランス",
+      "first_line": "夕方になると、肩だけがやけに重い。",
+      "scheduled_at": "2026-12-07T16:30:00+09:00",
+      "posted_at": "2026-12-07T16:31:22.437272+09:00",
+      "kind": "extra",
+      "chars": 188,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1207-x1830",
+      "channel": "threads",
+      "topic": "帰り道のふくらはぎの重さと玄関ケア",
+      "first_line": "帰り道、ふくらはぎが重くて歩くのがしんどい夕方。",
+      "scheduled_at": "2026-12-07T18:30:00+09:00",
+      "posted_at": "2026-12-07T18:31:24.816258+09:00",
+      "kind": "extra",
+      "chars": 166,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1207-x2030",
+      "channel": "threads",
+      "topic": "年齢のせいと決めつけない",
+      "first_line": "お風呂上がりに肩を回すと、ゴリッと重い。",
+      "scheduled_at": "2026-12-07T20:30:00+09:00",
+      "posted_at": "2026-12-07T20:31:22.330744+09:00",
+      "kind": "extra",
+      "chars": 215,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1207-x2230",
+      "channel": "threads",
+      "topic": "寝る前の腹式呼吸",
+      "first_line": "仰向けで、片手をお腹、もう片手を胸に置いて。",
+      "scheduled_at": "2026-12-07T22:30:00+09:00",
+      "posted_at": "2026-12-07T22:31:27.657959+09:00",
+      "kind": "extra",
+      "chars": 177,
+      "has_url": false,
+      "metrics": {
+        "views": 9,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1207-x030",
+      "channel": "threads",
+      "topic": "明日のテーマ予告",
+      "first_line": "【保存用】寝る前の1分、首を左右にゆっくり傾ける。",
+      "scheduled_at": "2026-12-08T00:30:00+09:00",
+      "posted_at": "2026-12-08T00:31:22.990862+09:00",
+      "kind": "extra",
+      "chars": 143,
+      "has_url": false,
+      "metrics": {
+        "views": 8,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x630",
+      "channel": "threads",
+      "topic": "朝の首の重さへの共感",
+      "first_line": "朝、靴下をはこうとしたら腰がひと呼吸おくれる。",
+      "scheduled_at": "2026-12-08T06:30:00+09:00",
+      "posted_at": "2026-12-08T06:31:23.028763+09:00",
+      "kind": "extra",
+      "chars": 117,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-830",
+      "channel": "threads",
+      "topic": "ちゃんと休んだのに戻る仕組み（寒暖差）",
+      "first_line": "朝、起きた瞬間から首と肩が重い。",
+      "scheduled_at": "2026-12-08T08:30:00+09:00",
+      "posted_at": "2026-12-08T08:31:22.033469+09:00",
+      "kind": "main",
+      "chars": 160,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x1030",
+      "channel": "threads",
+      "topic": "気温差の週は肩がすくみやすい",
+      "first_line": "午前中から、肩が耳に近づいている気がする。",
+      "scheduled_at": "2026-12-08T10:30:00+09:00",
+      "posted_at": "2026-12-08T10:31:21.876394+09:00",
+      "kind": "extra",
+      "chars": 177,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 19,
+      "failed": 15,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
     },
     "threads": {
-      "ok": 165,
+      "ok": 139,
       "failed": 0,
       "reasons": []
     }
