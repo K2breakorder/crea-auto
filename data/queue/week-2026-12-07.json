@@ -432,9 +432,13 @@
       "channel": "threads",
       "scheduled_at": "2026-12-09T08:30:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "posted",
       "improved": "2026-12-06 総点検：1行目を体の場所＋時間帯に、180字以内、天気の数字を外す、トピックタグ1つ",
-      "extras": 9
+      "extras": 9,
+      "posted_at": "2026-12-09T08:31:41.097150+09:00",
+      "result": {
+        "media_id": "18080324969769351"
+      }
     },
     {
       "id": "instagram-1209-900",
