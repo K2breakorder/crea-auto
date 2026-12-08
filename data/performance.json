@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:37:02.290483+09:00",
+  "updated_at": "2026-12-09T08:47:28.930428+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -2355,6 +2355,14 @@
           "reposts": 0,
           "elapsed_h": 72.5,
           "at": "2026-12-05T09:00:50.595406+09:00"
+        },
+        "7d": {
+          "views": 1,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 168.3,
+          "at": "2026-12-09T08:47:28.930428+09:00"
         }
       }
     },
@@ -4337,7 +4345,16 @@
         "reposts": 0
       },
       "score": 0.0,
-      "checkpoints": {}
+      "checkpoints": {
+        "24h": {
+          "views": 1,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 24.3,
+          "at": "2026-12-09T08:47:28.930428+09:00"
+        }
+      }
     },
     {
       "id": "threads-1208-x1030",
@@ -4349,6 +4366,177 @@
       "kind": "extra",
       "chars": 177,
       "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x1230",
+      "channel": "threads",
+      "topic": "昼休みの肩ストンの動き",
+      "first_line": "昼休み、背中が丸まったまま画面を見ていたら。",
+      "scheduled_at": "2026-12-08T12:30:00+09:00",
+      "posted_at": "2026-12-08T12:31:22.548301+09:00",
+      "kind": "extra",
+      "chars": 166,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x1430",
+      "channel": "threads",
+      "topic": "同じ場所がまた重くなるのはなぜ？",
+      "first_line": "Q. 休んでも、同じところがまた重くなるのはなぜ？",
+      "scheduled_at": "2026-12-08T14:30:00+09:00",
+      "posted_at": "2026-12-08T14:31:20.294650+09:00",
+      "kind": "extra",
+      "chars": 148,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x1630",
+      "channel": "threads",
+      "topic": "ドアが閉まりにくい家のたとえ",
+      "first_line": "ドアが閉まりにくいとき、原因は家の土台の傾きということも。",
+      "scheduled_at": "2026-12-08T16:30:00+09:00",
+      "posted_at": "2026-12-08T16:31:23.527363+09:00",
+      "kind": "extra",
+      "chars": 149,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x1830",
+      "channel": "threads",
+      "topic": "帰り道のふくらはぎの重さと玄関ひと工夫",
+      "first_line": "夕方、駅へ向かう足の裏がじんわり重い。",
+      "scheduled_at": "2026-12-08T18:30:00+09:00",
+      "posted_at": "2026-12-08T18:31:22.951179+09:00",
+      "kind": "extra",
+      "chars": 167,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x2030",
+      "channel": "threads",
+      "topic": "年のせいという思い込み",
+      "first_line": "夜、ソファから立ち上がるとき、腰がひと呼吸おくれる。",
+      "scheduled_at": "2026-12-08T20:30:00+09:00",
+      "posted_at": "2026-12-08T20:31:24.788021+09:00",
+      "kind": "extra",
+      "chars": 160,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x2230",
+      "channel": "threads",
+      "topic": "寝る前の呼吸で肩をゆるめる",
+      "first_line": "【保存用】布団に入ったら、足首をゆっくり回して。",
+      "scheduled_at": "2026-12-08T22:30:00+09:00",
+      "posted_at": "2026-12-08T22:31:27.226611+09:00",
+      "kind": "extra",
+      "chars": 173,
+      "has_url": false,
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1208-x030",
+      "channel": "threads",
+      "topic": "明日の朝のテーマ予告",
+      "first_line": "【保存用】寝る前、ひざの間にクッションを1つ。",
+      "scheduled_at": "2026-12-09T00:30:00+09:00",
+      "posted_at": "2026-12-09T00:31:20.083692+09:00",
+      "kind": "extra",
+      "chars": 146,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1209-x630",
+      "channel": "threads",
+      "topic": "寒い朝の布団の中の心の声",
+      "first_line": "布団の中で、足先が冷たいまま動けない朝。",
+      "scheduled_at": "2026-12-09T06:30:00+09:00",
+      "posted_at": "2026-12-09T06:31:21.769683+09:00",
+      "kind": "extra",
+      "chars": 116,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1209-830",
+      "channel": "threads",
+      "topic": "雨の朝の軽いからだ×LINE相談",
+      "first_line": "寒い朝、布団の中でかかとを押し出して、ぐーっと伸びを1回。",
+      "scheduled_at": "2026-12-09T08:30:00+09:00",
+      "posted_at": "2026-12-09T08:31:41.097150+09:00",
+      "kind": "main",
+      "chars": 166,
+      "has_url": true,
       "metrics": {
         "views": 0,
         "likes": 0,
@@ -4368,7 +4556,7 @@
       ]
     },
     "threads": {
-      "ok": 163,
+      "ok": 148,
       "failed": 0,
       "reasons": []
     }
