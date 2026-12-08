@@ -1997,6 +1997,12 @@
           "comments": 0,
           "elapsed_h": 85.0,
           "at": "2026-12-04T22:00:50.564527+09:00"
+        },
+        "7d": {
+          "likes": 0,
+          "comments": 0,
+          "elapsed_h": 168.5,
+          "at": "2026-12-08T09:30:46.078850+09:00"
         }
       }
     },
@@ -3301,6 +3307,12 @@
           "comments": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-06T09:30:44.076496+09:00"
+        },
+        "72h": {
+          "likes": 1,
+          "comments": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-08T09:30:46.078850+09:00"
         }
       }
     },
@@ -3887,12 +3899,36 @@
           "at": "2026-12-08T09:00:53.828264+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-1207-900",
+      "channel": "instagram",
+      "topic": "寒くないのに残る疲れ｜気づきの物語",
+      "first_line": "月曜の朝、起きた瞬間から肩が重くないですか？",
+      "scheduled_at": "2026-12-07T09:00:00+09:00",
+      "posted_at": "2026-12-07T09:01:09.164022+09:00",
+      "kind": "main",
+      "chars": 781,
+      "has_url": true,
+      "metrics": {
+        "likes": 2,
+        "comments": 0
+      },
+      "score": 2.0,
+      "checkpoints": {
+        "24h": {
+          "likes": 2,
+          "comments": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-08T09:30:46.078850+09:00"
+        }
+      }
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 16,
+      "failed": 19,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
