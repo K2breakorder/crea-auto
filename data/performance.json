@@ -3745,6 +3745,14 @@
           "reposts": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-07T09:30:42.075861+09:00"
+        },
+        "72h": {
+          "views": 2,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-09T09:30:45.644078+09:00"
         }
       }
     },
@@ -3769,6 +3777,12 @@
           "comments": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-07T09:30:42.075861+09:00"
+        },
+        "72h": {
+          "likes": 0,
+          "comments": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-09T09:30:45.644078+09:00"
         }
       }
     },
@@ -4550,13 +4564,13 @@
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 15,
+      "failed": 16,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
     },
     "threads": {
-      "ok": 148,
+      "ok": 149,
       "failed": 0,
       "reasons": []
     }
