@@ -4237,16 +4237,22 @@
       "chars": 781,
       "has_url": true,
       "metrics": {
-        "likes": 2,
+        "likes": 3,
         "comments": 0
       },
-      "score": 2.0,
+      "score": 3.0,
       "checkpoints": {
         "24h": {
           "likes": 2,
           "comments": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-08T09:30:46.078850+09:00"
+        },
+        "72h": {
+          "likes": 3,
+          "comments": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-10T09:30:44.021609+09:00"
         }
       }
     },
@@ -4814,7 +4820,7 @@
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 16,
+      "failed": 17,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
