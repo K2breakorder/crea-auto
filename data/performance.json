@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:47:28.930428+09:00",
+  "updated_at": "2026-12-10T12:42:24.707942+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -2120,7 +2120,7 @@
       "topic": "呼吸を風船にたとえる",
       "first_line": "深呼吸しようとしても、途中でつかえる感じ。",
       "metrics": {
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -2803,6 +2803,14 @@
           "reposts": 0,
           "elapsed_h": 72.5,
           "at": "2026-12-06T13:00:52.098633+09:00"
+        },
+        "7d": {
+          "views": 2,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 168.2,
+          "at": "2026-12-10T12:42:24.707942+09:00"
         }
       }
     },
@@ -4325,6 +4333,14 @@
           "reposts": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-08T13:00:50.172499+09:00"
+        },
+        "72h": {
+          "views": 1,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 72.2,
+          "at": "2026-12-10T12:42:24.707942+09:00"
         }
       }
     },
@@ -4859,18 +4875,236 @@
           "at": "2026-12-10T11:01:02.526445+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1209-x1230",
+      "channel": "threads",
+      "topic": "昼休みに座ったまま足首と肩をゆるめる",
+      "first_line": "昼休み、両手を組んで、手のひらを前へぐーっと押し出す。",
+      "scheduled_at": "2026-12-09T12:30:00+09:00",
+      "posted_at": "2026-12-09T12:31:24.479545+09:00",
+      "kind": "extra",
+      "chars": 115,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {
+        "24h": {
+          "views": 0,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 24.2,
+          "at": "2026-12-10T12:42:24.707942+09:00"
+        }
+      }
+    },
+    {
+      "id": "threads-1209-x1430",
+      "channel": "threads",
+      "topic": "検査で異常なしでも午後に体が重い理由",
+      "first_line": "Q. 検査は異常なしなのに、午後になると体が重いのはなぜ？",
+      "scheduled_at": "2026-12-09T14:30:00+09:00",
+      "posted_at": "2026-12-09T14:31:18.298473+09:00",
+      "kind": "extra",
+      "chars": 145,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1209-x1630",
+      "channel": "threads",
+      "topic": "スマホの充電にたとえた夕方の余力",
+      "first_line": "夕方、立ったままかかとを上げ下げ10回。",
+      "scheduled_at": "2026-12-09T16:30:00+09:00",
+      "posted_at": "2026-12-09T16:31:21.181790+09:00",
+      "kind": "extra",
+      "chars": 134,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1209-x1830",
+      "channel": "threads",
+      "topic": "帰り道の肩の重さへの共感と小さな工夫",
+      "first_line": "帰り道、バッグを反対の肩にかけかえてみる。",
+      "scheduled_at": "2026-12-09T18:30:00+09:00",
+      "posted_at": "2026-12-09T18:31:22.803129+09:00",
+      "kind": "extra",
+      "chars": 129,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1209-x2030",
+      "channel": "threads",
+      "topic": "「みんなそんなもの」という思い込み",
+      "first_line": "夜、ふくらはぎを両手で包んで、足首からひざへ3回さする。",
+      "scheduled_at": "2026-12-09T20:30:00+09:00",
+      "posted_at": "2026-12-09T20:31:18.580312+09:00",
+      "kind": "extra",
+      "chars": 140,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1209-x2230",
+      "channel": "threads",
+      "topic": "寝る前の首の力を抜く呼吸",
+      "first_line": "【保存用】寝る前、首の力を抜く呼吸",
+      "scheduled_at": "2026-12-09T22:30:00+09:00",
+      "posted_at": "2026-12-09T22:31:28.184687+09:00",
+      "kind": "extra",
+      "chars": 139,
+      "has_url": false,
+      "metrics": {
+        "views": 9,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1209-x030",
+      "channel": "threads",
+      "topic": "【保存用】寝る前の30秒、耳をつまんでゆっくり回す",
+      "first_line": "【保存用】寝る前の30秒、耳をつまんでゆっくり回す。",
+      "scheduled_at": "2026-12-10T00:30:00+09:00",
+      "posted_at": "2026-12-10T00:32:29.133728+09:00",
+      "kind": "extra",
+      "chars": 138,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1210-x630",
+      "channel": "threads",
+      "topic": "朝の肩の重さへの共感",
+      "first_line": "布団の中で、首のうしろが固い朝。",
+      "scheduled_at": "2026-12-10T06:30:00+09:00",
+      "posted_at": "2026-12-10T06:31:24.418326+09:00",
+      "kind": "extra",
+      "chars": 102,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1210-830",
+      "channel": "threads",
+      "topic": "肩こりくらいで行くのは大げさ？×足元",
+      "first_line": "肩の張り、揉んでも数日で戻る。",
+      "scheduled_at": "2026-12-10T08:30:00+09:00",
+      "posted_at": "2026-12-10T08:31:32.774349+09:00",
+      "kind": "main",
+      "chars": 173,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1210-x1030",
+      "channel": "threads",
+      "topic": "呼吸が浅いと肩が上がる気づき",
+      "first_line": "デスクで、肩が耳に近づいていく午前10時。",
+      "scheduled_at": "2026-12-10T10:30:00+09:00",
+      "posted_at": "2026-12-10T10:31:24.761882+09:00",
+      "kind": "extra",
+      "chars": 143,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1210-x1230",
+      "channel": "threads",
+      "topic": "【保存用】昼休みの足指ぐーぱー",
+      "first_line": "【保存用】昼休み、靴の中で足の指をぐーぱー。",
+      "scheduled_at": "2026-12-10T12:30:00+09:00",
+      "posted_at": "2026-12-10T12:31:24.217964+09:00",
+      "kind": "extra",
+      "chars": 138,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 17,
+      "failed": 15,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
     },
     "threads": {
-      "ok": 182,
+      "ok": 160,
       "failed": 0,
       "reasons": []
     }
