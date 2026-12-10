@@ -2759,6 +2759,14 @@
           "reposts": 0,
           "elapsed_h": 72.5,
           "at": "2026-12-06T10:58:43.325445+09:00"
+        },
+        "7d": {
+          "views": 3,
+          "likes": 1,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 168.5,
+          "at": "2026-12-10T11:01:02.526445+09:00"
         }
       }
     },
@@ -4281,6 +4289,14 @@
           "reposts": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-08T11:00:47.175594+09:00"
+        },
+        "72h": {
+          "views": 1,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-10T11:01:02.526445+09:00"
         }
       }
     },
@@ -4815,6 +4831,34 @@
           "at": "2026-12-10T09:00:55.117115+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1209-x1030",
+      "channel": "threads",
+      "topic": "夕方の余力は全身のつながりで決まる",
+      "first_line": "午前10時、座ったまま肩甲骨を寄せて、3秒キープ。",
+      "scheduled_at": "2026-12-09T10:30:00+09:00",
+      "posted_at": "2026-12-09T10:31:19.625327+09:00",
+      "kind": "extra",
+      "chars": 123,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {
+        "24h": {
+          "views": 0,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-10T11:01:02.526445+09:00"
+        }
+      }
     }
   ],
   "fetch_status": {
@@ -4826,7 +4870,7 @@
       ]
     },
     "threads": {
-      "ok": 179,
+      "ok": 182,
       "failed": 0,
       "reasons": []
     }
