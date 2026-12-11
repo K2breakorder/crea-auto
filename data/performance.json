@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:42:24.707942+09:00",
+  "updated_at": "2026-12-11T15:11:58.720760+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -5387,18 +5387,225 @@
           "at": "2026-12-11T15:00:51.293915+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1210-x1630",
+      "channel": "threads",
+      "topic": "夕方、片方の肩だけ重い×傾いた棚のたとえ",
+      "first_line": "夕方、片方の肩だけが重いとき。",
+      "scheduled_at": "2026-12-10T16:30:00+09:00",
+      "posted_at": "2026-12-10T16:31:19.574955+09:00",
+      "kind": "extra",
+      "chars": 159,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1210-x1830",
+      "channel": "threads",
+      "topic": "帰り道の肩への労いと足首回し",
+      "first_line": "夕方、三島駅からの帰り道、バッグが肩に食い込む。",
+      "scheduled_at": "2026-12-10T18:30:00+09:00",
+      "posted_at": "2026-12-10T18:31:20.881943+09:00",
+      "kind": "extra",
+      "chars": 132,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1210-x2030",
+      "channel": "threads",
+      "topic": "「冬だから仕方ない」の思い込み",
+      "first_line": "冬の夜、肩をすくめたままテレビを見ていませんか？",
+      "scheduled_at": "2026-12-10T20:30:00+09:00",
+      "posted_at": "2026-12-10T20:31:33.120134+09:00",
+      "kind": "extra",
+      "chars": 169,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1210-x2230",
+      "channel": "threads",
+      "topic": "寝る前の腰をゆるめるひざ倒し",
+      "first_line": "【保存用】寝る前、腰をゆるめるひざ倒し",
+      "scheduled_at": "2026-12-10T22:30:00+09:00",
+      "posted_at": "2026-12-10T22:31:31.218421+09:00",
+      "kind": "extra",
+      "chars": 165,
+      "has_url": false,
+      "metrics": {
+        "views": 8,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1210-x030",
+      "channel": "threads",
+      "topic": "【保存用】寝る前に目元を温める",
+      "first_line": "【保存用】寝る前の30秒、手のひらで目元を温める。",
+      "scheduled_at": "2026-12-11T00:30:00+09:00",
+      "posted_at": "2026-12-11T00:31:23.583179+09:00",
+      "kind": "extra",
+      "chars": 122,
+      "has_url": false,
+      "metrics": {
+        "views": 6,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1211-x630",
+      "channel": "threads",
+      "topic": "朝のこわばりに共感",
+      "first_line": "朝、布団の中で肩を動かすと、もうこわばっている。",
+      "scheduled_at": "2026-12-11T06:30:00+09:00",
+      "posted_at": "2026-12-11T06:31:27.942452+09:00",
+      "kind": "extra",
+      "chars": 96,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1211-830",
+      "channel": "threads",
+      "topic": "揉んでも戻る肩×雨漏りのたとえ",
+      "first_line": "夕方、肩をぐるっと回すとゴリッと鳴る。",
+      "scheduled_at": "2026-12-11T08:30:00+09:00",
+      "posted_at": "2026-12-11T08:31:27.086274+09:00",
+      "kind": "main",
+      "chars": 171,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-1211-900",
+      "channel": "instagram",
+      "topic": "夕方の脚の重さ・むくみ｜気づきの物語",
+      "first_line": "夕方になると、ブーツのファスナーが上がりにくくないですか？",
+      "scheduled_at": "2026-12-11T09:00:00+09:00",
+      "posted_at": "2026-12-11T09:01:06.091051+09:00",
+      "kind": "main",
+      "chars": 772,
+      "has_url": true,
+      "metrics": {
+        "likes": 1,
+        "comments": 0
+      },
+      "score": 1.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1211-x1030",
+      "channel": "threads",
+      "topic": "肩は土台の上に乗っている",
+      "first_line": "肩を回す前に、足の裏を床につけてみてください。",
+      "scheduled_at": "2026-12-11T10:30:00+09:00",
+      "posted_at": "2026-12-11T10:31:23.617463+09:00",
+      "kind": "extra",
+      "chars": 162,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1211-x1230",
+      "channel": "threads",
+      "topic": "【保存用】座ったまま背中をゆるめる",
+      "first_line": "【保存用】昼休み、座ったまま背中をゆるめる3つ。",
+      "scheduled_at": "2026-12-11T12:30:00+09:00",
+      "posted_at": "2026-12-11T12:31:24.194554+09:00",
+      "kind": "extra",
+      "chars": 153,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1211-x1430",
+      "channel": "threads",
+      "topic": "揉んでも戻る理由のQ&A",
+      "first_line": "Q. 肩を揉んでもらった帰り道に、もう重いのはなぜ？",
+      "scheduled_at": "2026-12-11T14:30:00+09:00",
+      "posted_at": "2026-12-11T14:31:27.292413+09:00",
+      "kind": "extra",
+      "chars": 151,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 15,
+      "failed": 16,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
       ]
     },
     "threads": {
-      "ok": 193,
+      "ok": 171,
       "failed": 0,
       "reasons": []
     }
