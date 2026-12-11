@@ -285,12 +285,22 @@ def research(cfg, start):
     return theme, notes.strip()
 
 
+def fixed_topic(cfg, ch, d, t):
+    """config の枠に topic があれば、その枠は決まったテーマで書く（例：土曜のGoogleマップ＝美容鍼）"""
+    for s in (cfg["channels"].get(ch, {}).get("slots") or []):
+        if s.get("topic") and s["day"] == DAYS[d.weekday()] and s["time"] == t:
+            return s["topic"]
+    return ""
+
+
 def build_channel_prompt(cfg, ch, slots, theme, notes):
     """ステップ2: 媒体ごとに投稿を書く"""
     slot_lines = "\n".join(
         f'- id={c}-{d:%m%d}-{t.replace(":","")} / {d:%m月%d日}({"月火水木金土日"[d.weekday()]}) {t}'
         f' / 担当段階: {stage_for(c, i)}'
         + (' / 症状ワードの日' if d.weekday() in SYMPTOM_DAYS else '')
+        + (f' / 決まったテーマ: {fixed_topic(cfg, c, d, t)}（来週のテーマより優先し、この枠はこのテーマだけで書く）'
+           if fixed_topic(cfg, c, d, t) else '')
         for i, (c, d, t) in enumerate(slots))
     serial = ("この媒体の担当段階A〜Dは、下の『Threadsの3日セット』の記号です（次回予告を入れるのはAとBだけ）。"
               if ch == "threads" else
