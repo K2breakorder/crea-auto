@@ -78,8 +78,8 @@ def test_validate_recomputes_evidence_and_blocks_facts():
         assert improve.validate(dict(bad, change=change), obs, _cfg(), [])[0] is None, change
     assert "少なすぎ" in improve.validate(dict(bad, value="22:30", change="呼吸の手順を書く"), obs, _cfg(), [])[1]
     assert improve.validate(dict(bad, metric="followers", change="x"), obs, _cfg(), [])[0] is None
-    move = dict(bad, change="昼に動かす", slot_move={"from": "8:30", "to": "12:30"})
-    assert improve.validate(move, obs, _cfg(), [])[0]["slot_move"] == {"from": "8:30", "to": "12:30"}
+    move = dict(bad, change="昼に動かす", slot_move={"from": "21:00", "to": "12:30"})
+    assert improve.validate(move, obs, _cfg(), [])[0]["slot_move"] == {"from": "21:00", "to": "12:30"}
     assert improve.validate(dict(move, slot_move={"from": "9:99", "to": "12:30"}), obs, _cfg(), [])[0] is None
 
 

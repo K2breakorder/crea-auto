@@ -12,8 +12,11 @@ GRACE_HOURS = 12  # 予約時刻から12時間以上遅れたものは出さな�
 def ensure_region(text, it, cfg):
     """地域名（SEO・AI検索対策で全媒体必須）が本文に無ければ、最後に一言足す（取りこぼし防止）"""
     kws = (cfg.get("strategy") or {}).get("local_keywords") or ["三島"]
-    full = it.get("title", "") + text
+    full = it.get("title", "") + text + it.get("reply", "")
     if any(k in full for k in kws):
+        return text
+    if it.get("reply"):  # 2連投稿は1本目の引きを崩さないよう、地域名は2本目の最後に足す
+        it["reply"] = it["reply"].rstrip() + "\n\n📍三島駅南口のCreaより"
         return text
     return text.rstrip() + ("\n\n📍三島駅南口のCreaより" if it["channel"] == "threads"
                             else "\n\n📍三島駅南口 徒歩3分のCreaより")
@@ -110,6 +113,8 @@ def main():
             # 投稿直前にもう一度NGチェック（手で直した場合も安全に）
             full = (it.get("title", "") + "\n" + it["text"]) if it["channel"] in ("hpb_blog", "ameblo") else it["text"]
             ng = compliance.check(full, it["channel"])
+            if it.get("reply"):
+                ng += compliance.check(it["reply"], it["channel"])
             if ng and cfg["safety"]["hold_on_any_ng"]:
                 it["status"] = "held"; it["compliance"] = ng; changed = True
                 failures.append(f"{it['id']}: NG表現のため保留 {[x['word'] for x in ng]}")

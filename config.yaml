@@ -55,10 +55,10 @@ channels:
     no_mirror_weekdays: [fri, sun]   # gbp.one_per_day: true の時だけ使う（crea-meo-night の投稿曜日は転載しない）
   threads:
     enabled: true
-    slots: [{day: mon, time: "8:30"}, {day: tue, time: "8:30"}, {day: wed, time: "8:30"},
-            {day: thu, time: "8:30"}, {day: fri, time: "8:30"}, {day: sat, time: "8:30"},
-            {day: sun, time: "8:30"}]   # 毎朝8:30
-    posts_per_day: 10    # 8:30の本投稿＋同じテーマの追加9本（6:30〜翌0:30、2時間おき）
+    slots: [{day: mon, time: "21:00"}, {day: tue, time: "21:00"}, {day: wed, time: "21:00"},
+            {day: thu, time: "21:00"}, {day: fri, time: "21:00"}, {day: sat, time: "21:00"},
+            {day: sun, time: "21:00"}]   # 毎晩21:00に東洋医学の2連投稿（2026-12-11 院長の指示。閲覧者が多いのは木〜土の21〜24時）
+    posts_per_day: 3     # 21:00の本投稿＋追加2本（12:30・22:30）。以前は10本（閲覧数の中央値3まで低下したため削減）
   gbp:            # Googleマップ（Googleビジネスプロフィール）
     enabled: true
     slots: [{day: tue, time: "10:00"}, {day: thu, time: "10:00"},

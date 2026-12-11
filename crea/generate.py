@@ -3,7 +3,7 @@
 実行: python -m crea.generate
 """
 import json, os, re, datetime as dt
-from . import compliance
+from . import compliance, threads_style
 from .common import (DATA, QUEUE, DRY_RUN, config, now, load_json, save_json,
                      all_queue_items, notify)
 from .images import make_card
@@ -15,11 +15,11 @@ CHANNEL_GUIDE = {
                  "キャプションは毎回この型で書く（2026-12-10 院長の指示）：1行目で手を止めさせる→共感→原因のひとこと（からだの仕組みを1〜2文で短く）→今日からできるセルフケア1つ→"
                  "やわらかい相談案内『💬コメントに「相談」と書いてくださった方に、LINEのご相談窓口をDMでお送りします』を基本にする（保存のお願いを添えてもよい）→店舗情報→"
                  "ハッシュタグ5個以内。#三島 #三島市 は毎回入れる。枠に『症状ワードの日』とある投稿だけ、#自律神経 #更年期 から内容に合うものを1〜2個足す（それ以外の日は入れない）。600〜1000字。",
-    "threads": "Threads投稿。350字以内（絶対に400字を超えない）。話し言葉で1文を短くし、1〜2行ごとに改行する。1つの気づきだけを伝える。ハッシュタグは0〜1個。"
-               "1行目で誰に何の話か分かるようにし（40字以内）、3〜5行ごとに空行を入れ、本文の最後は読者への問いかけ（？）で終える（ハッシュタグ・URLはその後ろ）。AIっぽい言い回しは使わない。"
-               "宣伝色は薄くする。Threadsは『3日セット』でLINE登録につなげる（各枠の担当段階A/B/C/Dの役割は下の『Threadsの3日セット』に従う）。"
-               "LINEのURLを書くのは担当段階Cの枠だけ。それ以外の枠はURLを書かない。"
-               "地域名（三島・三島駅など）を必ず1つ入れる。",
+    "threads": "Threadsの本投稿（毎晩21:00）は東洋医学の『2連投稿』で書く（2026-12-11 院長の指示。過去30日の上位5本がすべてこの型）。"
+               "text に1本目（40字以内。『東洋医学では、〜と考えます。』のような知識の入口で止め、答えは書かない）、"
+               "reply に2本目（300字以内。続きの説明と、暮らしでできる養生を1つ。最後は『※伝統的な見方です。』で締める）を入れる。"
+               "40〜60代女性の冬の悩み（冷え・眠り・ほてり・イライラ・疲れ）につながる知識を選ぶ。古典の言葉を使うときは実在するものだけにし、出典を作らない。"
+               "地域名・院名・URL・予約案内・問いかけは書かない。宣伝色はゼロにする。",
     "gbp": "Googleビジネスプロフィール（Googleマップ）の最新情報投稿。300〜600字。冒頭に『三島駅南口徒歩3分』など地域名と"
            "来院のきっかけになる悩みを自然に入れる（MEO対策）。画像用の headline / sub / tag も作る。最後の予約導線には、ホットペッパーのURLとLINEのURLを両方載せる（予約ボタンはLINEにつながる）。",
     "hpb_blog": "ホットペッパービューティーのブログ。タイトル(title 30字以内)と本文は必ず1000字以内（目安800〜950字。店舗情報・URLも含めて1000字を超えない。院長のルール 2026-12-07）。"
@@ -302,7 +302,7 @@ def build_channel_prompt(cfg, ch, slots, theme, notes):
         + (f' / 決まったテーマ: {fixed_topic(cfg, c, d, t)}（来週のテーマより優先し、この枠はこのテーマだけで書く）'
            if fixed_topic(cfg, c, d, t) else '')
         for i, (c, d, t) in enumerate(slots))
-    serial = ("この媒体の担当段階A〜Dは、下の『Threadsの3日セット』の記号です（次回予告を入れるのはAとBだけ）。"
+    serial = ("Threadsは1枠ずつ独立した2連投稿です。担当段階は気にせず、毎回ちがう東洋医学の知識を選ぶ（同じ臓腑・同じ言葉を週の中で繰り返さない）。"
               if ch == "threads" else
               "この媒体の枠は連載です。同じ悩みテーマで段階を順に進め、各投稿の最後に"
               "次の投稿への一言（例:「明日は『年齢のせい』という思い込みについてお話しします」）を添える。"
@@ -333,7 +333,7 @@ def build_channel_prompt(cfg, ch, slots, theme, notes):
 
 ## 書き方
 {CHANNEL_GUIDE[ch]}
-{threads_set_block(cfg) if ch == "threads" else ""}
+{threads_style.CHAIN_RULES if ch == "threads" else ""}
 
 {SYMPTOM_RULE}
 
@@ -345,7 +345,7 @@ def build_channel_prompt(cfg, ch, slots, theme, notes):
 ## 出力
 次のJSONだけを出力する（前置き・説明・コードブロック記号は不要）。
 {{"items": [{{"id": "枠のid", "topic": "テーマ一言", "title": "hpb_blogとamebloのみ。他は空文字",
-  "text": "投稿本文", "headline": "画像見出し（instagram/gbpのみ）", "sub": "画像サブ", "tag": "画像タグ"}}]}}"""
+  "text": "投稿本文（threadsは1本目）", "reply": "threadsのみ。2本目の本文。他は省く", "headline": "画像見出し（instagram/gbpのみ）", "sub": "画像サブ", "tag": "画像タグ"}}]}}"""
 
 
 def call_claude(prompt, model, tools=None, max_tokens=16000):
@@ -470,6 +470,8 @@ def main():
         it["scheduled_at"] = dt.datetime(d.year, d.month, d.day, hh, mm,
                                          tzinfo=now().tzinfo).isoformat()
         full = (it.get("title", "") + "\n" + it["text"]) if ch in ("hpb_blog", "ameblo") else it["text"]
+        if ch == "threads" and it.get("reply"):
+            full = it["text"] + "\n" + it["reply"]
         issues = compliance.check(full, ch)
         if issues and not (DRY_RUN and not os.environ.get("ANTHROPIC_API_KEY")):
             it["text"] = ai_fix(cfg, it, issues)
@@ -477,8 +479,8 @@ def main():
             issues = compliance.check(full, ch)
         if ch == "threads" and not issues and not (DRY_RUN and not os.environ.get("ANTHROPIC_API_KEY")):
             from . import threads_style
-            st = threads_style.check(it["text"])
-            if st:  # 読まれる型（5点チェック）に合わなければAIで直す。直した結果が法規NGなら元に戻す
+            st = threads_style.check_chain(it["text"], it.get("reply", "")) if it.get("reply") else threads_style.check(it["text"])
+            if st and not it.get("reply"):  # 読まれる型（5点チェック）に合わなければAIで直す。直した結果が法規NGなら元に戻す
                 try:
                     fixed = call_claude(threads_style.fix_prompt(it["text"], st), cfg["ai"]["review_model"], max_tokens=2000).strip()
                     if fixed and not compliance.check(fixed, ch):

@@ -106,7 +106,19 @@ def post_threads(item):
     time.sleep(30)  # Metaの推奨：公開前に約30秒待つ
     p = _check(requests.post(f"{base}/{uid}/threads_publish", timeout=T,
                              data={"creation_id": c["id"], "access_token": tok}))
-    return {"media_id": p["id"]}
+    out = {"media_id": p["id"]}
+    if item.get("reply"):  # 2連投稿：2本目を1本目への返信としてつなげる（2026-12-11 院長の指示）
+        try:
+            c2 = _check(requests.post(f"{base}/{uid}/threads", timeout=T,
+                                      data={"media_type": "TEXT", "text": item["reply"],
+                                            "reply_to_id": p["id"], "access_token": tok}))
+            time.sleep(30)
+            p2 = _check(requests.post(f"{base}/{uid}/threads_publish", timeout=T,
+                                      data={"creation_id": c2["id"], "access_token": tok}))
+            out["reply_media_id"] = p2["id"]
+        except Exception as e:  # 1本目は公開済みなので失敗扱いにしない（記録だけ残す）
+            out["reply_error"] = str(e)[:300]
+    return out
 
 
 # ---------------- Googleビジネスプロフィール ----------------
