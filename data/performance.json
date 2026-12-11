@@ -3287,6 +3287,14 @@
           "reposts": 0,
           "elapsed_h": 72.5,
           "at": "2026-12-07T15:00:50.697961+09:00"
+        },
+        "7d": {
+          "views": 3,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 168.5,
+          "at": "2026-12-11T15:00:51.293915+09:00"
         }
       }
     },
@@ -4809,6 +4817,14 @@
           "reposts": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-09T15:00:54.586881+09:00"
+        },
+        "72h": {
+          "views": 2,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-11T15:00:51.293915+09:00"
         }
       }
     },
@@ -5343,6 +5359,34 @@
           "at": "2026-12-11T13:00:57.365083+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1210-x1430",
+      "channel": "threads",
+      "topic": "整体と鍼灸で迷うQ&A",
+      "first_line": "Q. 三島で整体と鍼灸、どちらに行けばいいか迷います。",
+      "scheduled_at": "2026-12-10T14:30:00+09:00",
+      "posted_at": "2026-12-10T14:31:20.506846+09:00",
+      "kind": "extra",
+      "chars": 159,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {
+        "24h": {
+          "views": 4,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-11T15:00:51.293915+09:00"
+        }
+      }
     }
   ],
   "fetch_status": {
@@ -5354,7 +5398,7 @@
       ]
     },
     "threads": {
-      "ok": 190,
+      "ok": 193,
       "failed": 0,
       "reasons": []
     }
