@@ -40,6 +40,7 @@ SNS社員（企画係・台本係・画像係・動画係・チェック係）�
    - 単発の投稿 → `/crea-gmap-post` `/crea-hpb-blog` `/crea-sns-post` `/crea-line-message`（保存先は `posts/<媒体>/`）
 4. **チェック**：`/crea-ad-review`。保存時にはフックが `crea/compliance.py` で自動チェックする
    - Anthropic公式の追加スキル（marketing・small-business・document-skills など）で作った文も、必ず `/crea-ad-review` を通す。使う・使わないの線引きは `knowledge/anthropic-repos.md`
+   - ECC（Everything Claude Code、非公式OSS）から入れたスキル・エージェント・ルールの一覧と優先順位は `knowledge/ecc.md`。このファイルと食い違ったらこのファイルが優先
    - 自動生成の指示文の点検 → `/crea-prompt-check`／定期で動くエージェントを作る → `/crea-agent-launch`
 5. **学びを残す**：`knowledge/learnings.md` に1〜3行
 
