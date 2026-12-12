@@ -29,6 +29,18 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
       - run: python -m crea.publish
+      - name: 毎日の反応集め（日本時間21:40以降の最初の起動で1日1回）
+        # GitHubの定期実行（daily-insights.yml）は数時間〜半日遅れるため、確実に動いているこの30分ごとの起動で集める
+        continue-on-error: true
+        run: |
+          D=$(TZ=Asia/Tokyo date +%F); H=$(TZ=Asia/Tokyo date +%H%M)
+          LAST=$(cat data/daily_insights_last.txt 2>/dev/null || true)
+          if [ "$H" -ge 2140 ] && [ "$LAST" != "$D" ]; then
+            python -c "from crea import insights; insights.main(report=False)"
+            echo "$D" > data/daily_insights_last.txt
+          else
+            echo "今日の反応集めは済み、または21:40前のため見送り（$D $H 前回 $LAST）"
+          fi
       - name: 結果を保存
         run: |
           git config user.name "crea-bot"

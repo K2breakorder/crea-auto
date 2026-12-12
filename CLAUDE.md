@@ -9,7 +9,7 @@ Claude Code で作業するときは、まずこのファイルを守ってく�
 |---|---|---|
 | 毎週日曜 18:17 | 反応を集める → 最新情報を検索 → 来週分を作成 → 法規チェック → 画像作成 → メール | `.github/workflows/weekly-generate.yml` → `crea/insights.py` `crea/generate.py` |
 | 30分ごと | 予約時刻を過ぎた投稿を公開 | `publish.yml` → `crea/publish.py` |
-| 毎晩 21:43 | 反応を1日1回集める（取れない理由はメール）・Googleマップの店舗全体の日別の数字 | `daily-insights.yml` → `crea/insights.py` `crea/gbp_perf.py` |
+| 毎晩 21:40以降の最初の30分起動 | 反応を1日1回集める（取れない理由はメール）・Googleマップの店舗全体の日別の数字 | `publish.yml`（予備：`daily-insights.yml`）→ `crea/insights.py` `crea/gbp_perf.py` |
 | 30分ごと（同上） | 投稿から24時間・72時間・7日を過ぎたものだけ、その時点の反応を記録 | `crea/insights.py` の `capture_due` |
 | 毎週日曜（生成の直前） | 改善会議：先週の改善を判定 → 数字の根拠つきで改善を最大3つ → メール | `crea/improve.py` → `data/improvements.json` |
 | 月2回 | Instagram・Threadsのトークン更新 | `refresh-tokens.yml` |
