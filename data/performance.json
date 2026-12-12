@@ -5713,11 +5713,18 @@
       "chars": 772,
       "has_url": true,
       "metrics": {
-        "likes": 1,
+        "likes": 0,
         "comments": 0
       },
-      "score": 1.0,
-      "checkpoints": {}
+      "score": 0.0,
+      "checkpoints": {
+        "24h": {
+          "likes": 0,
+          "comments": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-12T09:30:54.621226+09:00"
+        }
+      }
     },
     {
       "id": "threads-1211-x1030",
@@ -5780,9 +5787,11 @@
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 17,
+      "failed": 18,
       "reasons": [
-        "insights: HTTP 400 code=10: (#10) Application does not have permission for this action"
+        "insights: HTTP 400 code=10: (#10) Application does not have permission for this action",
+        "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+        "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       ]
     },
     "threads": {
