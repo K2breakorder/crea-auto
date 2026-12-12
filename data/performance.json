@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:11:58.720760+09:00",
+  "updated_at": "2026-12-12T15:11:04.759111+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -2300,7 +2300,7 @@
       "topic": "起きた瞬間の体の重さへの共感",
       "first_line": "起きた瞬間から、なんだか体が重い。",
       "metrics": {
-        "views": 9,
+        "views": 10,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -5425,7 +5425,7 @@
       "chars": 102,
       "has_url": false,
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -5857,20 +5857,96 @@
           "at": "2026-12-12T15:01:03.555385+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1211-x1630",
+      "channel": "threads",
+      "topic": "きしむドアのたとえ",
+      "first_line": "夕方、画面に顔が近づいて、首の後ろが張ってくる。",
+      "scheduled_at": "2026-12-11T16:30:00+09:00",
+      "posted_at": "2026-12-11T16:31:17.116419+09:00",
+      "kind": "extra",
+      "chars": 170,
+      "has_url": false,
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1211-x2230",
+      "channel": "threads",
+      "topic": "【保存用】寝る前のバンザイ伸び＋二択コメント",
+      "first_line": "【保存用】布団に入ったら、両手を頭の上へ。",
+      "scheduled_at": "2026-12-11T22:30:00+09:00",
+      "posted_at": "2026-12-11T22:31:27.820889+09:00",
+      "kind": "extra",
+      "chars": 146,
+      "has_url": false,
+      "metrics": {
+        "views": 6,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-1212-900",
+      "channel": "instagram",
+      "topic": "「むくみは水分のとりすぎ」の思い込み",
+      "first_line": "脚のむくみ、水分を控えれば減ると思っていませんか？",
+      "scheduled_at": "2026-12-12T09:00:00+09:00",
+      "posted_at": "2026-12-12T09:01:17.692995+09:00",
+      "kind": "main",
+      "chars": 771,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1212-x1230",
+      "channel": "threads",
+      "topic": "昼休みの足首と肩のセルフケア",
+      "first_line": "【保存用】昼休み、座ったまま足首と肩をゆるめる3手順",
+      "scheduled_at": "2026-12-12T12:30:00+09:00",
+      "posted_at": "2026-12-12T12:31:19.619297+09:00",
+      "kind": "extra",
+      "chars": 139,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 18,
+      "failed": 17,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action",
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-        "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+        "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+        "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       ]
     },
     "threads": {
-      "ok": 201,
+      "ok": 174,
       "failed": 0,
       "reasons": []
     }
