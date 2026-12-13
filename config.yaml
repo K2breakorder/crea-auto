@@ -48,10 +48,8 @@ ai:
 channels:
   instagram:
     enabled: true
-    slots: [{day: mon, time: "9:00"}, {day: tue, time: "9:00"}, {day: wed, time: "9:00"},
-            {day: thu, time: "9:00"}, {day: fri, time: "9:00"}, {day: sat, time: "9:00"},
-            {day: sun, time: "9:00"}]   # 毎日 朝9:00（2026-12-05から）
-    mirror_to_gbp: true   # 毎回、Instagramと同じ内容・同時刻でGoogleマップにも投稿する（2026-12-06〜 毎日。専用投稿・MEO夜間の日も転載する）
+    slots: [{day: thu, time: "9:00"}, {day: fri, time: "9:00"}, {day: sat, time: "9:00"}]   # 木・金・土の朝9:00だけ（2026-12-13 院長の指示。以前は毎日）。この3本はリール動画にして Instagram・YouTube・TikTok・Googleマップへ出す（定期タスク「Crea リール投稿（木金土）」が当日朝に動画化して投稿し、この予約は skip にする。タスクが動かなかった日だけ、画像投稿として自動公開される）
+    mirror_to_gbp: false  # リールをGoogleマップにも動画付きで出すため、画像の転載はしない（2026-12-13〜。以前は true）
     no_mirror_weekdays: [fri, sun]   # gbp.one_per_day: true の時だけ使う（crea-meo-night の投稿曜日は転載しない）
   threads:
     enabled: true
@@ -61,8 +59,7 @@ channels:
     posts_per_day: 3     # 21:00の本投稿＋追加2本（12:30・22:30）。以前は10本（閲覧数の中央値3まで低下したため削減）
   gbp:            # Googleマップ（Googleビジネスプロフィール）
     enabled: true
-    slots: [{day: tue, time: "10:00"}, {day: thu, time: "10:00"},
-            {day: sat, time: "9:00", topic: "美容鍼（美顔鍼）。顔のたるみ・ほうれい線・むくみ・肌の悩みで探している人向け。料金は鍼灸と同じ（金額は書かず「鍼灸と同じ料金」とだけ書く）で、鍼灸・整体の時間の中で受けられ、回数券・月額プランも共通。男性も、メイクのままでも受けられる。効果の約束はしない"}]  # MEO重視で週3本。土曜は美容鍼の専用投稿（2026-12-11 院長の指示）
+    slots: [{day: tue, time: "10:00"}]  # 木・金・土はリール動画の日なので、Googleマップ専用投稿は火曜だけ（2026-12-13 院長の指示。以前は火・木・土の週3本で、土曜は美容鍼の専用投稿）
     one_per_day: false   # false＝Instagram転載と専用投稿・MEO夜間を両方出す（その日は2本）。true にすると1日1本に戻り、専用投稿の日は転載しない（2026-12-06 院長の判断で false）
   hpb_blog:       # ホットペッパーはAPIがないため、完成原稿をメールで届ける（貼り付け1分）
     enabled: true
