@@ -1277,13 +1277,13 @@
       "channel": "threads",
       "scheduled_at": "2026-12-13T21:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "failed",
       "improved": "2026-12-06 総点検：1行目を体の場所＋時間帯に、180字以内、天気の数字を外す、トピックタグ1つ",
       "extras": 9,
       "reply": "「早く寝て、遅く起きる」のが冬の過ごし方とされます。\n\n日が短い季節は、体も力をため込む時期。\n日が昇ってから動き出すのが、昔からの冬の養生です。\n\n今夜は、いつもより30分早く布団へ。\n\n※伝統的な見方です。\n\n📍三島駅南口のCreaより",
       "title": "",
-      "attempts": 2,
-      "last_error": "400: {\"error\":{\"message\":\"An unknown error occurred\",\"code\":1,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"Acm3VY3UYYuN7GnZkYMUbTg\"}}"
+      "attempts": 3,
+      "last_error": "400: {\"error\":{\"message\":\"An unknown error occurred\",\"code\":1,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"Avxt8Cf7ZzJfRzf0leViAEp\"}}"
     },
     {
       "id": "threads-1213-x2230",
