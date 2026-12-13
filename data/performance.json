@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:11:04.759111+09:00",
+  "updated_at": "2026-12-13T13:56:43.670375+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -4505,10 +4505,10 @@
       "chars": 781,
       "has_url": true,
       "metrics": {
-        "likes": 3,
+        "likes": 4,
         "comments": 0
       },
-      "score": 3.0,
+      "score": 4.0,
       "checkpoints": {
         "24h": {
           "likes": 2,
@@ -5963,7 +5963,7 @@
       "chars": 153,
       "has_url": false,
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -6115,12 +6115,86 @@
           "at": "2026-12-13T13:00:52.595073+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1212-2100",
+      "channel": "threads",
+      "topic": "女性の7年周期",
+      "first_line": "女性の体は「7の倍数の年」で切り替わる。東洋医学ではそう考えますが、",
+      "scheduled_at": "2026-12-12T21:00:00+09:00",
+      "posted_at": "2026-12-12T21:02:04.878660+09:00",
+      "kind": "main",
+      "chars": 34,
+      "has_url": false,
+      "metrics": {
+        "views": 80,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 3.8,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1212-x2230",
+      "channel": "threads",
+      "topic": "【保存用】かかと押しでゆるめる",
+      "first_line": "【保存用】布団に入ったら、かかとで布団を押して、ふっとゆるめる。",
+      "scheduled_at": "2026-12-12T22:30:00+09:00",
+      "posted_at": "2026-12-12T22:31:19.665916+09:00",
+      "kind": "extra",
+      "chars": 167,
+      "has_url": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-1213-900",
+      "channel": "instagram",
+      "topic": "夜の脚の重さ｜しのぐ道と整える道",
+      "first_line": "夜、脚がだるくて寝つきにくい日はありませんか？",
+      "scheduled_at": "2026-12-13T09:00:00+09:00",
+      "posted_at": "2026-12-13T09:01:08.475925+09:00",
+      "kind": "main",
+      "chars": 805,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1213-x1230",
+      "channel": "threads",
+      "topic": "昼休みに椅子で肩をゆるめる",
+      "first_line": "【保存用】昼休み、椅子に座ったまま胸をひらく",
+      "scheduled_at": "2026-12-13T12:30:00+09:00",
+      "posted_at": "2026-12-13T12:31:31.664865+09:00",
+      "kind": "extra",
+      "chars": 132,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 19,
+      "failed": 18,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action",
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
@@ -6130,7 +6204,7 @@
       ]
     },
     "threads": {
-      "ok": 195,
+      "ok": 177,
       "failed": 0,
       "reasons": []
     }
