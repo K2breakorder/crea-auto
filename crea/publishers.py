@@ -2,6 +2,7 @@
 import os, time, datetime as dt
 import requests
 from .common import DRY_RUN, image_public_url, notify, now
+from . import dedupe
 
 IG_VER = os.environ.get("IG_API_VERSION", "v23.0")
 # Metaの統合ログイン（システムユーザートークン）は graph.facebook.com を使う
@@ -70,6 +71,10 @@ def post_instagram(item):
     tok = _env("IG_ACCESS_TOKEN")
     ig = ig_user_id(tok)
     base = f"https://{IG_HOST}/{IG_VER}"
+    dup = dedupe.find_instagram(base, ig, tok, item["text"])
+    if dup:  # 前回エラーのまま実は公開されていた → 出し直さない
+        print("Instagram：同じ文面がすでに公開済みのため出し直しません", dup)
+        return {"media_id": dup, "dedup": True}
     data = {"image_url": url, "caption": item["text"], "access_token": tok}
     loc = ig_location_id(tok, ig)
     if loc:
@@ -89,35 +94,72 @@ def post_instagram(item):
         if s.get("status_code") == "ERROR":
             raise RuntimeError(f"Instagram画像の取り込みに失敗: {s}")
         time.sleep(5)
-    p = _check(requests.post(f"{base}/{ig}/media_publish", timeout=T,
-                             data={"creation_id": cid, "access_token": tok}))
+    p = dedupe.with_retry(lambda: requests.post(f"{base}/{ig}/media_publish", timeout=T,
+                                                data={"creation_id": cid, "access_token": tok}), label="Instagram公開")
+    if not p.ok:
+        time.sleep(20)  # エラーでも実は公開されていることがある
+        dup = dedupe.find_instagram(base, ig, tok, item["text"])
+        if dup:
+            return {"media_id": dup, "dedup": True}
+    p = _check(p)
     return {"media_id": p["id"]}
 
 
 # ---------------- Threads ----------------
+def _threads_one(base, uid, tok, text, reply_to=None):
+    """作成→30秒待つ→公開。一時エラーはやり直し、エラーでも実は公開済みなら成功として返す"""
+    if not reply_to:
+        dup = dedupe.find_threads(base, uid, tok, text)
+        if dup:  # 前回エラーのまま実は公開されていた → 出し直さない
+            print("Threads：同じ文面がすでに公開済みのため出し直しません", dup)
+            return dup
+    data = {"media_type": "TEXT", "text": text, "access_token": tok}
+    if reply_to:
+        data["reply_to_id"] = reply_to
+    c = _check(dedupe.with_retry(lambda: requests.post(f"{base}/{uid}/threads", timeout=T, data=data),
+                                 label="Threads作成"))
+    time.sleep(30)  # Metaの推奨：公開前に約30秒待つ
+    last = None
+    for i in range(4):
+        try:
+            p = requests.post(f"{base}/{uid}/threads_publish", timeout=T,
+                              data={"creation_id": c["id"], "access_token": tok})
+        except requests.RequestException as e:
+            p, last = None, str(e)
+        if p is not None:
+            if p.ok:
+                return p.json()["id"]
+            last = f"{p.status_code}: {p.text[:300]}"
+            if p.status_code < 500:
+                raise RuntimeError(last)
+        time.sleep(20 * (i + 1))
+        st = requests.get(f"{base}/{c['id']}", timeout=T,
+                          params={"fields": "status", "access_token": tok})
+        st = st.json().get("status") if st.ok else None
+        print("Threads公開エラーのあとの状態:", st)
+        if st == "PUBLISHED":
+            return (not reply_to and dedupe.find_threads(base, uid, tok, text)) or f"published:{c['id']}"
+        if st in ("ERROR", "EXPIRED"):
+            break
+    raise RuntimeError(f"Threads公開失敗（やり直し後も）: {last}")
+
+
 def post_threads(item):
     if DRY_RUN:
         return {"dry_run": True}
     tok = _env("THREADS_ACCESS_TOKEN")
     uid = os.environ.get("THREADS_USER_ID") or "me"  # IDが未登録でも「me」で本人として投稿できる
     base = "https://graph.threads.net/v1.0"
-    c = _check(requests.post(f"{base}/{uid}/threads", timeout=T,
-                             data={"media_type": "TEXT", "text": item["text"], "access_token": tok}))
-    time.sleep(30)  # Metaの推奨：公開前に約30秒待つ
-    p = _check(requests.post(f"{base}/{uid}/threads_publish", timeout=T,
-                             data={"creation_id": c["id"], "access_token": tok}))
-    out = {"media_id": p["id"]}
-    if item.get("reply"):  # 2連投稿：2本目を1本目への返信としてつなげる（2026-12-11 院長の指示）
+    mid = _threads_one(base, uid, tok, item["text"])
+    out = {"media_id": mid}
+    if item.get("reply") and not str(mid).startswith("published:"):
+        # 2連投稿：2本目を1本目への返信としてつなげる（2026-12-11 院長の指示）
         try:
-            c2 = _check(requests.post(f"{base}/{uid}/threads", timeout=T,
-                                      data={"media_type": "TEXT", "text": item["reply"],
-                                            "reply_to_id": p["id"], "access_token": tok}))
-            time.sleep(30)
-            p2 = _check(requests.post(f"{base}/{uid}/threads_publish", timeout=T,
-                                      data={"creation_id": c2["id"], "access_token": tok}))
-            out["reply_media_id"] = p2["id"]
+            out["reply_media_id"] = _threads_one(base, uid, tok, item["reply"], reply_to=mid)
         except Exception as e:  # 1本目は公開済みなので失敗扱いにしない（記録だけ残す）
             out["reply_error"] = str(e)[:300]
+    elif item.get("reply"):
+        out["reply_error"] = "1本目のIDが確認できず、返信をつなげられませんでした"
     return out
 
 
@@ -137,8 +179,13 @@ def post_gbp(item, booking_url):
     if DRY_RUN:
         return {"dry_run": True}
     parent = f"accounts/{_env('GBP_ACCOUNT_ID')}/locations/{_env('GBP_LOCATION_ID')}"
+    h = {"Authorization": f"Bearer {_google_token()}"}
+    dup = dedupe.find_gbp(parent, h, body["summary"])
+    if dup:  # 前回エラーのまま実は公開されていた → 出し直さない
+        print("Googleマップ：同じ文面がすでに公開済みのため出し直しません", dup)
+        return {"post_name": dup, "dedup": True}
     r = _check(requests.post(f"https://mybusiness.googleapis.com/v4/{parent}/localPosts", timeout=T,
-                             json=body, headers={"Authorization": f"Bearer {_google_token()}"}))
+                             json=body, headers=h))
     return {"post_name": r.get("name")}
 
 

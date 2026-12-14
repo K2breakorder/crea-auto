@@ -27,7 +27,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt pytest
+      - name: 二重投稿防止の確認（必須：通らなければ投稿しない）
+        run: python -m pytest -q tests/test_dedupe.py
       - run: python -m crea.publish
       - name: 毎日の反応集め（日本時間21:40以降の最初の起動で1日1回）
         # GitHubの定期実行（daily-insights.yml）は数時間〜半日遅れるため、確実に動いているこの30分ごとの起動で集める
