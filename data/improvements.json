@@ -51,7 +51,59 @@
       "status": "試し中",
       "judge_on": "2026-12-21",
       "history": []
+    },
+    {
+      "title": "「体の場所＋問いかけ」をやめて「体の場所」だけで始める",
+      "channel": "threads",
+      "dim": "first_line_style",
+      "value": "体の場所",
+      "change": "1行目を「体の場所＋問いかけ」にしている投稿は、問いかけを外し、「肩甲骨まわり、固まっていませんか」ではなく「肩甲骨まわりが固まる夜。」のように体の場所を短く言い切る形にする。",
+      "metric": {
+        "name": "views",
+        "checkpoint": "72h"
+      },
+      "slot_move": null,
+      "baseline": {
+        "value": 4.83,
+        "n": 12
+      },
+      "evidence": {
+        "claude": "体の場所は72h=4.83・7d=5.73に対し、体の場所＋問いかけは72h=2.5・7d=2.4で、likesも0のまま(件数は4〜5件と少なめ)。",
+        "numbers": "threads の first_line_style=体の場所: views（72h）平均 4.83（12件）／threads全体 平均 3.62（104件）"
+      },
+      "id": "imp-20261214-3",
+      "created": "2026-12-14",
+      "started": "2026-12-14",
+      "status": "試し中",
+      "judge_on": "2026-12-28",
+      "history": []
+    },
+    {
+      "title": "「からだの仕組み」の1行目を【見出し】にする",
+      "channel": "threads",
+      "dim": "first_line_style",
+      "value": "【見出し】",
+      "change": "テーマが「からだの仕組み」の投稿は、1行目を【〇〇が固まる理由】のように【見出し】型で始め、2行目以降で仕組みを短く説明する。",
+      "metric": {
+        "name": "views",
+        "checkpoint": "72h"
+      },
+      "slot_move": null,
+      "baseline": {
+        "value": 6.09,
+        "n": 11
+      },
+      "evidence": {
+        "claude": "【見出し】は24h=5.2(15件)・72h=6.09(11件)で全体(3.92/3.62)を上回り、からだの仕組みは24h=1.72・72h=1.88と低い。",
+        "numbers": "threads の first_line_style=【見出し】: views（72h）平均 6.09（11件）／threads全体 平均 3.62（104件）"
+      },
+      "id": "imp-20261214-4",
+      "created": "2026-12-14",
+      "started": "2026-12-14",
+      "status": "試し中",
+      "judge_on": "2026-12-28",
+      "history": []
     }
   ],
-  "updated_at": "2026-12-07T02:54:39.718151+09:00"
+  "updated_at": "2026-12-14T09:57:38.425967+09:00"
 }
