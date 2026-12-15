@@ -6345,6 +6345,12 @@
           "comments": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-13T09:30:44.571086+09:00"
+        },
+        "72h": {
+          "likes": 0,
+          "comments": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-15T09:30:40.147130+09:00"
         }
       }
     },
@@ -6516,7 +6522,7 @@
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 18,
+      "failed": 19,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action",
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
