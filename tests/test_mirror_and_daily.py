@@ -1,4 +1,7 @@
-"""Instagram 毎日9:00・Googleマップへ毎回転載（one_per_day: false）／1日1本モード・週ファイルを上書きしない・1日の上限"""
+"""Instagram の枠と Googleマップ転載（config.yaml に従う）／転載オン時の1日1本モード・週ファイルを上書きしない・1日の上限
+
+2026-12-13〜の設定：Instagram は木・金・土 9:00 だけ（リール動画にして別タスクが投稿）、画像の転載はオフ（mirror_to_gbp: false）、
+Googleマップ専用投稿は火曜だけ。転載ロジック自体は、転載オンに戻したときのために設定を固定したテスト用 config で確かめる。"""
 import datetime as dt
 import json
 
@@ -12,25 +15,60 @@ def cfg():
     return common.config()
 
 
-def cfg_one():
-    """Googleマップ1日1本モード（one_per_day: true）の設定"""
+def ig_slots(c=None):
+    return (c or cfg())["channels"]["instagram"]["slots"]
+
+
+def cfg_mirror_on():
+    """転載オン・毎回転載（one_per_day: false）のテスト用設定"""
     c = common.config()
-    c["channels"]["gbp"]["one_per_day"] = True
+    c["channels"]["instagram"]["mirror_to_gbp"] = True
+    c["channels"]["gbp"]["one_per_day"] = False
     return c
 
 
-def test_mirror_every_day_when_two_allowed(sandbox):
+def cfg_one():
+    """転載オン・Googleマップ1日1本モード（one_per_day: true）。gbp の枠は木・土に固定して曜日の判定を確かめる"""
+    c = cfg_mirror_on()
+    c["channels"]["gbp"]["one_per_day"] = True
+    c["channels"]["gbp"]["slots"] = [{"day": "thu", "time": "10:00"}, {"day": "sat", "time": "9:00"}]
+    c["channels"]["instagram"]["no_mirror_weekdays"] = ["fri", "sun"]
+    return c
+
+
+def test_mirror_off_means_no_gbp_copy(sandbox, monkeypatch):
+    """今の設定（転載オフ）では、どの曜日もGoogleマップへ画像を転載しない（リール動画と二重にならない）"""
     c = cfg()
-    assert c["channels"]["gbp"]["one_per_day"] is False   # 2026-12-06 院長の判断：毎回Instagramと同じ内容を出す
+    assert c["channels"]["instagram"]["mirror_to_gbp"] is False   # 2026-12-13 院長の指示
+    assert all(mirror.skip_reason(MON + dt.timedelta(days=d), c) == "転載の設定がオフ" for d in range(7))
+    calls = []
+    monkeypatch.setattr(publishers, "post_gbp", lambda g, url: calls.append(g) or {"post_name": "p"})
+    it = {"id": "instagram-1217-900", "channel": "instagram", "text": "三島駅南口のCrea", "scheduled_at": "2026-12-17T09:00:00+09:00"}
+    assert publish.mirror_to_gbp(it, c) is None and calls == []
+
+
+def test_mirror_every_day_when_two_allowed(sandbox):
+    c = cfg_mirror_on()
     sandbox.put_queue("week-2026-12-14.json", [
         {"id": "gbp-1215-1000", "channel": "gbp", "status": "pending", "scheduled_at": "2026-12-15T10:00:00+09:00"}])
     assert all(mirror.skip_reason(MON + dt.timedelta(days=d), c) is None for d in range(7))
 
 
-def test_instagram_is_daily_at_nine():
+def test_instagram_slots_follow_config():
+    """Instagram の枠は config.yaml のとおり（今は木・金・土の9:00）。枠が無い曜日に作らない"""
+    want = sorted((generate.DAYS.index(s["day"]), s["time"]) for s in ig_slots())
     ig = [(d, t) for c, d, t in generate.week_slots(cfg(), MON) if c == "instagram"]
-    assert len(ig) == 7 and {t for _, t in ig} == {"9:00"}
-    assert sorted(d.weekday() for d, _ in ig) == list(range(7))
+    assert sorted((d.weekday(), t) for d, t in ig) == want
+    assert {s["day"] for s in ig_slots()} == {"thu", "fri", "sat"} and {s["time"] for s in ig_slots()} == {"9:00"}
+
+
+def test_threads_is_three_a_day():
+    """Threads は21:00の2連＋追加2本（12:30・22:30）＝1日3本（2026-12-11 院長の指示）"""
+    c = cfg()
+    th = [(d, t) for ch, d, t in generate.week_slots(c, MON) if ch == "threads"]
+    assert len(th) == 7 and {t for _, t in th} == {"21:00"}
+    assert sorted(t for t, _, _ in threads_extra.EXTRA) == ["12:30", "22:30"]
+    assert 1 + len(threads_extra.EXTRA) == c["channels"]["threads"]["posts_per_day"] == 3
 
 
 def test_posts_per_day_within_limit():
@@ -42,7 +80,8 @@ def test_posts_per_day_within_limit():
             per_day[d] = per_day.get(d, 0) + 1 + (len(threads_extra.EXTRA) if ch == "threads" else 0)
         for d in per_day:
             per_day[d] += 1   # meo-night の1本
-            per_day[d] += 1   # Instagramの毎日のGoogleマップ転載
+            if c["channels"]["instagram"].get("mirror_to_gbp"):
+                per_day[d] += 1   # Instagramのその日のGoogleマップ転載（転載オンのときだけ）
         assert max(per_day.values()) <= limit, per_day   # meo-night の1本も足して上限以内
 
 
@@ -93,12 +132,13 @@ def _gen(sandbox, monkeypatch, force):
     return sandbox.read("queue/week-2026-12-14.json")["items"]
 
 
-def test_weekly_generation_makes_seven_instagram(sandbox, monkeypatch):
+def test_weekly_generation_follows_instagram_slots(sandbox, monkeypatch):
     items = _gen(sandbox, monkeypatch, "0")
     ig = [x for x in items if x["channel"] == "instagram"]
-    assert len(ig) == 7 and all(x["scheduled_at"][11:16] == "09:00" for x in ig)
-    mirrored = sorted(x["id"] for x in ig if not x.get("gbp_mirror"))
-    assert len(mirrored) == 7   # 毎回Instagramと同じ内容をGoogleマップにも（2026-12-06〜）
+    assert len(ig) == len(ig_slots()) and all(x["scheduled_at"][11:16] == "09:00" for x in ig)
+    assert sorted(x["scheduled_at"][:10] for x in ig) == ["2026-12-17", "2026-12-18", "2026-12-19"]   # 木・金・土
+    # 転載オフ（2026-12-13〜）：どれもGoogleマップへは画像転載しない印が付く
+    assert all((x.get("gbp_mirror") or {}).get("status") == "skip" for x in ig)
 
 
 def test_existing_week_is_never_wiped(sandbox, monkeypatch):
@@ -114,7 +154,7 @@ def test_existing_week_is_never_wiped(sandbox, monkeypatch):
     by = {x["id"]: x for x in items}
     assert by["instagram-1217-900"]["text"] == "手で足した投稿" and by["threads-1214-830"]["text"] == "予約中"
     assert len([x for x in items if x["id"] == "instagram-1217-900"]) == 1
-    assert len([x for x in items if x["channel"] == "instagram"]) == 7
+    assert len([x for x in items if x["channel"] == "instagram"]) == len(ig_slots())
     _gen(sandbox, monkeypatch, "1")                                     # 2回目は空き枠がないので変わらない
     assert len(sandbox.read("queue/week-2026-12-14.json")["items"]) == len(items)
 
@@ -131,3 +171,11 @@ def test_hpb_body_limit_1000():
     over = "タイトル三島\n" + "あ" * 1001
     assert not [i for i in compliance.check(ok, "hpb_blog") if i["category"] == "文字数オーバー"]
     assert [i for i in compliance.check(over, "hpb_blog") if i["category"] == "文字数オーバー"]
+
+
+def test_nightly_insights_is_forced():
+    """夜21:40の反応集めは FORCE=1（予備の daily-insights.yml が朝に遅れて動いても夜の本番を見送らない。2026-12-15）"""
+    from pathlib import Path
+    y = (Path(__file__).resolve().parent.parent / ".github" / "workflows" / "publish.yml").read_text()
+    assert 'FORCE=1 python -c "from crea import insights; insights.main(report=False)"' in y
+    assert "daily_insights_last.txt" in y   # 1日1回の歯止めは残す
