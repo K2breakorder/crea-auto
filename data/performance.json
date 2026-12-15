@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:20:54.080709+09:00",
+  "updated_at": "2026-12-15T22:01:08.597742+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -6668,12 +6668,31 @@
       "chars": 131,
       "has_url": false,
       "metrics": {
-        "views": 4,
-        "likes": 0,
+        "views": 6,
+        "likes": 1,
         "replies": 0,
         "reposts": 0
       },
-      "score": 0.0,
+      "score": 1.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1215-2100",
+      "channel": "threads",
+      "topic": "寒邪と3つの首",
+      "first_line": "冬の冷えは、外から入ってくる。東洋医学では、その入り口が3つあって、",
+      "scheduled_at": "2026-12-15T21:00:00+09:00",
+      "posted_at": "2026-12-15T21:02:12.653749+09:00",
+      "kind": "main",
+      "chars": 34,
+      "has_url": false,
+      "metrics": {
+        "views": 84,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 3.8,
       "checkpoints": {}
     }
   ],
@@ -6690,7 +6709,7 @@
       ]
     },
     "threads": {
-      "ok": 185,
+      "ok": 183,
       "failed": 0,
       "reasons": []
     }
