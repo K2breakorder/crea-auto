@@ -6463,6 +6463,14 @@
           "reposts": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-13T21:30:51.386454+09:00"
+        },
+        "72h": {
+          "views": 85,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-15T21:30:41.492496+09:00"
         }
       }
     },
@@ -6619,7 +6627,16 @@
         "reposts": 0
       },
       "score": 3.7,
-      "checkpoints": {}
+      "checkpoints": {
+        "24h": {
+          "views": 70,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-15T21:30:41.492496+09:00"
+        }
+      }
     },
     {
       "id": "threads-1214-x2230",
@@ -6673,7 +6690,7 @@
       ]
     },
     "threads": {
-      "ok": 183,
+      "ok": 185,
       "failed": 0,
       "reasons": []
     }
