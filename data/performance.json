@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:56:09.031906+09:00",
+  "updated_at": "2026-12-15T19:20:54.080709+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -4693,7 +4693,7 @@
       "chars": 213,
       "has_url": false,
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -6267,7 +6267,7 @@
       "chars": 151,
       "has_url": false,
       "metrics": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -6593,12 +6593,69 @@
           "at": "2026-12-15T13:01:01.441852+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1214-2100",
+      "channel": "threads",
+      "topic": "冬と腎",
+      "first_line": "冬に腰や足元が冷えるのは、東洋医学でいう「腎（じん）」と関係があって、",
+      "scheduled_at": "2026-12-14T21:00:00+09:00",
+      "posted_at": "2026-12-14T21:02:05.365709+09:00",
+      "kind": "main",
+      "chars": 35,
+      "has_url": false,
+      "metrics": {
+        "views": 70,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 3.7,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1214-x2230",
+      "channel": "threads",
+      "topic": "寝る前に足の裏を包む呼吸",
+      "first_line": "寝る前、片足の裏を両手で包んでみてください。",
+      "scheduled_at": "2026-12-14T22:30:00+09:00",
+      "posted_at": "2026-12-14T22:31:20.235246+09:00",
+      "kind": "extra",
+      "chars": 147,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1215-x1230",
+      "channel": "threads",
+      "topic": "昼休みの手首ケア",
+      "first_line": "【保存用】昼のデスクで冷える手首に30秒",
+      "scheduled_at": "2026-12-15T12:30:00+09:00",
+      "posted_at": "2026-12-15T12:31:22.916271+09:00",
+      "kind": "extra",
+      "chars": 131,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 19,
+      "failed": 18,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action",
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
@@ -6608,7 +6665,7 @@
       ]
     },
     "threads": {
-      "ok": 202,
+      "ok": 182,
       "failed": 0,
       "reasons": []
     }

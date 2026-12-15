@@ -218,11 +218,11 @@
     },
     "2026-12-11": {
       "maps": 0,
-      "search": 0,
+      "search": 9,
       "calls": 0,
       "directions": 0,
-      "website": 0,
-      "impressions": 0
+      "website": 1,
+      "impressions": 9
     },
     "2026-12-12": {
       "maps": 0,
@@ -233,6 +233,14 @@
       "impressions": 0
     },
     "2026-12-13": {
+      "maps": 0,
+      "search": 0,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 0
+    },
+    "2026-12-14": {
       "maps": 0,
       "search": 0,
       "calls": 0,
@@ -519,11 +527,11 @@
         },
         {
           "maps": 0,
-          "search": 0,
+          "search": 9,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 9,
           "date": "2026-12-11",
           "offset": 0
         },
@@ -548,13 +556,19 @@
           "offset": 2
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-14",
           "offset": 3
         }
       ],
       "before_avg": 16.3,
-      "after_avg": 0.0,
-      "complete": false
+      "after_avg": 2.2,
+      "complete": true
     },
     "gbp-1110-1000": {
       "date": "2026-11-10",
@@ -2349,17 +2363,17 @@
         },
         {
           "maps": 0,
-          "search": 0,
+          "search": 9,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 9,
           "date": "2026-12-11",
           "offset": 3
         }
       ],
       "before_avg": 19.0,
-      "after_avg": 12.2,
+      "after_avg": 14.5,
       "complete": true
     },
     "gbp-1210-1000": {
@@ -2409,11 +2423,11 @@
         },
         {
           "maps": 0,
-          "search": 0,
+          "search": 9,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 9,
           "date": "2026-12-11",
           "offset": 1
         },
@@ -2439,7 +2453,7 @@
         }
       ],
       "before_avg": 16.0,
-      "after_avg": 5.8,
+      "after_avg": 8.0,
       "complete": true
     },
     "instagram-1211-900-gbp": {
@@ -2479,11 +2493,11 @@
         },
         {
           "maps": 0,
-          "search": 0,
+          "search": 9,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 9,
           "date": "2026-12-11",
           "offset": 0
         },
@@ -2508,13 +2522,19 @@
           "offset": 2
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-14",
           "offset": 3
         }
       ],
       "before_avg": 16.3,
-      "after_avg": 0.0,
-      "complete": false
+      "after_avg": 2.2,
+      "complete": true
     },
     "gbp-1212-900": {
       "date": "2026-12-12",
@@ -2543,11 +2563,11 @@
         },
         {
           "maps": 0,
-          "search": 0,
+          "search": 9,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 9,
           "date": "2026-12-11",
           "offset": -1
         },
@@ -2572,6 +2592,12 @@
           "offset": 1
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-14",
           "offset": 2
         },
@@ -2580,7 +2606,7 @@
           "offset": 3
         }
       ],
-      "before_avg": 12.7,
+      "before_avg": 15.7,
       "after_avg": 0.0,
       "complete": false
     },
@@ -2611,11 +2637,11 @@
         },
         {
           "maps": 0,
-          "search": 0,
+          "search": 9,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 9,
           "date": "2026-12-11",
           "offset": -1
         },
@@ -2640,6 +2666,12 @@
           "offset": 1
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-14",
           "offset": 2
         },
@@ -2648,7 +2680,7 @@
           "offset": 3
         }
       ],
-      "before_avg": 12.7,
+      "before_avg": 15.7,
       "after_avg": 0.0,
       "complete": false
     },
@@ -2669,11 +2701,11 @@
         },
         {
           "maps": 0,
-          "search": 0,
+          "search": 9,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 9,
           "date": "2026-12-11",
           "offset": -2
         },
@@ -2698,6 +2730,12 @@
           "offset": 0
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-14",
           "offset": 1
         },
@@ -2710,15 +2748,71 @@
           "offset": 3
         }
       ],
-      "before_avg": 7.7,
+      "before_avg": 10.7,
       "after_avg": 0.0,
+      "complete": false
+    },
+    "gbp-1215-1000": {
+      "date": "2026-12-15",
+      "kind": "gbp",
+      "topic": "寒暖差で縮こまる朝の肩と腰",
+      "days": [
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-12",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-13",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-14",
+          "offset": -1
+        },
+        {
+          "date": "2026-12-15",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-16",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-17",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-18",
+          "offset": 3
+        }
+      ],
+      "before_avg": 0.0,
+      "after_avg": null,
       "complete": false
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-14T09:57:22.530072+09:00",
+    "at": "2026-12-15T19:21:56.031989+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-14T09:57:22.533287+09:00"
+  "updated_at": "2026-12-15T19:21:56.036586+09:00"
 }
