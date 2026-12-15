@@ -38,7 +38,8 @@ jobs:
           D=$(TZ=Asia/Tokyo date +%F); H=$(TZ=Asia/Tokyo date +%H%M)
           LAST=$(cat data/daily_insights_last.txt 2>/dev/null || true)
           if [ "$H" -ge 2140 ] && [ "$LAST" != "$D" ]; then
-            python -c "from crea import insights; insights.main(report=False)"
+            # FORCE=1：予備の daily-insights.yml が遅れて朝に動き updated_at が今日になっていても、夜の本番は見送らない（1日1回は daily_insights_last.txt で守る）
+            FORCE=1 python -c "from crea import insights; insights.main(report=False)"
             echo "$D" > data/daily_insights_last.txt
           else
             echo "今日の反応集めは済み、または21:40前のため見送り（$D $H 前回 $LAST）"
