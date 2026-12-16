@@ -294,7 +294,8 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-17T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "skip",
+      "skip_reason": "リール動画で投稿（院長の依頼 2026-12-17 8時・会話から4媒体に投稿）",
       "image": "instagram-1217-900-2026.jpg"
     },
     {
