@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:00:52.550375+09:00",
+  "updated_at": "2026-12-17T02:21:12.118624+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -8,9 +8,14 @@
       "first_line": "朝の肩、なんだか重くないですか？",
       "metrics": {
         "likes": 4,
-        "comments": 0
+        "comments": 0,
+        "reach": 45,
+        "saved": 0,
+        "shares": 0,
+        "views": 77,
+        "total_interactions": 4
       },
-      "score": 4.0,
+      "score": 4.5,
       "scheduled_at": "2026-11-09T12:10:00+09:00",
       "posted_at": "2026-11-09T18:49:34.144397+09:00",
       "kind": "main",
@@ -63,9 +68,14 @@
       "first_line": "肩のこわばり、実は足元とつながっているかも。",
       "metrics": {
         "likes": 4,
-        "comments": 0
+        "comments": 0,
+        "reach": 47,
+        "saved": 0,
+        "shares": 0,
+        "views": 72,
+        "total_interactions": 4
       },
-      "score": 4.0,
+      "score": 4.5,
       "scheduled_at": "2026-11-11T12:10:00+09:00",
       "posted_at": "2026-11-11T12:30:55.712270+09:00",
       "kind": "main",
@@ -137,9 +147,14 @@
       "first_line": "金曜の夜、肩が上がったままになっていませんか？",
       "metrics": {
         "likes": 0,
-        "comments": 0
+        "comments": 0,
+        "reach": 40,
+        "saved": 0,
+        "shares": 0,
+        "views": 70,
+        "total_interactions": 0
       },
-      "score": 0.0,
+      "score": 0.4,
       "scheduled_at": "2026-11-13T09:00:00+09:00",
       "posted_at": "2026-11-13T10:01:08.523937+09:00",
       "kind": "main",
@@ -211,9 +226,14 @@
       "first_line": "雨の日の「頭の重さ」、耳まわりが固まっていませんか？☔",
       "metrics": {
         "likes": 3,
-        "comments": 0
+        "comments": 0,
+        "reach": 38,
+        "saved": 0,
+        "shares": 0,
+        "views": 72,
+        "total_interactions": 3
       },
-      "score": 3.0,
+      "score": 3.4,
       "scheduled_at": "2026-11-16T09:00:00+09:00",
       "posted_at": "2026-11-16T09:01:07.023373+09:00",
       "kind": "main",
@@ -266,9 +286,14 @@
       "first_line": "肌がくすんで見える日は、顔のこわばりが関係しているかも？",
       "metrics": {
         "likes": 3,
-        "comments": 0
+        "comments": 0,
+        "reach": 38,
+        "saved": 0,
+        "shares": 0,
+        "views": 77,
+        "total_interactions": 3
       },
-      "score": 3.0,
+      "score": 3.4,
       "scheduled_at": "2026-11-18T09:00:00+09:00",
       "posted_at": "2026-11-18T09:01:14.440763+09:00",
       "kind": "main",
@@ -321,9 +346,14 @@
       "first_line": "「どこに相談すればいいか分からない」そんな不調、ありませんか？",
       "metrics": {
         "likes": 2,
-        "comments": 0
+        "comments": 0,
+        "reach": 34,
+        "saved": 0,
+        "shares": 0,
+        "views": 58,
+        "total_interactions": 2
       },
-      "score": 2.0,
+      "score": 2.3,
       "scheduled_at": "2026-11-20T09:00:00+09:00",
       "posted_at": "2026-11-20T09:01:00.920269+09:00",
       "kind": "main",
@@ -395,9 +425,14 @@
       "first_line": "歩く日は、足首から冷えていませんか？",
       "metrics": {
         "likes": 1,
-        "comments": 0
+        "comments": 0,
+        "reach": 41,
+        "saved": 0,
+        "shares": 0,
+        "views": 71,
+        "total_interactions": 1
       },
-      "score": 1.0,
+      "score": 1.4,
       "scheduled_at": "2026-11-23T09:00:00+09:00",
       "posted_at": "2026-11-23T09:01:10.059854+09:00",
       "kind": "main",
@@ -431,9 +466,14 @@
       "first_line": "夕方、顔がこわばっていませんか？",
       "metrics": {
         "likes": 2,
-        "comments": 0
+        "comments": 0,
+        "reach": 35,
+        "saved": 0,
+        "shares": 0,
+        "views": 70,
+        "total_interactions": 2
       },
-      "score": 2.0,
+      "score": 2.4,
       "scheduled_at": "2026-11-24T09:00:00+09:00",
       "posted_at": "2026-11-24T09:01:15.830229+09:00",
       "kind": "main",
@@ -467,9 +507,14 @@
       "first_line": "肩こりなのに、お腹が冷えていませんか？",
       "metrics": {
         "likes": 3,
-        "comments": 0
+        "comments": 0,
+        "reach": 39,
+        "saved": 0,
+        "shares": 0,
+        "views": 65,
+        "total_interactions": 3
       },
-      "score": 3.0,
+      "score": 3.4,
       "scheduled_at": "2026-11-25T09:00:00+09:00",
       "posted_at": "2026-11-25T09:01:00.299624+09:00",
       "kind": "main",
@@ -1343,9 +1388,14 @@
       "first_line": "ちゃんと寝たはずなのに、朝から体が重い。",
       "metrics": {
         "likes": 0,
-        "comments": 0
+        "comments": 0,
+        "reach": 28,
+        "saved": 0,
+        "shares": 0,
+        "views": 54,
+        "total_interactions": 0
       },
-      "score": 0.0,
+      "score": 0.3,
       "scheduled_at": "2026-11-29T09:00:00+09:00",
       "posted_at": "2026-11-29T09:01:04.292938+09:00",
       "kind": "main",
@@ -1647,9 +1697,14 @@
       "first_line": "最近、ため息ばかり出ている気がする。",
       "metrics": {
         "likes": 4,
-        "comments": 0
+        "comments": 0,
+        "reach": 32,
+        "saved": 0,
+        "shares": 0,
+        "views": 62,
+        "total_interactions": 4
       },
-      "score": 4.0,
+      "score": 4.3,
       "scheduled_at": "2026-11-30T09:00:00+09:00",
       "posted_at": "2026-11-30T09:01:02.743734+09:00",
       "kind": "main",
@@ -1983,9 +2038,14 @@
       "first_line": "お風呂は好きなのに、服を脱ぐ瞬間だけ身がすくむ。",
       "metrics": {
         "likes": 0,
-        "comments": 0
+        "comments": 0,
+        "reach": 31,
+        "saved": 0,
+        "shares": 0,
+        "views": 45,
+        "total_interactions": 0
       },
-      "score": 0.0,
+      "score": 0.3,
       "scheduled_at": "2026-12-01T09:00:00+09:00",
       "posted_at": "2026-12-01T09:01:06.542929+09:00",
       "kind": "main",
@@ -2335,7 +2395,12 @@
       "channel": "threads",
       "topic": "ちゃんと休んだのに疲れが抜けない（C：湯上がりから軽い朝へ＋LINE）",
       "first_line": "寒い脱衣所でも、ぶるっと身をすくめずに服を脱げる。",
-      "metrics": {},
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
       "score": 0.0,
       "scheduled_at": "2026-12-02T08:30:00+09:00",
       "posted_at": "2026-12-02T08:31:31.865761+09:00",
@@ -3613,9 +3678,14 @@
       "has_url": true,
       "metrics": {
         "likes": 1,
-        "comments": 0
+        "comments": 0,
+        "reach": 29,
+        "saved": 0,
+        "shares": 0,
+        "views": 46,
+        "total_interactions": 1
       },
-      "score": 1.0,
+      "score": 1.3,
       "checkpoints": {
         "24h": {
           "likes": 1,
@@ -4089,9 +4159,14 @@
       "has_url": true,
       "metrics": {
         "likes": 1,
-        "comments": 0
+        "comments": 0,
+        "reach": 26,
+        "saved": 0,
+        "shares": 0,
+        "views": 42,
+        "total_interactions": 1
       },
-      "score": 1.0,
+      "score": 1.3,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -4565,9 +4640,14 @@
       "has_url": true,
       "metrics": {
         "likes": 4,
-        "comments": 0
+        "comments": 0,
+        "reach": 31,
+        "saved": 1,
+        "shares": 0,
+        "views": 63,
+        "total_interactions": 5
       },
-      "score": 4.0,
+      "score": 9.3,
       "checkpoints": {
         "24h": {
           "likes": 2,
@@ -6901,33 +6981,50 @@
       "chars": 39,
       "has_url": false,
       "metrics": {
-        "views": 12,
+        "views": 19,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 3.1,
+      "score": 3.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1216-x2230",
+      "channel": "threads",
+      "topic": "布団の中で脇腹に手を当てる呼吸",
+      "first_line": "【保存用】布団に入ったら、脇腹に手を当てる",
+      "scheduled_at": "2026-12-16T22:30:00+09:00",
+      "posted_at": "2026-12-16T22:31:30.032575+09:00",
+      "kind": "extra",
+      "chars": 112,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
       "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 0,
-      "failed": 18,
+      "ok": 15,
+      "failed": 3,
       "reasons": [
-        "insights: HTTP 400 code=10: (#10) Application does not have permission for this action",
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
         "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-        "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+        "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+        "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18159545239482936' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       ]
     },
     "threads": {
-      "ok": 189,
-      "failed": 1,
-      "reasons": [
-        "insights: HTTP 500 code=1: Please reduce the amount of data you're asking for, then retry your request"
-      ]
+      "ok": 187,
+      "failed": 0,
+      "reasons": []
     }
   }
 }
