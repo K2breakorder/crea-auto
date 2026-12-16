@@ -18,6 +18,8 @@ PERF = DATA / "performance.json"
 
 # 画像（FEED）投稿で今のAPIが返す指標。impressions は廃止済みなので使わない
 IG_METRICS = ["reach", "saved", "shares", "views", "total_interactions"]
+IG_REEL_METRICS = ["ig_reels_avg_watch_time"]   # リールだけ：平均再生時間（ミリ秒）
+IG_DIRECT_DAYS = 30   # 予約投稿を通さず出した投稿（リール等）を追いかける日数
 TH_METRICS = ["views", "likes", "replies", "reposts"]   # これまで実際に取れていた4つ
 CHECKPOINTS = [("24h", 24), ("72h", 72), ("7d", 168)]
 # この時間を過ぎても取れなかった区切りは「取り損ね」として空けておく（別の経過時間の値を混ぜない）
@@ -59,19 +61,20 @@ def ig_scope_hint(tok):
     return missing
 
 
-def ig_metrics(mid, tok):
+def ig_metrics(mid, tok, reel=False):
     """(数字, スコア, エラーのリスト)"""
     errors = []
+    wanted = IG_METRICS + (IG_REEL_METRICS if reel else [])
     d, err = _get(f"https://{IG_HOST}/{IG_VER}/{mid}", {"fields": "like_count,comments_count", "access_token": tok})
     if err:
         errors.append(f"いいね・コメント: {err}")
     m = {"likes": d.get("like_count", 0), "comments": d.get("comments_count", 0)}
     ins, err = _get(f"https://{IG_HOST}/{IG_VER}/{mid}/insights",
-                    {"metric": ",".join(IG_METRICS), "access_token": tok})
+                    {"metric": ",".join(wanted), "access_token": tok})
     if err and "code=100" in err:
         # 投稿の種類で使えない指標が1つでもあると全部失敗するので、1つずつ取り直す
         got, errs = [], []
-        for name in IG_METRICS:
+        for name in wanted:
             one, e1 = _get(f"https://{IG_HOST}/{IG_VER}/{mid}/insights", {"metric": name, "access_token": tok})
             if e1:
                 errs.append(f"{name}: {e1}")
@@ -88,6 +91,49 @@ def ig_metrics(mid, tok):
     score = (m.get("reach", 0) * 0.01 + m["likes"] + m["comments"] * 3
              + m.get("saved", 0) * 5 + m.get("shares", 0) * 5)
     return m, round(score, 1), errors
+
+
+def ig_account_id(tok):
+    """InstagramアカウントのID。IG_USER_ID が無ければトークンの許可情報から取り出す（分からなければ None）。"""
+    if os.environ.get("IG_USER_ID"):
+        return os.environ["IG_USER_ID"]
+    d, err = _get(f"https://{IG_HOST}/{IG_VER}/debug_token", {"input_token": tok, "access_token": tok})
+    for sc in (d.get("data") or {}).get("granular_scopes") or []:
+        if sc.get("scope") in ("instagram_content_publish", "instagram_basic") and sc.get("target_ids"):
+            return sc["target_ids"][0]
+    return None
+
+
+def ig_recent_media(tok):
+    """アカウントに今ある最近の投稿。(一覧, 読めたか)。手で出したリールもここに入る。"""
+    iid = ig_account_id(tok)
+    if not iid:
+        return [], False
+    d, err = _get(f"https://{IG_HOST}/{IG_VER}/{iid}/media",
+                  {"fields": "id,caption,timestamp,media_type,media_product_type", "limit": 50, "access_token": tok})
+    media = d.get("data") or []
+    return media, not err and bool(media)
+
+
+def ig_direct_items(media, known, t):
+    """予約投稿の仕組みを通さずに出した投稿（リール等）を、集計用の形にする。"""
+    for x in media:
+        try:
+            posted = dt.datetime.fromisoformat(x["timestamp"].replace("+0000", "+00:00")).astimezone(t.tzinfo)
+        except Exception:
+            continue
+        if x["id"] in known or (t - posted).days >= IG_DIRECT_DAYS:
+            continue
+        text = x.get("caption") or ""
+        reel = x.get("media_product_type") == "REELS"
+        yield {"id": f"instagram-media-{x['id']}", "channel": "instagram", "text": text,
+               "topic": ("リール：" if reel else "") + text.split("\n")[0][:40],
+               "scheduled_at": posted.isoformat(), "posted_at": posted.isoformat(),
+               "kind": "reel" if reel else "direct"}, x["id"]
+
+
+def _is_gone(errs):
+    return any("code=100" in e and "does not exist" in e for e in errs)
 
 
 # ---------------- Threads ----------------
@@ -111,7 +157,7 @@ def _base_record(it):
     text = it.get("text") or ""
     return {"id": it["id"], "channel": it["channel"], "topic": it.get("topic"),
             "first_line": text.split("\n")[0][:60], "scheduled_at": it.get("scheduled_at"),
-            "posted_at": it.get("posted_at"), "kind": "extra" if it.get("extra_of") else "main",
+            "posted_at": it.get("posted_at"), "kind": it.get("kind") if it.get("kind") in ("reel", "direct") else ("extra" if it.get("extra_of") else "main"),
             "chars": len(text), "has_url": "http" in text}
 
 
@@ -124,7 +170,7 @@ def _hours_since(posted_at, t):
 
 def _fetch(it, mid, toks):
     if it["channel"] == "instagram":
-        return ig_metrics(mid, toks["instagram"])
+        return ig_metrics(mid, toks["instagram"], reel=it.get("kind") == "reel")
     return threads_metrics(mid, toks["threads"])
 
 
@@ -168,9 +214,15 @@ def collect(t=None, only_due=False):
     status = {} if not only_due else dict(perf.get("fetch_status") or {})
     hint_checked = False
     changed = False
-    for it, mid in _posted_items():
+    items = list(_posted_items())
+    media, listed = ig_recent_media(toks["instagram"]) if toks["instagram"] else ([], False)
+    alive = {x["id"] for x in media}
+    items += list(ig_direct_items(media, {mid for _, mid in items}, t))
+    for it, mid in items:
         ch = it["channel"]
         rec = by_id.get(it["id"]) or _base_record(it)
+        if rec.get("gone"):
+            continue
         if only_due:
             h = _hours_since(rec.get("posted_at") or it.get("posted_at"), t)
             if not due_labels(h, rec.get("checkpoints")):
@@ -180,6 +232,13 @@ def collect(t=None, only_due=False):
             _note_error(status, ch, [f"{'IG_ACCESS_TOKEN' if ch == 'instagram' else 'THREADS_ACCESS_TOKEN'} がありません"])
             continue
         m, s, errs = _fetch(it, mid, toks)
+        if ch == "instagram" and listed and mid not in alive and _is_gone(errs):
+            # アカウントの一覧は読めるのに、この投稿だけ無い＝削除された。0件という偽の数字を残さない
+            rec.update(_base_record(it), gone=True, metrics={}, score=None,
+                       checkpoints={k: v for k, v in (rec.get("checkpoints") or {}).items() if "reach" in v})
+            by_id[it["id"]] = rec
+            changed = True
+            continue
         if errs:
             _status_entry(status, ch)["failed"] += 1
             if ch == "instagram" and any("insights" in e for e in errs) and not hint_checked:

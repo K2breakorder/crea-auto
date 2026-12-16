@@ -16,6 +16,7 @@ Claude Code で作業するときは、まずこのファイルを守ってく�
 
 - 作られた投稿の予約一覧：`data/queue/week-YYYY-MM-DD.json`（`items[]` の `status` が `pending` のものがこれから公開される）
 - 反応の記録：`data/performance.json`（投稿ごとの `checkpoints` に 24h・72h・7d の値。比べるのは同じ経過時間どうしだけ）
+- Instagramの数字は、予約投稿の分に加えて、手やChromeで出したリール（過去30日）も自動で集める（`kind` が `reel`）。削除された投稿は `gone` とし、0件とは記録しない
 - Googleマップの日別の数字：`data/gbp_daily.json`／改善ルールと判定：`data/improvements.json`（法規・config.yaml の事実・投稿の本数は改善ルールで変えられない）
 - 投稿画像：`data/images/`
 

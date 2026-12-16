@@ -105,7 +105,9 @@ def test_capture_due_skips_old_posts(sandbox, monkeypatch):
     fake = FakeMeta()
     _use(monkeypatch, fake)
     insights.capture_due(at("2026-12-04T09:00:00+09:00"))
-    assert fake.calls == []                            # 古い投稿を30分ごとに取りにいかない
+    # 古い投稿の数字は30分ごとに取りにいかない（手で出したリールを見つけるための一覧・トークン確認の1回だけは可）
+    assert not [u for u, _ in fake.calls if "TH1" in u or "IG1" in u or u.endswith("/insights")]
+    assert len(fake.calls) <= 1
 
 
 def test_full_refresh_only_once_a_day(sandbox, monkeypatch):
