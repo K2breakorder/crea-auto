@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:08:16.702106+09:00",
+  "updated_at": "2026-12-16T22:00:52.550375+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -2335,12 +2335,7 @@
       "channel": "threads",
       "topic": "ちゃんと休んだのに疲れが抜けない（C：湯上がりから軽い朝へ＋LINE）",
       "first_line": "寒い脱衣所でも、ぶるっと身をすくめずに服を脱げる。",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "replies": 0,
-        "reposts": 0
-      },
+      "metrics": {},
       "score": 0.0,
       "scheduled_at": "2026-12-02T08:30:00+09:00",
       "posted_at": "2026-12-02T08:31:31.865761+09:00",
@@ -6723,7 +6718,7 @@
       "chars": 35,
       "has_url": false,
       "metrics": {
-        "views": 71,
+        "views": 72,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -6807,7 +6802,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 130,
+        "views": 131,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -6861,6 +6856,25 @@
       },
       "score": 0.0,
       "checkpoints": {}
+    },
+    {
+      "id": "threads-1216-2100",
+      "channel": "threads",
+      "topic": "イライラと肝",
+      "first_line": "イライラが続くのは、性格のせいとは限らない。東洋医学では「肝」が関わっていて、",
+      "scheduled_at": "2026-12-16T21:00:00+09:00",
+      "posted_at": "2026-12-16T21:02:14.565521+09:00",
+      "kind": "main",
+      "chars": 39,
+      "has_url": false,
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 3.1,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
@@ -6876,9 +6890,11 @@
       ]
     },
     "threads": {
-      "ok": 189,
-      "failed": 0,
-      "reasons": []
+      "ok": 185,
+      "failed": 1,
+      "reasons": [
+        "insights: HTTP 500 code=1: Please reduce the amount of data you're asking for, then retry your request"
+      ]
     }
   }
 }
