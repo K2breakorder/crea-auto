@@ -6807,13 +6807,22 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 124,
+        "views": 130,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 4.2,
-      "checkpoints": {}
+      "score": 4.3,
+      "checkpoints": {
+        "24h": {
+          "views": 130,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-16T21:30:52.698458+09:00"
+        }
+      }
     },
     {
       "id": "threads-1215-x2230",
@@ -6867,7 +6876,7 @@
       ]
     },
     "threads": {
-      "ok": 188,
+      "ok": 189,
       "failed": 0,
       "reasons": []
     }
