@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:01:08.597742+09:00",
+  "updated_at": "2026-12-16T15:08:16.702106+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -1286,7 +1286,7 @@
       "topic": "朝のひとこと",
       "first_line": "起きた瞬間から、ふくらはぎが重い…。",
       "metrics": {
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -5177,7 +5177,7 @@
       "chars": 149,
       "has_url": false,
       "metrics": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -6699,7 +6699,7 @@
       "chars": 35,
       "has_url": false,
       "metrics": {
-        "views": 70,
+        "views": 71,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -6783,19 +6783,57 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 84,
+        "views": 124,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 3.8,
+      "score": 4.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1215-x2230",
+      "channel": "threads",
+      "topic": "寝る前の足首まわし",
+      "first_line": "【保存用】布団に入ったら、首の後ろを温める",
+      "scheduled_at": "2026-12-15T22:30:00+09:00",
+      "posted_at": "2026-12-15T22:31:21.910851+09:00",
+      "kind": "extra",
+      "chars": 147,
+      "has_url": false,
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1216-x1230",
+      "channel": "threads",
+      "topic": "昼休みに足の甲をほぐす",
+      "first_line": "【保存用】昼休み、デスクで足の甲をほぐす",
+      "scheduled_at": "2026-12-16T12:30:00+09:00",
+      "posted_at": "2026-12-16T12:31:24.113475+09:00",
+      "kind": "extra",
+      "chars": 110,
+      "has_url": false,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
       "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
       "ok": 0,
-      "failed": 19,
+      "failed": 18,
       "reasons": [
         "insights: HTTP 400 code=10: (#10) Application does not have permission for this action",
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
@@ -6805,7 +6843,7 @@
       ]
     },
     "threads": {
-      "ok": 194,
+      "ok": 185,
       "failed": 0,
       "reasons": []
     }
