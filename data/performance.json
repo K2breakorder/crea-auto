@@ -5550,6 +5550,42 @@
       }
     },
     {
+      "id": "instagram-media-17894695314687055",
+      "channel": "instagram",
+      "topic": "リール：休息をとっても疲れが抜けない。",
+      "first_line": "休息をとっても疲れが抜けない。",
+      "scheduled_at": "2026-12-09T09:25:22+09:00",
+      "posted_at": "2026-12-09T09:25:22+09:00",
+      "kind": "reel",
+      "chars": 771,
+      "has_url": false,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 49,
+        "saved": 0,
+        "shares": 0,
+        "views": 77,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 12898
+      },
+      "score": 1.5,
+      "checkpoints": {
+        "7d": {
+          "likes": 1,
+          "comments": 0,
+          "reach": 49,
+          "saved": 0,
+          "shares": 0,
+          "views": 77,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 12898,
+          "elapsed_h": 185.1,
+          "at": "2026-12-17T02:30:58.122403+09:00"
+        }
+      }
+    },
+    {
       "id": "threads-1209-x1030",
       "channel": "threads",
       "topic": "夕方の余力は全身のつながりで決まる",
@@ -6712,6 +6748,42 @@
       }
     },
     {
+      "id": "instagram-media-17883017412635729",
+      "channel": "instagram",
+      "topic": "リール：夜、脚がだるくて寝つきにくい日はありませんか？",
+      "first_line": "夜、脚がだるくて寝つきにくい日はありませんか？",
+      "scheduled_at": "2026-12-13T09:01:42+09:00",
+      "posted_at": "2026-12-13T09:01:42+09:00",
+      "kind": "reel",
+      "chars": 794,
+      "has_url": true,
+      "metrics": {
+        "likes": 2,
+        "comments": 0,
+        "reach": 115,
+        "saved": 0,
+        "shares": 0,
+        "views": 132,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 3336
+      },
+      "score": 3.2,
+      "checkpoints": {
+        "72h": {
+          "likes": 2,
+          "comments": 0,
+          "reach": 115,
+          "saved": 0,
+          "shares": 0,
+          "views": 132,
+          "total_interactions": 2,
+          "ig_reels_avg_watch_time": 3336,
+          "elapsed_h": 89.5,
+          "at": "2026-12-17T02:30:58.122403+09:00"
+        }
+      }
+    },
+    {
       "id": "threads-1213-x1230",
       "channel": "threads",
       "topic": "昼休みに椅子で肩をゆるめる",
@@ -7011,7 +7083,7 @@
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 15,
+      "ok": 17,
       "failed": 3,
       "reasons": [
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
