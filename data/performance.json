@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:21:12.118624+09:00",
+  "updated_at": "2026-12-17T22:01:03.992981+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -227,7 +227,7 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 38,
+        "reach": 39,
         "saved": 0,
         "shares": 0,
         "views": 72,
@@ -362,6 +362,29 @@
       "checkpoints": {}
     },
     {
+      "id": "instagram-media-17919542622513740",
+      "channel": "instagram",
+      "topic": "リール：その首マッサージ、全部ムダです。",
+      "first_line": "その首マッサージ、全部ムダです。",
+      "scheduled_at": "2026-11-20T11:41:27+09:00",
+      "posted_at": "2026-11-20T11:41:27+09:00",
+      "kind": "reel",
+      "chars": 529,
+      "has_url": false,
+      "metrics": {
+        "likes": 5,
+        "comments": 0,
+        "reach": 65,
+        "saved": 0,
+        "shares": 0,
+        "views": 92,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 8959
+      },
+      "score": 5.7,
+      "checkpoints": {}
+    },
+    {
       "id": "threads-1121-830",
       "channel": "threads",
       "topic": "3連休初日のおでかけ前の整え",
@@ -381,6 +404,29 @@
       "checkpoints": {}
     },
     {
+      "id": "instagram-media-18179085157452051",
+      "channel": "instagram",
+      "topic": "リール：鼻だけ治そうとする時代、終わった。",
+      "first_line": "鼻だけ治そうとする時代、終わった。",
+      "scheduled_at": "2026-11-21T09:37:41+09:00",
+      "posted_at": "2026-11-21T09:37:41+09:00",
+      "kind": "reel",
+      "chars": 580,
+      "has_url": false,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 44,
+        "saved": 0,
+        "shares": 0,
+        "views": 66,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 57378
+      },
+      "score": 1.4,
+      "checkpoints": {}
+    },
+    {
       "id": "threads-1122-830",
       "channel": "threads",
       "topic": "連休の夜のひとこと・口コミのお願い",
@@ -397,6 +443,29 @@
       "kind": "main",
       "chars": 201,
       "has_url": false,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-media-18139855471654191",
+      "channel": "instagram",
+      "topic": "リール：ベトナムの提携クリニックに、現地で有名なMCのThanh Thanh Huyền",
+      "first_line": "ベトナムの提携クリニックに、現地で有名なMCのThanh Thanh Huyềnさんが来てくれました🇻🇳",
+      "scheduled_at": "2026-11-22T10:11:25+09:00",
+      "posted_at": "2026-11-22T10:11:25+09:00",
+      "kind": "reel",
+      "chars": 625,
+      "has_url": false,
+      "metrics": {
+        "likes": 4,
+        "comments": 0,
+        "reach": 129,
+        "saved": 1,
+        "shares": 0,
+        "views": 180,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 14403
+      },
+      "score": 10.3,
       "checkpoints": {}
     },
     {
@@ -539,6 +608,29 @@
       "kind": "main",
       "chars": 230,
       "has_url": false,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-media-17977988307172422",
+      "channel": "instagram",
+      "topic": "リール：そのストレッチ、体を固めてます。",
+      "first_line": "そのストレッチ、体を固めてます。",
+      "scheduled_at": "2026-11-26T09:17:21+09:00",
+      "posted_at": "2026-11-26T09:17:21+09:00",
+      "kind": "reel",
+      "chars": 685,
+      "has_url": false,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 39,
+        "saved": 0,
+        "shares": 0,
+        "views": 51,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 10339
+      },
+      "score": 1.4,
       "checkpoints": {}
     },
     {
@@ -792,6 +884,29 @@
           "at": "2026-12-04T22:00:50.564527+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18376936396213960",
+      "channel": "instagram",
+      "topic": "リール：まだ肩だけ揉んでるの？終わってます。",
+      "first_line": "まだ肩だけ揉んでるの？終わってます。",
+      "scheduled_at": "2026-11-27T07:45:53+09:00",
+      "posted_at": "2026-11-27T07:45:53+09:00",
+      "kind": "reel",
+      "chars": 752,
+      "has_url": false,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 55,
+        "saved": 0,
+        "shares": 0,
+        "views": 82,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 11325
+      },
+      "score": 1.6,
+      "checkpoints": {}
     },
     {
       "id": "threads-1127-830",
@@ -1102,6 +1217,29 @@
       }
     },
     {
+      "id": "instagram-media-18112976306195839",
+      "channel": "instagram",
+      "topic": "リール：そのタオル体操、巻き肩は戻りません。",
+      "first_line": "そのタオル体操、巻き肩は戻りません。",
+      "scheduled_at": "2026-11-28T08:39:09+09:00",
+      "posted_at": "2026-11-28T08:39:09+09:00",
+      "kind": "reel",
+      "chars": 752,
+      "has_url": false,
+      "metrics": {
+        "likes": 2,
+        "comments": 0,
+        "reach": 49,
+        "saved": 0,
+        "shares": 0,
+        "views": 69,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 13882
+      },
+      "score": 2.5,
+      "checkpoints": {}
+    },
+    {
       "id": "threads-1128-x1030",
       "channel": "threads",
       "topic": "ふくらはぎと足元の冷え",
@@ -1331,7 +1469,7 @@
       "topic": "朝のひとこと",
       "first_line": "起きた瞬間から、ふくらはぎが重い…。",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -2427,6 +2565,29 @@
       }
     },
     {
+      "id": "instagram-media-18080150522585568",
+      "channel": "instagram",
+      "topic": "リール：その強押し、肩はもっと硬くなります。",
+      "first_line": "その強押し、肩はもっと硬くなります。",
+      "scheduled_at": "2026-12-02T09:06:37+09:00",
+      "posted_at": "2026-12-02T09:06:37+09:00",
+      "kind": "reel",
+      "chars": 731,
+      "has_url": false,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 44,
+        "saved": 0,
+        "shares": 0,
+        "views": 59,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 9609
+      },
+      "score": 0.4,
+      "checkpoints": {}
+    },
+    {
       "id": "threads-1202-x1030",
       "channel": "threads",
       "topic": "脱衣所の寒さで体が力む気づき",
@@ -2533,6 +2694,29 @@
           "at": "2026-12-09T15:00:54.586881+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18099948752690375",
+      "channel": "instagram",
+      "topic": "リール：VIPとして、ミスコンのイベントに招待していただきました✨",
+      "first_line": "VIPとして、ミスコンのイベントに招待していただきました✨",
+      "scheduled_at": "2026-12-02T16:29:42+09:00",
+      "posted_at": "2026-12-02T16:29:42+09:00",
+      "kind": "reel",
+      "chars": 293,
+      "has_url": false,
+      "metrics": {
+        "likes": 3,
+        "comments": 0,
+        "reach": 84,
+        "saved": 0,
+        "shares": 0,
+        "views": 125,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 5933
+      },
+      "score": 3.8,
+      "checkpoints": {}
     },
     {
       "id": "threads-1202-x1630",
@@ -2829,6 +3013,29 @@
           "at": "2026-12-10T11:01:02.526445+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18151752157571402",
+      "channel": "instagram",
+      "topic": "リール：その食いしばり、顔を下げ続けています。",
+      "first_line": "その食いしばり、顔を下げ続けています。",
+      "scheduled_at": "2026-12-03T11:53:55+09:00",
+      "posted_at": "2026-12-03T11:53:55+09:00",
+      "kind": "reel",
+      "chars": 877,
+      "has_url": false,
+      "metrics": {
+        "likes": 2,
+        "comments": 0,
+        "reach": 42,
+        "saved": 0,
+        "shares": 0,
+        "views": 65,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7613
+      },
+      "score": 2.4,
+      "checkpoints": {}
     },
     {
       "id": "threads-1203-x1230",
@@ -4287,7 +4494,7 @@
       "chars": 199,
       "has_url": false,
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -5110,6 +5317,29 @@
       }
     },
     {
+      "id": "instagram-media-18120891845276956",
+      "channel": "instagram",
+      "topic": "リール：夕方になると、どっと疲れる人へ",
+      "first_line": "夕方になると、どっと疲れる人へ",
+      "scheduled_at": "2026-12-08T09:36:29+09:00",
+      "posted_at": "2026-12-08T09:36:29+09:00",
+      "kind": "reel",
+      "chars": 564,
+      "has_url": true,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 32,
+        "saved": 0,
+        "shares": 0,
+        "views": 37,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 4861
+      },
+      "score": 1.3,
+      "checkpoints": {}
+    },
+    {
       "id": "threads-1208-x1030",
       "channel": "threads",
       "topic": "気温差の週は肩がすくみやすい",
@@ -5565,9 +5795,9 @@
         "reach": 49,
         "saved": 0,
         "shares": 0,
-        "views": 77,
+        "views": 78,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 12898
+        "ig_reels_avg_watch_time": 12720
       },
       "score": 1.5,
       "checkpoints": {
@@ -6038,12 +6268,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 73,
+        "reach": 74,
         "saved": 0,
         "shares": 0,
-        "views": 105,
+        "views": 106,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 9138
+        "ig_reels_avg_watch_time": 9055
       },
       "score": 0.7,
       "checkpoints": {
@@ -6479,25 +6709,10 @@
       "kind": "main",
       "chars": 772,
       "has_url": true,
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      },
-      "score": 0.0,
-      "checkpoints": {
-        "24h": {
-          "likes": 0,
-          "comments": 0,
-          "elapsed_h": 24.5,
-          "at": "2026-12-12T09:30:54.621226+09:00"
-        },
-        "72h": {
-          "likes": 0,
-          "comments": 0,
-          "elapsed_h": 72.0,
-          "at": "2026-12-14T09:01:16.494587+09:00"
-        }
-      }
+      "metrics": {},
+      "score": null,
+      "checkpoints": {},
+      "gone": true
     },
     {
       "id": "threads-1211-x1030",
@@ -6644,6 +6859,29 @@
       }
     },
     {
+      "id": "instagram-media-18100819097139204",
+      "channel": "instagram",
+      "topic": "リール：脚のむくみ、水分を控えれば減ると思っていませんか？",
+      "first_line": "脚のむくみ、水分を控えれば減ると思っていませんか？",
+      "scheduled_at": "2026-12-11T18:01:18+09:00",
+      "posted_at": "2026-12-11T18:01:18+09:00",
+      "kind": "reel",
+      "chars": 722,
+      "has_url": true,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 38,
+        "saved": 0,
+        "shares": 0,
+        "views": 58,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6790
+      },
+      "score": 1.4,
+      "checkpoints": {}
+    },
+    {
       "id": "threads-1211-x2230",
       "channel": "threads",
       "topic": "【保存用】寝る前のバンザイ伸び＋二択コメント",
@@ -6689,25 +6927,33 @@
       "kind": "main",
       "chars": 771,
       "has_url": true,
+      "metrics": {},
+      "score": null,
+      "checkpoints": {},
+      "gone": true
+    },
+    {
+      "id": "instagram-media-17970217601980583",
+      "channel": "instagram",
+      "topic": "リール：「最近、写真に写る自分の顔が、なんだか疲れて見える」",
+      "first_line": "「最近、写真に写る自分の顔が、なんだか疲れて見える」",
+      "scheduled_at": "2026-12-12T09:22:29+09:00",
+      "posted_at": "2026-12-12T09:22:29+09:00",
+      "kind": "reel",
+      "chars": 574,
+      "has_url": true,
       "metrics": {
         "likes": 0,
-        "comments": 0
+        "comments": 0,
+        "reach": 21,
+        "saved": 0,
+        "shares": 0,
+        "views": 32,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5594
       },
-      "score": 0.0,
-      "checkpoints": {
-        "24h": {
-          "likes": 0,
-          "comments": 0,
-          "elapsed_h": 24.5,
-          "at": "2026-12-13T09:30:44.571086+09:00"
-        },
-        "72h": {
-          "likes": 0,
-          "comments": 0,
-          "elapsed_h": 72.5,
-          "at": "2026-12-15T09:30:40.147130+09:00"
-        }
-      }
+      "score": 0.2,
+      "checkpoints": {}
     },
     {
       "id": "threads-1212-x1230",
@@ -6827,25 +7073,10 @@
       "kind": "main",
       "chars": 805,
       "has_url": true,
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      },
-      "score": 0.0,
-      "checkpoints": {
-        "24h": {
-          "likes": 0,
-          "comments": 0,
-          "elapsed_h": 24.0,
-          "at": "2026-12-14T09:01:16.494587+09:00"
-        },
-        "72h": {
-          "likes": 0,
-          "comments": 0,
-          "elapsed_h": 72.5,
-          "at": "2026-12-16T09:30:44.513103+09:00"
-        }
-      }
+      "metrics": {},
+      "score": null,
+      "checkpoints": {},
+      "gone": true
     },
     {
       "id": "instagram-media-17883017412635729",
@@ -6860,12 +7091,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 115,
+        "reach": 116,
         "saved": 0,
         "shares": 0,
-        "views": 132,
+        "views": 133,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3336
+        "ig_reels_avg_watch_time": 3343
       },
       "score": 3.2,
       "checkpoints": {
@@ -6968,12 +7199,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 63,
+        "reach": 64,
         "saved": 0,
         "shares": 0,
-        "views": 75,
+        "views": 76,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 4703
+        "ig_reels_avg_watch_time": 4959
       },
       "score": 2.6,
       "checkpoints": {
@@ -7074,12 +7305,12 @@
       "chars": 147,
       "has_url": false,
       "metrics": {
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "replies": 0,
         "reposts": 0
       },
-      "score": 0.0,
+      "score": 0.1,
       "checkpoints": {
         "24h": {
           "views": 4,
@@ -7090,6 +7321,29 @@
           "at": "2026-12-15T23:01:04.743540+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18136273001301793",
+      "channel": "instagram",
+      "topic": "リール：湿疹が出る場所にも、法則があるんです。",
+      "first_line": "湿疹が出る場所にも、法則があるんです。",
+      "scheduled_at": "2026-12-15T08:31:28+09:00",
+      "posted_at": "2026-12-15T08:31:28+09:00",
+      "kind": "reel",
+      "chars": 762,
+      "has_url": false,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 45,
+        "saved": 0,
+        "shares": 0,
+        "views": 61,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8588
+      },
+      "score": 1.4,
+      "checkpoints": {}
     },
     {
       "id": "threads-1215-x1230",
@@ -7130,7 +7384,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 131,
+        "views": 132,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7188,12 +7442,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 57,
+        "reach": 59,
         "saved": 0,
         "shares": 1,
-        "views": 78,
+        "views": 80,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 3662
+        "ig_reels_avg_watch_time": 3678
       },
       "score": 5.6,
       "checkpoints": {
@@ -7285,22 +7539,77 @@
       },
       "score": 0.0,
       "checkpoints": {}
+    },
+    {
+      "id": "instagram-media-17945472381402646",
+      "channel": "instagram",
+      "topic": "リール：朝、腰が重くて、靴下を座って履いていませんか？",
+      "first_line": "朝、腰が重くて、靴下を座って履いていませんか？",
+      "scheduled_at": "2026-12-17T07:59:10+09:00",
+      "posted_at": "2026-12-17T07:59:10+09:00",
+      "kind": "reel",
+      "chars": 692,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 22,
+        "saved": 0,
+        "shares": 0,
+        "views": 29,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5915
+      },
+      "score": 0.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1217-x1230",
+      "channel": "threads",
+      "topic": "【保存用】昼のデスクで冷える指先に30秒",
+      "first_line": "【保存用】昼のデスクで冷える指先に30秒",
+      "scheduled_at": "2026-12-17T12:30:00+09:00",
+      "posted_at": "2026-12-17T12:31:24.368216+09:00",
+      "kind": "extra",
+      "chars": 112,
+      "has_url": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1217-2100",
+      "channel": "threads",
+      "topic": "ため息の意味",
+      "first_line": "ため息が増える冬。東洋医学では、感情を7つに分けて体を見ていて、",
+      "scheduled_at": "2026-12-17T21:00:00+09:00",
+      "posted_at": "2026-12-17T21:02:08.633989+09:00",
+      "kind": "main",
+      "chars": 32,
+      "has_url": false,
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 3.1,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 20,
-      "failed": 3,
-      "reasons": [
-        "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-        "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-        "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-        "insights: reach: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; saved: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; shares: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; views: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api; total_interactions: HTTP 400 code=100: Unsupported get request. Object with ID '18458463052133552' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-        "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18159545239482936' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-      ]
+      "ok": 34,
+      "failed": 0,
+      "reasons": []
     },
     "threads": {
-      "ok": 199,
+      "ok": 189,
       "failed": 0,
       "reasons": []
     }

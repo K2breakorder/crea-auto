@@ -241,12 +241,12 @@
       "impressions": 32
     },
     "2026-12-14": {
-      "maps": 0,
+      "maps": 14,
       "search": 0,
       "calls": 0,
       "directions": 0,
-      "website": 0,
-      "impressions": 0
+      "website": 1,
+      "impressions": 14
     },
     "2026-12-15": {
       "maps": 0,
@@ -572,18 +572,18 @@
           "offset": 2
         },
         {
-          "maps": 0,
+          "maps": 14,
           "search": 0,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 14,
           "date": "2026-12-14",
           "offset": 3
         }
       ],
       "before_avg": 16.3,
-      "after_avg": 14.0,
+      "after_avg": 17.5,
       "complete": true
     },
     "gbp-1110-1000": {
@@ -2538,18 +2538,18 @@
           "offset": 2
         },
         {
-          "maps": 0,
+          "maps": 14,
           "search": 0,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 14,
           "date": "2026-12-14",
           "offset": 3
         }
       ],
       "before_avg": 16.3,
-      "after_avg": 14.0,
+      "after_avg": 17.5,
       "complete": true
     },
     "gbp-1212-900": {
@@ -2608,12 +2608,12 @@
           "offset": 1
         },
         {
-          "maps": 0,
+          "maps": 14,
           "search": 0,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 14,
           "date": "2026-12-14",
           "offset": 2
         },
@@ -2629,7 +2629,7 @@
         }
       ],
       "before_avg": 17.7,
-      "after_avg": 10.2,
+      "after_avg": 13.8,
       "complete": true
     },
     "instagram-1212-900-gbp": {
@@ -2688,12 +2688,12 @@
           "offset": 1
         },
         {
-          "maps": 0,
+          "maps": 14,
           "search": 0,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 14,
           "date": "2026-12-14",
           "offset": 2
         },
@@ -2709,7 +2709,7 @@
         }
       ],
       "before_avg": 17.7,
-      "after_avg": 10.2,
+      "after_avg": 13.8,
       "complete": true
     },
     "instagram-1213-900-gbp": {
@@ -2758,12 +2758,12 @@
           "offset": 0
         },
         {
-          "maps": 0,
+          "maps": 14,
           "search": 0,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 14,
           "date": "2026-12-14",
           "offset": 1
         },
@@ -2789,7 +2789,7 @@
         }
       ],
       "before_avg": 15.7,
-      "after_avg": 8.0,
+      "after_avg": 11.5,
       "complete": true
     },
     "gbp-1215-1000": {
@@ -2818,12 +2818,12 @@
           "offset": -2
         },
         {
-          "maps": 0,
+          "maps": 14,
           "search": 0,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 0,
+          "website": 1,
+          "impressions": 14,
           "date": "2026-12-14",
           "offset": -1
         },
@@ -2856,15 +2856,15 @@
           "offset": 3
         }
       ],
-      "before_avg": 13.7,
+      "before_avg": 18.3,
       "after_avg": 0.0,
       "complete": false
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-17T02:22:11.733726+09:00",
+    "at": "2026-12-17T22:03:18.459659+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-17T02:22:11.737729+09:00"
+  "updated_at": "2026-12-17T22:03:18.462800+09:00"
 }
