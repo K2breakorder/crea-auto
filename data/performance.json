@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:01:03.992981+09:00",
+  "updated_at": "2026-12-18T03:05:28.510044+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -7215,12 +7215,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 64,
+        "reach": 65,
         "saved": 0,
         "shares": 0,
-        "views": 76,
+        "views": 77,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 4959
+        "ig_reels_avg_watch_time": 4944
       },
       "score": 2.6,
       "checkpoints": {
@@ -7408,7 +7408,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 132,
+        "views": 133,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7586,12 +7586,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 22,
+        "reach": 25,
         "saved": 0,
         "shares": 0,
-        "views": 29,
+        "views": 33,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5915
+        "ig_reels_avg_watch_time": 5407
       },
       "score": 0.2,
       "checkpoints": {}
@@ -7626,12 +7626,31 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 6,
+        "views": 58,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 3.1,
+      "score": 3.6,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1217-x2230",
+      "channel": "threads",
+      "topic": "布団に入ったら、両ひざを抱える",
+      "first_line": "布団に入ったら、両ひざをそっと抱えて。",
+      "scheduled_at": "2026-12-17T22:30:00+09:00",
+      "posted_at": "2026-12-17T22:31:32.802587+09:00",
+      "kind": "extra",
+      "chars": 134,
+      "has_url": false,
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
       "checkpoints": {}
     }
   ],
@@ -7642,7 +7661,7 @@
       "reasons": []
     },
     "threads": {
-      "ok": 193,
+      "ok": 190,
       "failed": 0,
       "reasons": []
     }
