@@ -64,6 +64,22 @@ def ig_location_id(tok, ig):
     return None
 
 
+OWN_USERNAME = "crea_mishima"  # Crea。ほかのアカウント（ドS塾長・Poland）の鍵では絶対に投稿しない
+
+
+def ensure_account(url, tok, label):
+    """鍵のアカウント名を確かめ、違えば投稿しない。一時エラーで読めないときだけは止めずに続ける"""
+    try:
+        r = dedupe.with_retry(lambda: requests.get(url, timeout=T, params={"fields": "id,username", "access_token": tok}),
+                              tries=2, label=f"{label}アカウント確認")
+        name = r.json().get("username") if r.ok else None
+    except Exception as e:
+        print(f"{label}のアカウント名を確認できませんでした（続けます）:", type(e).__name__)
+        return
+    if name and name.lower() != OWN_USERNAME:
+        raise RuntimeError(f"{label}の鍵のアカウントが違うため投稿しません（今の鍵は @{name}、正しくは @{OWN_USERNAME}）")
+
+
 def post_instagram(item):
     url = image_public_url(item["image"])
     if DRY_RUN:
@@ -71,6 +87,7 @@ def post_instagram(item):
     tok = _env("IG_ACCESS_TOKEN")
     ig = ig_user_id(tok)
     base = f"https://{IG_HOST}/{IG_VER}"
+    ensure_account(f"{base}/{ig}", tok, "Instagram")
     dup = dedupe.find_instagram(base, ig, tok, item["text"])
     if dup:  # 前回エラーのまま実は公開されていた → 出し直さない
         print("Instagram：同じ文面がすでに公開済みのため出し直しません", dup)
@@ -150,6 +167,7 @@ def post_threads(item):
     tok = _env("THREADS_ACCESS_TOKEN")
     uid = os.environ.get("THREADS_USER_ID") or "me"  # IDが未登録でも「me」で本人として投稿できる
     base = "https://graph.threads.net/v1.0"
+    ensure_account(f"{base}/me", tok, "Threads")
     mid = _threads_one(base, uid, tok, item["text"])
     out = {"media_id": mid}
     if item.get("reply") and not str(mid).startswith("published:"):

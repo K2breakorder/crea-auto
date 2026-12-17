@@ -72,3 +72,17 @@ def test_every_publisher_checks_for_duplicates():
     for fn, check in [(P.post_instagram, "find_instagram"), (P._threads_one, "find_threads"), (P.post_gbp, "find_gbp")]:
         assert check in inspect.getsource(fn), f"{fn.__name__} に二重投稿の確認がありません"
     assert src.count("threads_publish") == 1 and src.count("media_publish") == 1
+
+
+def test_wrong_account_never_posts(monkeypatch):
+    """別アカウントの鍵が入っていたら、1本も出さない（院長の指示 2026-12-18）"""
+    import pytest
+    _env(monkeypatch)
+    posts = []
+    monkeypatch.setattr(P.requests, "get", lambda url, **k: Resp(200, {"username": "k2breakorder", "data": []}))
+    monkeypatch.setattr(P.requests, "post", lambda url, **k: posts.append(url) or Resp(200, {"id": "X"}))
+    with pytest.raises(RuntimeError):
+        P.post_threads({"text": "三島"})
+    with pytest.raises(RuntimeError):
+        P.post_instagram({"text": "三島", "image": "a.png"})
+    assert posts == []

@@ -12,6 +12,11 @@ def show(name, url, params, secret):
     r = requests.get(url, params=dict(params, access_token=secret), timeout=30)
     print(f"\n== {name}: HTTP {r.status_code}\n" + r.text.replace(secret, "***")[:600])
 
+def show_quiet(name, url, params, secret):
+    """お客様の名前・文章が入る項目は、つながるかだけを出す（このリポジトリの記録は公開のため）"""
+    r = requests.get(url, params=dict(params, access_token=secret), timeout=30)
+    print(f"\n== {name}: HTTP {r.status_code}" + ("" if r.ok else "\n" + r.text.replace(secret, "***")[:300]))
+
 if tok and iid:
     show("Instagram アカウント", f"https://{HOST}/{V}/{iid}", {"fields": "id,username,followers_count"}, tok)
     show("Instagram 場所タグ用ページ", f"https://{HOST}/{V}/me/accounts", {"fields": "id,name,location,instagram_business_account"}, tok)
@@ -20,10 +25,10 @@ if tok and iid:
         print("\n== Instagram 最近の投稿:", [(m.get("timestamp", "")[:10], m.get("comments_count")) for m in _m])
         _c = next((m for m in _m if m.get("comments_count")), _m[0] if _m else None)
         if _c:
-            show("Instagram コメント読み取り（自動DM用）", f"https://{HOST}/{V}/{_c['id']}/comments", {"fields": "id,text,username,timestamp", "limit": 3}, tok)
+            show_quiet("Instagram コメント読み取り（自動DM用）", f"https://{HOST}/{V}/{_c['id']}/comments", {"fields": "id,text,username,timestamp", "limit": 3}, tok)
     except Exception as e:
         print("コメント確認エラー", e)
-    show("Instagram DM権限（会話一覧）", f"https://{HOST}/{V}/{iid}/conversations", {"platform": "instagram", "limit": 1}, tok)
+    show_quiet("Instagram DM権限（会話一覧）", f"https://{HOST}/{V}/{iid}/conversations", {"platform": "instagram", "limit": 1}, tok)
     show("Instagram 投稿枠", f"https://{HOST}/{V}/{iid}/content_publishing_limit", {"fields": "quota_usage,config"}, tok)
 if th:
     show("Threads アカウント", "https://graph.threads.net/v1.0/me", {"fields": "id,username"}, th)
