@@ -6026,6 +6026,42 @@
       }
     },
     {
+      "id": "instagram-media-17921766228549221",
+      "channel": "instagram",
+      "topic": "リール：「カンジダ」「肝機能」「電磁波過敏症」。",
+      "first_line": "「カンジダ」「肝機能」「電磁波過敏症」。",
+      "scheduled_at": "2026-12-10T09:03:13+09:00",
+      "posted_at": "2026-12-10T09:03:13+09:00",
+      "kind": "reel",
+      "chars": 964,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 73,
+        "saved": 0,
+        "shares": 0,
+        "views": 105,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 9138
+      },
+      "score": 0.7,
+      "checkpoints": {
+        "7d": {
+          "likes": 0,
+          "comments": 0,
+          "reach": 73,
+          "saved": 0,
+          "shares": 0,
+          "views": 105,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 9138,
+          "elapsed_h": 168.5,
+          "at": "2026-12-17T09:30:47.470712+09:00"
+        }
+      }
+    },
+    {
       "id": "threads-1210-x1030",
       "channel": "threads",
       "topic": "呼吸が浅いと肩が上がる気づき",
@@ -7135,7 +7171,7 @@
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 18,
+      "ok": 19,
       "failed": 3,
       "reasons": [
         "いいね・コメント: HTTP 400 code=100: Unsupported get request. Object with ID '18133945963891574' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
