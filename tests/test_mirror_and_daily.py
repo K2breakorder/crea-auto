@@ -63,11 +63,11 @@ def test_instagram_slots_follow_config():
 
 
 def test_threads_is_three_a_day():
-    """Threads は21:00の2連＋追加2本（12:30・22:30）＝1日3本（2026-12-11 院長の指示）"""
+    """Threads は21:00の2連＋追加2本（12:30・20:00）＝1日3本（2026-12-11 院長の指示）"""
     c = cfg()
     th = [(d, t) for ch, d, t in generate.week_slots(c, MON) if ch == "threads"]
     assert len(th) == 7 and {t for _, t in th} == {"21:00"}
-    assert sorted(t for t, _, _ in threads_extra.EXTRA) == ["12:30", "22:30"]
+    assert sorted(t for t, _, _ in threads_extra.EXTRA) == ["12:30", "20:00"]
     assert 1 + len(threads_extra.EXTRA) == c["channels"]["threads"]["posts_per_day"] == 3
 
 
