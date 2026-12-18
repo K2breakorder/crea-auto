@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:01:00.329967+09:00",
+  "updated_at": "2026-12-19T02:54:11.140587+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -7754,7 +7754,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 101,
+        "views": 102,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7827,12 +7827,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 19,
+        "reach": 23,
         "saved": 0,
         "shares": 0,
-        "views": 18,
+        "views": 23,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6255
+        "ig_reels_avg_watch_time": 6302
       },
       "score": 1.2,
       "checkpoints": {}
@@ -7867,7 +7867,7 @@
       "chars": 139,
       "has_url": false,
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -7886,12 +7886,12 @@
       "chars": 40,
       "has_url": false,
       "metrics": {
-        "views": 205,
+        "views": 281,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 5.0,
+      "score": 5.8,
       "checkpoints": {}
     }
   ],
@@ -7902,7 +7902,7 @@
       "reasons": []
     },
     "threads": {
-      "ok": 196,
+      "ok": 193,
       "failed": 0,
       "reasons": []
     }
