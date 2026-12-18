@@ -456,9 +456,10 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-19T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "skip",
       "image": "instagram-1219-900-2026.jpg",
-      "improved": "2026-12-18朝 数字から改善"
+      "improved": "2026-12-18朝 数字から改善",
+      "skip_reason": "リール動画で投稿（定期タスク Crea リール投稿）"
     },
     {
       "id": "gbp-1219-900",
