@@ -46,4 +46,4 @@ jobs:
           git config user.email "crea-bot@users.noreply.github.com"
           git add data knowledge/learnings.md
           git diff --cached --quiet || git commit -m "auto: $GITHUB_WORKFLOW $(date +%F_%H%M)"
-          git pull --rebase && git push
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; [ "$i" = 5 ] && exit 1; echo "保存に失敗（${i}回目・通信エラーなど）。$((i*20))秒後にやり直し"; git rebase --abort 2>/dev/null || true; sleep $((i*20)); done
