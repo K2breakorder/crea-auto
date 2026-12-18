@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:05:28.510044+09:00",
+  "updated_at": "2026-12-18T22:01:00.329967+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -623,7 +623,7 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 39,
+        "reach": 40,
         "saved": 0,
         "shares": 0,
         "views": 51,
@@ -898,12 +898,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 55,
+        "reach": 56,
         "saved": 0,
         "shares": 0,
-        "views": 82,
+        "views": 83,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 11325
+        "ig_reels_avg_watch_time": 11184
       },
       "score": 1.6,
       "checkpoints": {}
@@ -1229,12 +1229,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 49,
+        "reach": 50,
         "saved": 0,
         "shares": 0,
-        "views": 69,
+        "views": 70,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 13882
+        "ig_reels_avg_watch_time": 13670
       },
       "score": 2.5,
       "checkpoints": {}
@@ -1527,10 +1527,10 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 28,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
-        "views": 54,
+        "views": 55,
         "total_interactions": 0
       },
       "score": 0.3,
@@ -1836,10 +1836,10 @@
       "metrics": {
         "likes": 4,
         "comments": 0,
-        "reach": 32,
+        "reach": 33,
         "saved": 0,
         "shares": 0,
-        "views": 62,
+        "views": 63,
         "total_interactions": 4
       },
       "score": 4.3,
@@ -2177,10 +2177,10 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 31,
+        "reach": 32,
         "saved": 0,
         "shares": 0,
-        "views": 45,
+        "views": 46,
         "total_interactions": 0
       },
       "score": 0.3,
@@ -2577,14 +2577,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 44,
+        "reach": 45,
         "saved": 0,
         "shares": 0,
-        "views": 59,
+        "views": 60,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 9609
+        "ig_reels_avg_watch_time": 9597
       },
-      "score": 0.4,
+      "score": 0.5,
       "checkpoints": {}
     },
     {
@@ -2708,14 +2708,14 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 84,
+        "reach": 85,
         "saved": 0,
         "shares": 0,
-        "views": 125,
+        "views": 127,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5933
+        "ig_reels_avg_watch_time": 5975
       },
-      "score": 3.8,
+      "score": 3.9,
       "checkpoints": {}
     },
     {
@@ -3027,12 +3027,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 42,
+        "reach": 43,
         "saved": 0,
         "shares": 0,
-        "views": 65,
+        "views": 66,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 7613
+        "ig_reels_avg_watch_time": 7506
       },
       "score": 2.4,
       "checkpoints": {}
@@ -3886,10 +3886,10 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 29,
+        "reach": 30,
         "saved": 0,
         "shares": 0,
-        "views": 46,
+        "views": 47,
         "total_interactions": 1
       },
       "score": 1.3,
@@ -4367,10 +4367,10 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 26,
+        "reach": 27,
         "saved": 0,
         "shares": 0,
-        "views": 42,
+        "views": 43,
         "total_interactions": 1
       },
       "score": 1.3,
@@ -4848,10 +4848,10 @@
       "metrics": {
         "likes": 4,
         "comments": 0,
-        "reach": 31,
+        "reach": 32,
         "saved": 1,
         "shares": 0,
-        "views": 63,
+        "views": 64,
         "total_interactions": 5
       },
       "score": 9.3,
@@ -5329,12 +5329,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 32,
+        "reach": 33,
         "saved": 0,
         "shares": 0,
-        "views": 37,
+        "views": 38,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4861
+        "ig_reels_avg_watch_time": 4803
       },
       "score": 1.3,
       "checkpoints": {}
@@ -5792,12 +5792,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 49,
+        "reach": 50,
         "saved": 0,
         "shares": 0,
-        "views": 78,
+        "views": 79,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 12720
+        "ig_reels_avg_watch_time": 12563
       },
       "score": 1.5,
       "checkpoints": {
@@ -6268,14 +6268,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 74,
+        "reach": 76,
         "saved": 0,
         "shares": 0,
-        "views": 106,
+        "views": 108,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 9055
+        "ig_reels_avg_watch_time": 8939
       },
-      "score": 0.7,
+      "score": 0.8,
       "checkpoints": {
         "7d": {
           "likes": 0,
@@ -6935,12 +6935,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 38,
+        "reach": 39,
         "saved": 0,
         "shares": 0,
-        "views": 58,
+        "views": 59,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6790
+        "ig_reels_avg_watch_time": 6688
       },
       "score": 1.4,
       "checkpoints": {
@@ -7022,12 +7022,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 21,
+        "reach": 23,
         "saved": 0,
         "shares": 0,
-        "views": 32,
+        "views": 35,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5594
+        "ig_reels_avg_watch_time": 5761
       },
       "score": 0.2,
       "checkpoints": {}
@@ -7168,12 +7168,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 116,
+        "reach": 117,
         "saved": 0,
         "shares": 0,
-        "views": 133,
+        "views": 134,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3343
+        "ig_reels_avg_watch_time": 3330
       },
       "score": 3.2,
       "checkpoints": {
@@ -7276,14 +7276,14 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 65,
+        "reach": 66,
         "saved": 0,
         "shares": 0,
-        "views": 77,
+        "views": 78,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 4944
+        "ig_reels_avg_watch_time": 4907
       },
-      "score": 2.6,
+      "score": 2.7,
       "checkpoints": {
         "72h": {
           "likes": 2,
@@ -7420,14 +7420,14 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 45,
+        "reach": 46,
         "saved": 0,
         "shares": 0,
-        "views": 61,
+        "views": 63,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 8588
+        "ig_reels_avg_watch_time": 8433
       },
-      "score": 1.4,
+      "score": 1.5,
       "checkpoints": {
         "72h": {
           "likes": 1,
@@ -7554,16 +7554,16 @@
       "chars": 902,
       "has_url": true,
       "metrics": {
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "reach": 59,
+        "reach": 61,
         "saved": 0,
         "shares": 1,
-        "views": 80,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 3678
+        "views": 81,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 3638
       },
-      "score": 5.6,
+      "score": 6.6,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -7618,7 +7618,7 @@
       "chars": 39,
       "has_url": false,
       "metrics": {
-        "views": 19,
+        "views": 20,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7676,14 +7676,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 25,
+        "reach": 27,
         "saved": 0,
         "shares": 0,
-        "views": 33,
+        "views": 34,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5351
+        "ig_reels_avg_watch_time": 5212
       },
-      "score": 0.2,
+      "score": 0.3,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -7766,23 +7766,118 @@
       "chars": 134,
       "has_url": false,
       "metrics": {
-        "views": 8,
+        "views": 10,
         "likes": 0,
         "replies": 0,
         "reposts": 0
       },
       "score": 0.1,
       "checkpoints": {}
+    },
+    {
+      "id": "instagram-1218-900",
+      "channel": "instagram",
+      "topic": "「温めていれば大丈夫」の思い込み（腰・おなかの深部の冷え）",
+      "first_line": "腰にカイロを貼っているのに、まだ冷えていませんか？",
+      "scheduled_at": "2026-12-18T09:00:00+09:00",
+      "posted_at": "2026-12-18T09:01:45.184549+09:00",
+      "kind": "main",
+      "chars": 801,
+      "has_url": true,
+      "gone": true,
+      "metrics": {},
+      "score": null,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-media-18358922704223285",
+      "channel": "instagram",
+      "topic": "リール：腰にカイロを貼っているのに、まだ冷えていませんか？",
+      "first_line": "腰にカイロを貼っているのに、まだ冷えていませんか？",
+      "scheduled_at": "2026-12-18T09:09:50+09:00",
+      "posted_at": "2026-12-18T09:09:50+09:00",
+      "kind": "reel",
+      "chars": 765,
+      "has_url": true,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 19,
+        "saved": 0,
+        "shares": 0,
+        "views": 18,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6255
+      },
+      "score": 1.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1218-x1230",
+      "channel": "threads",
+      "topic": "昼休みに冷えた耳を手のひらで包む",
+      "first_line": "【保存用】昼休み、冷えた耳を手のひらで包む30秒",
+      "scheduled_at": "2026-12-18T12:30:00+09:00",
+      "posted_at": "2026-12-18T12:31:27.321756+09:00",
+      "kind": "extra",
+      "chars": 101,
+      "has_url": false,
+      "metrics": {
+        "views": 27,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.3,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1218-x2000",
+      "channel": "threads",
+      "topic": "布団で手のひらをゆるめる",
+      "first_line": "布団に入ったら、手のひらを上に向けて。",
+      "scheduled_at": "2026-12-18T20:00:00+09:00",
+      "posted_at": "2026-12-18T20:01:31.882414+09:00",
+      "kind": "extra",
+      "chars": 139,
+      "has_url": false,
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1218-2100",
+      "channel": "threads",
+      "topic": "汗は心の液",
+      "first_line": "暑くないのに、顔がほてって汗が出る。東洋医学では、汗は「心（しん）の液」とされ、",
+      "scheduled_at": "2026-12-18T21:00:00+09:00",
+      "posted_at": "2026-12-18T21:02:32.320623+09:00",
+      "kind": "main",
+      "chars": 40,
+      "has_url": false,
+      "metrics": {
+        "views": 205,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 5.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 37,
+      "ok": 35,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 200,
+      "ok": 193,
       "failed": 0,
       "reasons": []
     }
