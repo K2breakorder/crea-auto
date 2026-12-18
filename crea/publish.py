@@ -107,6 +107,10 @@ def main():
                 continue
             if t - when > dt.timedelta(hours=GRACE_HOURS):
                 it["status"] = "expired"; changed = True; continue
+            if it["channel"] == "instagram" and cfg["channels"]["instagram"].get("reel_only"):
+                # Instagram はリール動画だけ（院長の指示 2026-12-18）。画像の予約は自動公開しない
+                it["status"] = "skip"; it["skip_reason"] = "リール動画のみ（画像は自動公開しない）"; changed = True
+                continue
             if done_today >= cfg["safety"]["max_posts_per_day"]:
                 break
             it["text"] = ensure_region(clean_text(it["text"]), it, cfg)

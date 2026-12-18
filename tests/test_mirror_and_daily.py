@@ -179,3 +179,19 @@ def test_nightly_insights_is_forced():
     y = (Path(__file__).resolve().parent.parent / ".github" / "workflows" / "publish.yml").read_text()
     assert 'FORCE=1 python -c "from crea import insights; insights.main(report=False)"' in y
     assert "daily_insights_last.txt" in y   # 1日1回の歯止めは残す
+
+
+def test_instagram_reel_only_never_posts_image(sandbox, monkeypatch):
+    """院長の指示 2026-12-18：Instagram はリール動画だけ。予約の画像は時刻を過ぎても自動公開しない"""
+    assert cfg()["channels"]["instagram"].get("reel_only") is True
+    q = {"week": "2026-12-14", "items": [{"id": "instagram-1219-900", "channel": "instagram", "text": "三島駅南口のCrea",
+         "scheduled_at": "2026-12-19T09:00:00+09:00", "status": "pending", "image": "x.jpg"}]}
+    (sandbox.data / "queue" / "week-2026-12-14.json").write_text(json.dumps(q, ensure_ascii=False), encoding="utf-8")
+    posted = []
+    monkeypatch.setattr(publishers, "post_instagram", lambda it: posted.append(it) or {"media_id": "M"})
+    monkeypatch.setattr(publish, "now", lambda: at("2026-12-19T09:05:00+09:00"))
+    monkeypatch.setattr(publish, "notify", lambda *a, **k: None)
+    monkeypatch.setattr(threads_extra, "fill", lambda c: None)
+    publish.main()
+    it = sandbox.read("queue/week-2026-12-14.json")["items"][0]
+    assert posted == [] and it["status"] == "skip"

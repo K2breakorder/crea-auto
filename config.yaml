@@ -48,7 +48,8 @@ ai:
 channels:
   instagram:
     enabled: true
-    slots: [{day: thu, time: "9:00"}, {day: fri, time: "9:00"}, {day: sat, time: "9:00"}]   # 木・金・土の朝9:00だけ（2026-12-13 院長の指示。以前は毎日）。この3本はリール動画にして Instagram・YouTube・TikTok・Googleマップへ出す（定期タスク「Crea リール投稿（木金土）」が当日朝に動画化して投稿し、この予約は skip にする。タスクが動かなかった日だけ、画像投稿として自動公開される）
+    slots: [{day: thu, time: "9:00"}, {day: fri, time: "9:00"}, {day: sat, time: "9:00"}]   # 木・金・土の朝9:00だけ（2026-12-13 院長の指示。以前は毎日）。この3本はリール動画にして Instagram・YouTube・TikTok・Googleマップへ出す（定期タスク「Crea リール投稿（木金土）」が当日朝に動画化して投稿し、この予約は skip にする。動画が出せなかった日も画像は出さない）
+    reel_only: true   # 画像の自動公開をしない（2026-12-18 院長の指示「インスタはリール動画で」。12/18に予備の画像が9:01に出てしまったため）
     mirror_to_gbp: false  # リールをGoogleマップにも動画付きで出すため、画像の転載はしない（2026-12-13〜。以前は true）
     no_mirror_weekdays: [fri, sun]   # gbp.one_per_day: true の時だけ使う（crea-meo-night の投稿曜日は転載しない）
   threads:
