@@ -42,12 +42,16 @@
     {
       "id": "gbp-meo-1218-1000",
       "channel": "gbp",
-      "status": "pending",
+      "status": "posted",
       "scheduled_at": "2026-12-18T10:00:00+09:00",
       "compliance": [],
       "text": "「また今年も、ぎりぎりまで我慢しちゃった…」\n\n年末の冷えこみで、気づくと肩が上がったまま。寒いと体は縮こまり、呼吸も浅くなりがちです。\n\nまず1分、両手をおなかに当てて、息をゆっくり長く吐いてみてください。\n\nCreaは三島駅南口から徒歩3分、完全予約制・1対1の整体・鍼灸です。お支払いはQRコード決済も使えます。\nお気軽にご相談ください。\n\nホットペッパー https://beauty.hotpepper.jp/kr/slnH000593103/\nLINE https://lin.ee/p7LXrvJ",
       "topic": "三島 整体 QRコード決済 PayPay",
-      "improved": "2026-12-18朝 数字から改善"
+      "improved": "2026-12-18朝 数字から改善",
+      "posted_at": "2026-12-18T10:01:10.343057+09:00",
+      "result": {
+        "post_name": "accounts/118437616474757454249/locations/10811346000007817870/localPosts/2088866698050833666"
+      }
     }
   ]
 }
