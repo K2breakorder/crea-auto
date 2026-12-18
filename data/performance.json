@@ -6991,6 +6991,14 @@
           "reposts": 0,
           "elapsed_h": 72.5,
           "at": "2026-12-14T23:00:55.503015+09:00"
+        },
+        "7d": {
+          "views": 6,
+          "likes": 1,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 168.5,
+          "at": "2026-12-18T23:01:23.592786+09:00"
         }
       }
     },
@@ -7540,6 +7548,14 @@
           "reposts": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-16T23:00:56.093870+09:00"
+        },
+        "72h": {
+          "views": 5,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-18T23:01:23.592786+09:00"
         }
       }
     },
@@ -7772,7 +7788,16 @@
         "reposts": 0
       },
       "score": 0.1,
-      "checkpoints": {}
+      "checkpoints": {
+        "24h": {
+          "views": 10,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-18T23:01:23.592786+09:00"
+        }
+      }
     },
     {
       "id": "instagram-1218-900",
@@ -7877,7 +7902,7 @@
       "reasons": []
     },
     "threads": {
-      "ok": 193,
+      "ok": 196,
       "failed": 0,
       "reasons": []
     }
