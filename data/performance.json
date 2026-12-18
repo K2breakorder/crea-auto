@@ -7490,7 +7490,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 133,
+        "views": 134,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7504,6 +7504,14 @@
           "reposts": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-16T21:30:52.698458+09:00"
+        },
+        "72h": {
+          "views": 134,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-18T21:31:09.835657+09:00"
         }
       }
     },
@@ -7730,13 +7738,22 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 58,
+        "views": 101,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 3.6,
-      "checkpoints": {}
+      "score": 4.0,
+      "checkpoints": {
+        "24h": {
+          "views": 101,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-18T21:31:09.835657+09:00"
+        }
+      }
     },
     {
       "id": "threads-1217-x2230",
@@ -7765,7 +7782,7 @@
       "reasons": []
     },
     "threads": {
-      "ok": 198,
+      "ok": 200,
       "failed": 0,
       "reasons": []
     }
