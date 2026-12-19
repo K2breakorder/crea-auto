@@ -257,12 +257,12 @@
       "impressions": 21
     },
     "2026-12-16": {
-      "maps": 0,
-      "search": 0,
+      "maps": 7,
+      "search": 10,
       "calls": 0,
       "directions": 3,
       "website": 0,
-      "impressions": 0
+      "impressions": 17
     },
     "2026-12-17": {
       "maps": 0,
@@ -618,12 +618,12 @@
           "offset": -3
         },
         {
-          "maps": 0,
-          "search": 0,
+          "maps": 7,
+          "search": 10,
           "calls": 0,
           "directions": 3,
           "website": 0,
-          "impressions": 0,
+          "impressions": 17,
           "date": "2026-12-16",
           "offset": -2
         },
@@ -660,7 +660,7 @@
           "offset": 3
         }
       ],
-      "before_avg": 7.0,
+      "before_avg": 12.7,
       "after_avg": 0.0,
       "complete": false
     },
@@ -2856,18 +2856,18 @@
           "offset": 2
         },
         {
-          "maps": 0,
-          "search": 0,
+          "maps": 7,
+          "search": 10,
           "calls": 0,
           "directions": 3,
           "website": 0,
-          "impressions": 0,
+          "impressions": 17,
           "date": "2026-12-16",
           "offset": 3
         }
       ],
       "before_avg": 15.7,
-      "after_avg": 18.5,
+      "after_avg": 22.8,
       "complete": true
     },
     "gbp-1215-1000": {
@@ -2916,12 +2916,12 @@
           "offset": 0
         },
         {
-          "maps": 0,
-          "search": 0,
+          "maps": 7,
+          "search": 10,
           "calls": 0,
           "directions": 3,
           "website": 0,
-          "impressions": 0,
+          "impressions": 17,
           "date": "2026-12-16",
           "offset": 1
         },
@@ -2947,14 +2947,14 @@
         }
       ],
       "before_avg": 20.7,
-      "after_avg": 5.2,
+      "after_avg": 9.5,
       "complete": true
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-19T02:55:47.995410+09:00",
+    "at": "2026-12-19T22:02:44.094356+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-19T02:55:47.998892+09:00"
+  "updated_at": "2026-12-19T22:02:44.098179+09:00"
 }

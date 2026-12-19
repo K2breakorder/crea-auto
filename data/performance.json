@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:54:11.140587+09:00",
+  "updated_at": "2026-12-19T22:00:59.569011+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -6935,12 +6935,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 39,
+        "reach": 40,
         "saved": 0,
         "shares": 0,
-        "views": 59,
+        "views": 60,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6688
+        "ig_reels_avg_watch_time": 6584
       },
       "score": 1.4,
       "checkpoints": {
@@ -7205,12 +7205,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 117,
+        "reach": 118,
         "saved": 0,
         "shares": 0,
-        "views": 134,
+        "views": 135,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3330
+        "ig_reels_avg_watch_time": 3340
       },
       "score": 3.2,
       "checkpoints": {
@@ -7457,12 +7457,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 46,
+        "reach": 47,
         "saved": 0,
         "shares": 0,
-        "views": 63,
+        "views": 65,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 8433
+        "ig_reels_avg_watch_time": 8207
       },
       "score": 1.5,
       "checkpoints": {
@@ -7527,12 +7527,12 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 134,
+        "views": 136,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 4.3,
+      "score": 4.4,
       "checkpoints": {
         "24h": {
           "views": 130,
@@ -7599,16 +7599,16 @@
       "chars": 902,
       "has_url": true,
       "metrics": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "reach": 62,
+        "reach": 64,
         "saved": 0,
         "shares": 1,
-        "views": 82,
-        "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3636
+        "views": 84,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 3792
       },
-      "score": 6.6,
+      "score": 7.6,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -7749,12 +7749,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 27,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
-        "views": 34,
+        "views": 35,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5212
+        "ig_reels_avg_watch_time": 5140
       },
       "score": 0.3,
       "checkpoints": {
@@ -7811,7 +7811,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 102,
+        "views": 103,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7884,12 +7884,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 28,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
-        "views": 31,
+        "views": 32,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 5524
+        "ig_reels_avg_watch_time": 5447
       },
       "score": 1.3,
       "checkpoints": {
@@ -7990,16 +7990,96 @@
           "at": "2026-12-19T21:30:55.943812+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18067304729800264",
+      "channel": "instagram",
+      "topic": "リール：週末、出かけたいのに、体が重くて迷っていませんか？",
+      "first_line": "週末、出かけたいのに、体が重くて迷っていませんか？",
+      "scheduled_at": "2026-12-19T08:14:30+09:00",
+      "posted_at": "2026-12-19T08:14:30+09:00",
+      "kind": "reel",
+      "chars": 783,
+      "has_url": true,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 25,
+        "saved": 0,
+        "shares": 0,
+        "views": 39,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5293
+      },
+      "score": 1.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1219-x1230",
+      "channel": "threads",
+      "topic": "昼休みの背中ケア（窓際の日なた）",
+      "first_line": "昼休み、丸まった背中を日なたに30秒。",
+      "scheduled_at": "2026-12-19T12:30:00+09:00",
+      "posted_at": "2026-12-19T12:31:28.268121+09:00",
+      "kind": "extra",
+      "chars": 100,
+      "has_url": false,
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1219-x2000",
+      "channel": "threads",
+      "topic": "布団の中でできるお腹の呼吸",
+      "first_line": "布団に入ったら、吐く息だけ数えて。",
+      "scheduled_at": "2026-12-19T20:00:00+09:00",
+      "posted_at": "2026-12-19T20:01:32.224785+09:00",
+      "kind": "extra",
+      "chars": 121,
+      "has_url": false,
+      "metrics": {
+        "views": 28,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.3,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1219-2100",
+      "channel": "threads",
+      "topic": "冬至と一陽来復",
+      "first_line": "冬至まで、あと3日。東洋医学では、この日を境に体の中の「陽」が、",
+      "scheduled_at": "2026-12-19T21:00:00+09:00",
+      "posted_at": "2026-12-19T21:02:10.218193+09:00",
+      "kind": "main",
+      "chars": 32,
+      "has_url": false,
+      "metrics": {
+        "views": 587,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 8.9,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 38,
+      "ok": 36,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 200,
+      "ok": 196,
       "failed": 0,
       "reasons": []
     }
