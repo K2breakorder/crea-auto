@@ -266,11 +266,11 @@
     },
     "2026-12-17": {
       "maps": 8,
-      "search": 0,
+      "search": 10,
       "calls": 0,
       "directions": 0,
       "website": 0,
-      "impressions": 8
+      "impressions": 18
     },
     "2026-12-18": {
       "maps": 0,
@@ -637,11 +637,11 @@
         },
         {
           "maps": 8,
-          "search": 0,
+          "search": 10,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 8,
+          "impressions": 18,
           "date": "2026-12-17",
           "offset": -1
         },
@@ -674,8 +674,64 @@
           "offset": 3
         }
       ],
-      "before_avg": 15.3,
+      "before_avg": 18.7,
       "after_avg": 0.0,
+      "complete": false
+    },
+    "gbp-meo-1220-1000": {
+      "date": "2026-12-20",
+      "kind": "meo-night",
+      "topic": "三島 鍼灸 整体 ホットペッパー 予約",
+      "days": [
+        {
+          "maps": 8,
+          "search": 10,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 18,
+          "date": "2026-12-17",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-18",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-19",
+          "offset": -1
+        },
+        {
+          "date": "2026-12-20",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-21",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-22",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-23",
+          "offset": 3
+        }
+      ],
+      "before_avg": 6.0,
+      "after_avg": null,
       "complete": false
     },
     "gbp-1110-1000": {
@@ -2941,11 +2997,11 @@
         },
         {
           "maps": 8,
-          "search": 0,
+          "search": 10,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 8,
+          "impressions": 18,
           "date": "2026-12-17",
           "offset": 2
         },
@@ -2961,14 +3017,14 @@
         }
       ],
       "before_avg": 20.7,
-      "after_avg": 11.5,
+      "after_avg": 14.0,
       "complete": true
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-20T02:20:15.000221+09:00",
+    "at": "2026-12-20T22:02:41.855493+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-20T02:20:15.002645+09:00"
+  "updated_at": "2026-12-20T22:02:41.858151+09:00"
 }
