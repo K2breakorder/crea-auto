@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:00:55.758641+09:00",
+  "updated_at": "2026-12-21T00:15:43.007332+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -4848,10 +4848,10 @@
       "metrics": {
         "likes": 4,
         "comments": 0,
-        "reach": 32,
+        "reach": 33,
         "saved": 1,
         "shares": 0,
-        "views": 64,
+        "views": 65,
         "total_interactions": 5
       },
       "score": 9.3,
@@ -7563,7 +7563,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 136,
+        "views": 137,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7964,12 +7964,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 31,
+        "reach": 32,
         "saved": 0,
         "shares": 0,
-        "views": 35,
+        "views": 36,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5192
+        "ig_reels_avg_watch_time": 5110
       },
       "score": 2.3,
       "checkpoints": {
@@ -8174,12 +8174,12 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11449,
+        "views": 11499,
         "likes": 3,
         "replies": 1,
         "reposts": 0
       },
-      "score": 120.5,
+      "score": 121.0,
       "checkpoints": {
         "24h": {
           "views": 11441,
@@ -8204,14 +8204,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 32,
+        "reach": 36,
         "saved": 0,
         "shares": 0,
-        "views": 45,
+        "views": 48,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3695
+        "ig_reels_avg_watch_time": 3488
       },
-      "score": 0.3,
+      "score": 0.4,
       "checkpoints": {}
     },
     {
@@ -8263,12 +8263,12 @@
       "chars": 38,
       "has_url": false,
       "metrics": {
-        "views": 116,
+        "views": 229,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 4.2,
+      "score": 5.3,
       "checkpoints": {}
     }
   ],
@@ -8279,7 +8279,7 @@
       "reasons": []
     },
     "threads": {
-      "ok": 201,
+      "ok": 199,
       "failed": 0,
       "reasons": []
     }
