@@ -8122,13 +8122,22 @@
       "chars": 121,
       "has_url": false,
       "metrics": {
-        "views": 36,
+        "views": 44,
         "likes": 0,
         "replies": 0,
         "reposts": 0
       },
       "score": 0.4,
-      "checkpoints": {}
+      "checkpoints": {
+        "24h": {
+          "views": 44,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-20T20:31:01.957862+09:00"
+        }
+      }
     },
     {
       "id": "threads-1219-2100",
@@ -8157,7 +8166,7 @@
       "reasons": []
     },
     "threads": {
-      "ok": 199,
+      "ok": 200,
       "failed": 0,
       "reasons": []
     }
