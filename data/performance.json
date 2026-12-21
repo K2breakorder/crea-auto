@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:01:05.004029+09:00",
+  "updated_at": "2026-12-22T06:18:17.160156+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -4848,7 +4848,7 @@
       "metrics": {
         "likes": 4,
         "comments": 0,
-        "reach": 33,
+        "reach": 34,
         "saved": 1,
         "shares": 0,
         "views": 66,
@@ -5329,12 +5329,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 35,
+        "reach": 36,
         "saved": 0,
         "shares": 0,
         "views": 42,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4625
+        "ig_reels_avg_watch_time": 4530
       },
       "score": 1.4,
       "checkpoints": {}
@@ -5792,7 +5792,7 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 51,
+        "reach": 52,
         "saved": 0,
         "shares": 0,
         "views": 82,
@@ -6268,7 +6268,7 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 79,
+        "reach": 80,
         "saved": 1,
         "shares": 0,
         "views": 116,
@@ -7213,12 +7213,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 118,
+        "reach": 119,
         "saved": 0,
         "shares": 0,
         "views": 137,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3339
+        "ig_reels_avg_watch_time": 3315
       },
       "score": 3.2,
       "checkpoints": {
@@ -7349,12 +7349,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 68,
+        "reach": 69,
         "saved": 0,
         "shares": 0,
         "views": 83,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 4911
+        "ig_reels_avg_watch_time": 4854
       },
       "score": 2.7,
       "checkpoints": {
@@ -7529,12 +7529,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 50,
+        "reach": 52,
         "saved": 0,
         "shares": 0,
-        "views": 71,
+        "views": 72,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7861
+        "ig_reels_avg_watch_time": 7646
       },
       "score": 1.5,
       "checkpoints": {
@@ -7673,12 +7673,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 66,
+        "reach": 67,
         "saved": 0,
         "shares": 1,
         "views": 88,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 4543
+        "ig_reels_avg_watch_time": 4496
       },
       "score": 7.7,
       "checkpoints": {
@@ -7829,12 +7829,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 29,
+        "reach": 30,
         "saved": 0,
         "shares": 0,
         "views": 36,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5140
+        "ig_reels_avg_watch_time": 5024
       },
       "score": 0.3,
       "checkpoints": {
@@ -8000,14 +8000,14 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 34,
+        "reach": 35,
         "saved": 0,
         "shares": 0,
         "views": 39,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5687
+        "ig_reels_avg_watch_time": 5584
       },
-      "score": 3.3,
+      "score": 3.4,
       "checkpoints": {
         "24h": {
           "likes": 1,
@@ -8156,12 +8156,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 47,
+        "reach": 48,
         "saved": 0,
         "shares": 0,
         "views": 67,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 5469
+        "ig_reels_avg_watch_time": 5439
       },
       "score": 1.5,
       "checkpoints": {
@@ -8246,12 +8246,12 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11653,
+        "views": 11720,
         "likes": 3,
         "replies": 1,
         "reposts": 0
       },
-      "score": 122.5,
+      "score": 123.2,
       "checkpoints": {
         "24h": {
           "views": 11441,
@@ -8276,14 +8276,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 44,
+        "reach": 45,
         "saved": 0,
         "shares": 0,
         "views": 59,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3172
+        "ig_reels_avg_watch_time": 3125
       },
-      "score": 0.4,
+      "score": 0.5,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -8366,7 +8366,7 @@
       "chars": 38,
       "has_url": false,
       "metrics": {
-        "views": 305,
+        "views": 308,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -8396,14 +8396,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 33,
+        "reach": 40,
         "saved": 0,
         "shares": 0,
-        "views": 49,
+        "views": 58,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 9089
+        "ig_reels_avg_watch_time": 8358
       },
-      "score": 0.3,
+      "score": 0.4,
       "checkpoints": {}
     },
     {
@@ -8417,7 +8417,7 @@
       "chars": 114,
       "has_url": false,
       "metrics": {
-        "views": 19,
+        "views": 21,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -8436,12 +8436,12 @@
       "chars": 122,
       "has_url": false,
       "metrics": {
-        "views": 103,
+        "views": 108,
         "likes": 0,
         "replies": 0,
         "reposts": 0
       },
-      "score": 1.0,
+      "score": 1.1,
       "checkpoints": {}
     },
     {
@@ -8455,12 +8455,12 @@
       "chars": 25,
       "has_url": false,
       "metrics": {
-        "views": 339,
+        "views": 478,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 6.4,
+      "score": 7.8,
       "checkpoints": {}
     }
   ],
@@ -8471,7 +8471,7 @@
       "reasons": []
     },
     "threads": {
-      "ok": 203,
+      "ok": 202,
       "failed": 0,
       "reasons": []
     }
