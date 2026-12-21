@@ -7984,6 +7984,18 @@
           "ig_reels_avg_watch_time": 5524,
           "elapsed_h": 24.4,
           "at": "2026-12-19T09:30:53.247761+09:00"
+        },
+        "72h": {
+          "likes": 2,
+          "comments": 0,
+          "reach": 32,
+          "saved": 0,
+          "shares": 0,
+          "views": 36,
+          "total_interactions": 2,
+          "ig_reels_avg_watch_time": 5110,
+          "elapsed_h": 72.4,
+          "at": "2026-12-21T09:30:58.433763+09:00"
         }
       }
     },
@@ -8287,7 +8299,7 @@
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 37,
+      "ok": 38,
       "failed": 0,
       "reasons": []
     },
