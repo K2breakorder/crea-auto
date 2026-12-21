@@ -8161,7 +8161,7 @@
         "shares": 0,
         "views": 67,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 5439
+        "ig_reels_avg_watch_time": 5372
       },
       "score": 1.5,
       "checkpoints": {
@@ -8176,6 +8176,18 @@
           "ig_reels_avg_watch_time": 6912,
           "elapsed_h": 24.3,
           "at": "2026-12-20T08:30:52.432549+09:00"
+        },
+        "72h": {
+          "likes": 1,
+          "comments": 0,
+          "reach": 48,
+          "saved": 0,
+          "shares": 0,
+          "views": 67,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 5372,
+          "elapsed_h": 72.3,
+          "at": "2026-12-22T08:30:54.051595+09:00"
         }
       }
     },
@@ -8466,7 +8478,7 @@
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 36,
+      "ok": 37,
       "failed": 0,
       "reasons": []
     },
