@@ -282,11 +282,11 @@
     },
     "2026-12-19": {
       "maps": 5,
-      "search": 0,
+      "search": 14,
       "calls": 0,
       "directions": 0,
-      "website": 0,
-      "impressions": 5
+      "website": 1,
+      "impressions": 19
     },
     "2026-12-20": {
       "maps": 0,
@@ -673,11 +673,11 @@
         },
         {
           "maps": 5,
-          "search": 0,
+          "search": 14,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 5,
+          "website": 1,
+          "impressions": 19,
           "date": "2026-12-19",
           "offset": 1
         },
@@ -703,7 +703,7 @@
         }
       ],
       "before_avg": 18.7,
-      "after_avg": 4.0,
+      "after_avg": 7.5,
       "complete": true
     },
     "gbp-meo-1220-1000": {
@@ -733,11 +733,11 @@
         },
         {
           "maps": 5,
-          "search": 0,
+          "search": 14,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 5,
+          "website": 1,
+          "impressions": 19,
           "date": "2026-12-19",
           "offset": -1
         },
@@ -770,7 +770,7 @@
           "offset": 3
         }
       ],
-      "before_avg": 11.3,
+      "before_avg": 16.0,
       "after_avg": 0.0,
       "complete": false
     },
@@ -3059,12 +3059,68 @@
       "before_avg": 20.7,
       "after_avg": 16.8,
       "complete": true
+    },
+    "gbp-1222-1000": {
+      "date": "2026-12-22",
+      "kind": "gbp",
+      "topic": "年末の「休んだのに整わない」朝に気づく",
+      "days": [
+        {
+          "maps": 5,
+          "search": 14,
+          "calls": 0,
+          "directions": 0,
+          "website": 1,
+          "impressions": 19,
+          "date": "2026-12-19",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-20",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-21",
+          "offset": -1
+        },
+        {
+          "date": "2026-12-22",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-23",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-24",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-25",
+          "offset": 3
+        }
+      ],
+      "before_avg": 6.3,
+      "after_avg": null,
+      "complete": false
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-22T06:19:49.781730+09:00",
+    "at": "2026-12-22T22:03:40.992709+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-22T06:19:49.785062+09:00"
+  "updated_at": "2026-12-22T22:03:40.996809+09:00"
 }

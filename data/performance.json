@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T06:18:17.160156+09:00",
+  "updated_at": "2026-12-22T22:01:12.199057+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -667,7 +667,7 @@
       "topic": "昼休みの肩と首のゆるめ方",
       "first_line": "午後になると、肩が上がったまま戻らない。",
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -5792,12 +5792,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 52,
+        "reach": 53,
         "saved": 0,
         "shares": 0,
-        "views": 82,
+        "views": 83,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 12501
+        "ig_reels_avg_watch_time": 12325
       },
       "score": 1.5,
       "checkpoints": {
@@ -6268,12 +6268,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 80,
+        "reach": 81,
         "saved": 1,
         "shares": 0,
-        "views": 116,
+        "views": 117,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 12129
+        "ig_reels_avg_watch_time": 12018
       },
       "score": 5.8,
       "checkpoints": {
@@ -6935,12 +6935,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 42,
+        "reach": 43,
         "saved": 0,
         "shares": 0,
-        "views": 64,
+        "views": 65,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6458
+        "ig_reels_avg_watch_time": 6366
       },
       "score": 1.4,
       "checkpoints": {
@@ -7030,14 +7030,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 24,
+        "reach": 27,
         "saved": 0,
         "shares": 0,
-        "views": 36,
+        "views": 41,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5608
+        "ig_reels_avg_watch_time": 5538
       },
-      "score": 0.2,
+      "score": 0.3,
       "checkpoints": {
         "7d": {
           "likes": 0,
@@ -7213,12 +7213,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 119,
+        "reach": 120,
         "saved": 0,
         "shares": 0,
-        "views": 137,
+        "views": 138,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 3315
+        "ig_reels_avg_watch_time": 3299
       },
       "score": 3.2,
       "checkpoints": {
@@ -7349,12 +7349,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 69,
+        "reach": 71,
         "saved": 0,
         "shares": 0,
-        "views": 83,
+        "views": 85,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 4854
+        "ig_reels_avg_watch_time": 4800
       },
       "score": 2.7,
       "checkpoints": {
@@ -7529,12 +7529,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 52,
+        "reach": 54,
         "saved": 0,
         "shares": 0,
-        "views": 72,
+        "views": 74,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7646
+        "ig_reels_avg_watch_time": 7478
       },
       "score": 1.5,
       "checkpoints": {
@@ -7699,16 +7699,16 @@
       "chars": 902,
       "has_url": true,
       "metrics": {
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
-        "reach": 67,
+        "reach": 69,
         "saved": 0,
         "shares": 1,
-        "views": 88,
-        "total_interactions": 3,
-        "ig_reels_avg_watch_time": 4496
+        "views": 90,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 4807
       },
-      "score": 7.7,
+      "score": 8.7,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -7857,12 +7857,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 30,
+        "reach": 32,
         "saved": 0,
         "shares": 0,
-        "views": 36,
+        "views": 38,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5024
+        "ig_reels_avg_watch_time": 5187
       },
       "score": 0.3,
       "checkpoints": {
@@ -8028,12 +8028,12 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 35,
+        "reach": 37,
         "saved": 0,
         "shares": 0,
-        "views": 39,
+        "views": 41,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5584
+        "ig_reels_avg_watch_time": 5939
       },
       "score": 3.4,
       "checkpoints": {
@@ -8182,16 +8182,16 @@
       "chars": 783,
       "has_url": true,
       "metrics": {
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "reach": 48,
+        "reach": 50,
         "saved": 0,
         "shares": 0,
-        "views": 67,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 5372
+        "views": 69,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 5615
       },
-      "score": 1.5,
+      "score": 2.5,
       "checkpoints": {
         "24h": {
           "likes": 1,
@@ -8302,7 +8302,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11782,
+        "views": 11784,
         "likes": 3,
         "replies": 1,
         "reposts": 0
@@ -8340,12 +8340,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 45,
+        "reach": 49,
         "saved": 0,
         "shares": 0,
-        "views": 59,
+        "views": 62,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3125
+        "ig_reels_avg_watch_time": 2997
       },
       "score": 0.5,
       "checkpoints": {
@@ -8374,7 +8374,7 @@
       "chars": 111,
       "has_url": false,
       "metrics": {
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -8430,7 +8430,7 @@
       "chars": 38,
       "has_url": false,
       "metrics": {
-        "views": 308,
+        "views": 309,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -8460,14 +8460,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 45,
+        "reach": 61,
         "saved": 0,
         "shares": 0,
-        "views": 71,
+        "views": 79,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 7674
+        "ig_reels_avg_watch_time": 6456
       },
-      "score": 0.5,
+      "score": 0.6,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -8566,16 +8566,96 @@
           "at": "2026-12-22T21:30:58.306563+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18124871938750519",
+      "channel": "instagram",
+      "topic": "リール：休日に10時間寝る人、疲れは1ミリも抜けない。",
+      "first_line": "休日に10時間寝る人、疲れは1ミリも抜けない。",
+      "scheduled_at": "2026-12-22T10:06:32+09:00",
+      "posted_at": "2026-12-22T10:06:32+09:00",
+      "kind": "reel",
+      "chars": 897,
+      "has_url": false,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 16,
+        "saved": 0,
+        "shares": 0,
+        "views": 23,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 6152
+      },
+      "score": 0.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1222-x1230",
+      "channel": "threads",
+      "topic": "昼休みにみぞおちをゆるめる呼吸",
+      "first_line": "【保存用】午後の前に、みぞおちをゆるめる30秒",
+      "scheduled_at": "2026-12-22T12:30:00+09:00",
+      "posted_at": "2026-12-22T12:31:50.890221+09:00",
+      "kind": "extra",
+      "chars": 168,
+      "has_url": false,
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1222-x2000",
+      "channel": "threads",
+      "topic": "布団の中であごと肩の力を抜く",
+      "first_line": "布団に入ったら、上下の歯の間をそっと離します。",
+      "scheduled_at": "2026-12-22T20:00:00+09:00",
+      "posted_at": "2026-12-22T20:01:37.458098+09:00",
+      "kind": "extra",
+      "chars": 192,
+      "has_url": false,
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1222-2100",
+      "channel": "threads",
+      "topic": "考えすぎと脾",
+      "first_line": "休んだのにだるいのは、東洋医学では体ではなく、",
+      "scheduled_at": "2026-12-22T21:00:00+09:00",
+      "posted_at": "2026-12-22T21:02:14.386708+09:00",
+      "kind": "main",
+      "chars": 23,
+      "has_url": false,
+      "metrics": {
+        "views": 454,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 7.5,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 39,
+      "ok": 36,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 210,
+      "ok": 205,
       "failed": 0,
       "reasons": []
     }
