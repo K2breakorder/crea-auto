@@ -278,6 +278,28 @@
       "image": "instagram-1225-900-2026.jpg"
     },
     {
+      "id": "threads-1225-x1230",
+      "channel": "threads",
+      "extra_of": "threads-1225-2100",
+      "topic": "昼休みの胸まわりの呼吸",
+      "title": "",
+      "text": "昼休み、鎖骨の下が縮こまる冬。\n\n三島で通勤する方も、コートの中で背中が丸まって、呼吸が浅くなりがちです。\n\n鎖骨の下に指先をそっとあてる\n胸をふくらませて、吐く息を長めに\n2回だけ、ゆっくり\n\n午後に入る前の、小さな区切りに。\n\nあなたは昼休みに、どんなふうに一息ついていますか？",
+      "scheduled_at": "2026-12-25T12:30:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
+      "id": "threads-1225-x2000",
+      "channel": "threads",
+      "extra_of": "threads-1225-2100",
+      "topic": "寝る前の吐く息を長くする呼吸",
+      "title": "",
+      "text": "布団に入ったら、吐く息だけ、いつもより長く。\n\n目を閉じても頭が冴える夜、ありますよね。\nがんばって眠ろうとしなくて大丈夫です。\n\n鼻から吸って、口から細く吐く。\n吐くほうを、吸うより少し長く。\n5回くり返したら、あとは何もしない。\n\n三島駅南口のCreaは、1対1でゆっくりお話を伺う完全予約制です。\n\n今夜、布団の中で1回だけ試してみませんか？",
+      "scheduled_at": "2026-12-25T20:00:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
       "id": "threads-1225-2100",
       "topic": "肌の乾きと肺",
       "title": "",
@@ -286,7 +308,8 @@
       "channel": "threads",
       "scheduled_at": "2026-12-25T21:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "extras": 2
     },
     {
       "id": "instagram-1226-900",
