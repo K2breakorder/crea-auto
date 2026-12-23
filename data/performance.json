@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:39:13.791052+09:00",
+  "updated_at": "2026-12-23T22:00:56.352060+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -3351,12 +3351,12 @@
       "topic": "朝のひとこと",
       "first_line": "目は覚めたのに、からだはまだ布団の中にいるみたい。",
       "metrics": {
-        "views": 4,
+        "views": 5,
         "likes": 1,
         "replies": 0,
         "reposts": 0
       },
-      "score": 1.0,
+      "score": 1.1,
       "scheduled_at": "2026-12-04T06:30:00+09:00",
       "posted_at": "2026-12-04T06:31:20.819011+09:00",
       "kind": "extra",
@@ -7712,9 +7712,9 @@
         "reach": 69,
         "saved": 0,
         "shares": 1,
-        "views": 90,
+        "views": 92,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 4807
+        "ig_reels_avg_watch_time": 5012
       },
       "score": 8.7,
       "checkpoints": {
@@ -7896,9 +7896,9 @@
         "reach": 32,
         "saved": 0,
         "shares": 0,
-        "views": 38,
+        "views": 43,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5187
+        "ig_reels_avg_watch_time": 5345
       },
       "score": 0.3,
       "checkpoints": {
@@ -8067,9 +8067,9 @@
         "reach": 38,
         "saved": 0,
         "shares": 0,
-        "views": 42,
+        "views": 43,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5825
+        "ig_reels_avg_watch_time": 5708
       },
       "score": 3.4,
       "checkpoints": {
@@ -8338,12 +8338,12 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11828,
+        "views": 11915,
         "likes": 3,
         "replies": 1,
         "reposts": 0
       },
-      "score": 124.3,
+      "score": 125.2,
       "checkpoints": {
         "24h": {
           "views": 11441,
@@ -8379,9 +8379,9 @@
         "reach": 51,
         "saved": 0,
         "shares": 0,
-        "views": 66,
+        "views": 67,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3601
+        "ig_reels_avg_watch_time": 3550
       },
       "score": 0.5,
       "checkpoints": {
@@ -8532,14 +8532,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 64,
+        "reach": 65,
         "saved": 0,
         "shares": 0,
-        "views": 81,
+        "views": 82,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6346
+        "ig_reels_avg_watch_time": 6281
       },
-      "score": 0.6,
+      "score": 0.7,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -8622,7 +8622,7 @@
       "chars": 25,
       "has_url": false,
       "metrics": {
-        "views": 515,
+        "views": 516,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -8652,12 +8652,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 26,
+        "reach": 34,
         "saved": 0,
         "shares": 0,
-        "views": 34,
+        "views": 43,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4512
+        "ig_reels_avg_watch_time": 4023
       },
       "score": 0.3,
       "checkpoints": {
@@ -8758,16 +8758,96 @@
           "at": "2026-12-23T21:30:56.029761+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-17958948567316022",
+      "channel": "instagram",
+      "topic": "リール：もみ返しを繰り返す人、肩は一生ほぐれません。",
+      "first_line": "もみ返しを繰り返す人、肩は一生ほぐれません。",
+      "scheduled_at": "2026-12-23T09:18:34+09:00",
+      "posted_at": "2026-12-23T09:18:34+09:00",
+      "kind": "reel",
+      "chars": 845,
+      "has_url": false,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 11,
+        "saved": 0,
+        "shares": 0,
+        "views": 23,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 10597
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1223-x1230",
+      "channel": "threads",
+      "topic": "昼休みに肩をストンと落とす30秒",
+      "first_line": "昼休みのデスクで、肩が耳に近づいている。",
+      "scheduled_at": "2026-12-23T12:30:00+09:00",
+      "posted_at": "2026-12-23T12:31:51.232799+09:00",
+      "kind": "extra",
+      "chars": 113,
+      "has_url": false,
+      "metrics": {
+        "views": 27,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.3,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1223-x2000",
+      "channel": "threads",
+      "topic": "寒い夜の布団で吐く息を長くする呼吸",
+      "first_line": "布団に入ったら、手をおなかにのせる。",
+      "scheduled_at": "2026-12-23T20:00:00+09:00",
+      "posted_at": "2026-12-23T20:01:45.374903+09:00",
+      "kind": "extra",
+      "chars": 101,
+      "has_url": false,
+      "metrics": {
+        "views": 121,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1223-2100",
+      "channel": "threads",
+      "topic": "冬のこむら返りと肝",
+      "first_line": "冬の夜、ふくらはぎがつる。東洋医学では、筋（すじ）を養うのは筋ではなく、",
+      "scheduled_at": "2026-12-23T21:00:00+09:00",
+      "posted_at": "2026-12-23T21:02:17.838979+09:00",
+      "kind": "main",
+      "chars": 36,
+      "has_url": false,
+      "metrics": {
+        "views": 861,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 11.6,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 39,
+      "ok": 37,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 213,
+      "ok": 208,
       "failed": 0,
       "reasons": []
     }
