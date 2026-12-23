@@ -224,8 +224,12 @@
       "channel": "ameblo",
       "scheduled_at": "2026-12-24T08:05:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "improved": "2026-12-23朝 数字から改善"
+      "status": "posted",
+      "improved": "2026-12-23朝 数字から改善",
+      "posted_at": "2026-12-24T08:31:08.668635+09:00",
+      "result": {
+        "emailed": true
+      }
     },
     {
       "id": "instagram-1224-900",
