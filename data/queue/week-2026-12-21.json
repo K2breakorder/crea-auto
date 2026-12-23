@@ -352,6 +352,28 @@
       "image": "instagram-1226-900-2026.jpg"
     },
     {
+      "id": "threads-1226-x1230",
+      "channel": "threads",
+      "extra_of": "threads-1226-2100",
+      "topic": "昼休みの手と指のほぐし",
+      "title": "",
+      "text": "手首から先が、昼にはもうこわばる。\n三島で働く方も、昼休みに1分だけ。\n\n1. 手のひらを合わせて、指をゆっくり反らして5秒\n2. 反対の手で、指を1本ずつ付け根から先へなでる\n3. 最後に手首をぶらぶら振る\n\n今日の昼休み、1分だけ試してみませんか？",
+      "scheduled_at": "2026-12-26T12:30:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
+      "id": "threads-1226-x2000",
+      "channel": "threads",
+      "extra_of": "threads-1226-2100",
+      "topic": "寝る前の手の力を抜く呼吸",
+      "title": "",
+      "text": "布団に入ったら、手のひらを胸の上に置く。\n\n一日じゅう握っていた手に、力が残る夜に。\n\n1. 鼻から4秒吸う\n2. 口から6秒かけて、手の力も一緒に抜きながら吐く\n3. 3回くり返す\n\n三島駅南口のCreaは、東洋医学と西洋医学の両方の国家資格者が1対1で向き合います。\n\n今夜は、手も休ませてあげてください。\n\nあなたの手は、今日どれくらい頑張っていましたか？",
+      "scheduled_at": "2026-12-26T20:00:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
       "id": "threads-1226-2100",
       "topic": "手の甲のツボ 合谷",
       "title": "",
@@ -360,7 +382,8 @@
       "channel": "threads",
       "scheduled_at": "2026-12-26T21:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "extras": 2
     },
     {
       "id": "threads-1227-2100",
