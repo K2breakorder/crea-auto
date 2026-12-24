@@ -408,6 +408,28 @@
       "extras": 2
     },
     {
+      "id": "threads-1227-x1230",
+      "channel": "threads",
+      "extra_of": "threads-1227-2100",
+      "topic": "昼休みの肩のセルフケア",
+      "title": "",
+      "text": "肩が上がったまま、午後に入る昼。\n\n三島で働く方も、昼休みに1分だけ。\n\n1. 椅子に座って、肩を耳に近づける\n2. 息を吐きながら、ストンと落とす\n3. 3回くり返す\n\n夜の休みにつなげる、昼のひと息です。\n\n午後の前に、肩を落とす1分はとれそうですか？",
+      "scheduled_at": "2026-12-27T12:30:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
+      "id": "threads-1227-x2000",
+      "channel": "threads",
+      "extra_of": "threads-1227-2100",
+      "topic": "寝る前の足首まわしと呼吸",
+      "title": "",
+      "text": "布団に入ったら、足首をゆっくり回す。\n\n頭は冴えているのに、体だけ重い夜に。\n\n1. 仰向けで、足を軽く開く\n2. 足首を右に3回、左に3回\n3. 鼻から吸って、口から長く吐く（3回）\n\n眠ろうとしなくて大丈夫です。三島で今日も動いたからだを、ただ横にするだけで。\n今夜、足首だけ回してみませんか？",
+      "scheduled_at": "2026-12-27T20:00:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
       "id": "threads-1227-2100",
       "topic": "陰陽と夜の過ごし方",
       "title": "",
@@ -416,7 +438,8 @@
       "channel": "threads",
       "scheduled_at": "2026-12-27T21:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "extras": 2
     }
   ]
 }
