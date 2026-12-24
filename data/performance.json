@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:01:00.628686+09:00",
+  "updated_at": "2026-12-25T04:15:44.639978+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -1750,7 +1750,7 @@
       "topic": "明日の予告とコメント誘導",
       "first_line": "ちゃんと寝たのに、朝から体が重い。そんな日、ありませんか？",
       "metrics": {
-        "views": 8,
+        "views": 9,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -7349,12 +7349,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 71,
+        "reach": 72,
         "saved": 0,
         "shares": 0,
-        "views": 86,
+        "views": 88,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 4772
+        "ig_reels_avg_watch_time": 4754
       },
       "score": 2.7,
       "checkpoints": {
@@ -7439,7 +7439,7 @@
       "chars": 35,
       "has_url": false,
       "metrics": {
-        "views": 72,
+        "views": 73,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -8382,7 +8382,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11930,
+        "views": 11933,
         "likes": 3,
         "replies": 1,
         "reposts": 0
@@ -8732,12 +8732,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 35,
+        "reach": 36,
         "saved": 0,
         "shares": 0,
-        "views": 43,
+        "views": 45,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4023
+        "ig_reels_avg_watch_time": 4179
       },
       "score": 0.4,
       "checkpoints": {
@@ -8766,7 +8766,7 @@
       "chars": 168,
       "has_url": false,
       "metrics": {
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -8794,12 +8794,12 @@
       "chars": 192,
       "has_url": false,
       "metrics": {
-        "views": 15,
+        "views": 16,
         "likes": 0,
         "replies": 0,
         "reposts": 0
       },
-      "score": 0.1,
+      "score": 0.2,
       "checkpoints": {
         "24h": {
           "views": 15,
@@ -8822,7 +8822,7 @@
       "chars": 23,
       "has_url": false,
       "metrics": {
-        "views": 1084,
+        "views": 1085,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -8852,14 +8852,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 15,
+        "reach": 17,
         "saved": 0,
         "shares": 0,
-        "views": 29,
+        "views": 30,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 11202
+        "ig_reels_avg_watch_time": 10297
       },
-      "score": 0.1,
+      "score": 0.2,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -8886,7 +8886,7 @@
       "chars": 113,
       "has_url": false,
       "metrics": {
-        "views": 30,
+        "views": 31,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -8914,12 +8914,12 @@
       "chars": 101,
       "has_url": false,
       "metrics": {
-        "views": 134,
+        "views": 135,
         "likes": 0,
         "replies": 0,
         "reposts": 0
       },
-      "score": 1.3,
+      "score": 1.4,
       "checkpoints": {
         "24h": {
           "views": 134,
@@ -8942,12 +8942,12 @@
       "chars": 36,
       "has_url": false,
       "metrics": {
-        "views": 3210,
+        "views": 3225,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 35.1,
+      "score": 35.2,
       "checkpoints": {
         "24h": {
           "views": 3205,
@@ -8972,12 +8972,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 16,
+        "reach": 17,
         "saved": 0,
         "shares": 0,
-        "views": 25,
+        "views": 26,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 7216
+        "ig_reels_avg_watch_time": 7054
       },
       "score": 2.2,
       "checkpoints": {}
@@ -8993,7 +8993,7 @@
       "chars": 96,
       "has_url": false,
       "metrics": {
-        "views": 35,
+        "views": 36,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -9012,7 +9012,7 @@
       "chars": 106,
       "has_url": false,
       "metrics": {
-        "views": 31,
+        "views": 33,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -9031,12 +9031,12 @@
       "chars": 25,
       "has_url": false,
       "metrics": {
-        "views": 744,
+        "views": 1459,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 10.4,
+      "score": 17.6,
       "checkpoints": {}
     }
   ],
@@ -9047,7 +9047,7 @@
       "reasons": []
     },
     "threads": {
-      "ok": 212,
+      "ok": 211,
       "failed": 0,
       "reasons": []
     }
