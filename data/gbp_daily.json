@@ -306,11 +306,11 @@
     },
     "2026-12-22": {
       "maps": 6,
-      "search": 0,
+      "search": 8,
       "calls": 0,
       "directions": 0,
       "website": 0,
-      "impressions": 6
+      "impressions": 14
     },
     "2026-12-23": {
       "maps": 0,
@@ -787,11 +787,11 @@
         },
         {
           "maps": 6,
-          "search": 0,
+          "search": 8,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 6,
+          "impressions": 14,
           "date": "2026-12-22",
           "offset": 2
         },
@@ -807,8 +807,64 @@
         }
       ],
       "before_avg": 16.0,
-      "after_avg": 6.5,
+      "after_avg": 8.5,
       "complete": true
+    },
+    "gbp-meo-1225-1000": {
+      "date": "2026-12-25",
+      "kind": "meo-night",
+      "topic": "冬の温度差と肩・胸のこわばり（三島 整体）",
+      "days": [
+        {
+          "maps": 6,
+          "search": 8,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 14,
+          "date": "2026-12-22",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-23",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-24",
+          "offset": -1
+        },
+        {
+          "date": "2026-12-25",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-26",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-27",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-28",
+          "offset": 3
+        }
+      ],
+      "before_avg": 4.7,
+      "after_avg": null,
+      "complete": false
     },
     "gbp-1110-1000": {
       "date": "2026-11-10",
@@ -3133,11 +3189,11 @@
         },
         {
           "maps": 6,
-          "search": 0,
+          "search": 8,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 6,
+          "impressions": 14,
           "date": "2026-12-22",
           "offset": 0
         },
@@ -3167,14 +3223,14 @@
         }
       ],
       "before_avg": 13.0,
-      "after_avg": 2.0,
+      "after_avg": 4.7,
       "complete": false
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-25T04:17:16.777617+09:00",
+    "at": "2026-12-25T22:02:31.709225+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-25T04:17:16.780068+09:00"
+  "updated_at": "2026-12-25T22:02:31.711814+09:00"
 }

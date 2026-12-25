@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:15:44.639978+09:00",
+  "updated_at": "2026-12-25T22:01:00.873438+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -3027,12 +3027,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 43,
+        "reach": 44,
         "saved": 0,
         "shares": 0,
-        "views": 66,
+        "views": 67,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 7506
+        "ig_reels_avg_watch_time": 7392
       },
       "score": 2.4,
       "checkpoints": {}
@@ -6268,12 +6268,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 82,
+        "reach": 84,
         "saved": 1,
         "shares": 0,
-        "views": 118,
+        "views": 120,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 11927
+        "ig_reels_avg_watch_time": 13334
       },
       "score": 5.8,
       "checkpoints": {
@@ -7529,14 +7529,14 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 54,
+        "reach": 55,
         "saved": 0,
         "shares": 0,
-        "views": 75,
+        "views": 77,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7348
+        "ig_reels_avg_watch_time": 7291
       },
-      "score": 1.5,
+      "score": 1.6,
       "checkpoints": {
         "72h": {
           "likes": 1,
@@ -7619,7 +7619,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 137,
+        "views": 138,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7709,12 +7709,12 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 69,
+        "reach": 70,
         "saved": 0,
         "shares": 1,
-        "views": 93,
+        "views": 94,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 4918
+        "ig_reels_avg_watch_time": 4867
       },
       "score": 8.7,
       "checkpoints": {
@@ -7901,12 +7901,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 32,
+        "reach": 33,
         "saved": 0,
         "shares": 0,
-        "views": 43,
+        "views": 45,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5345
+        "ig_reels_avg_watch_time": 5186
       },
       "score": 0.3,
       "checkpoints": {
@@ -8108,12 +8108,12 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 38,
+        "reach": 39,
         "saved": 0,
         "shares": 0,
-        "views": 43,
+        "views": 44,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5708
+        "ig_reels_avg_watch_time": 5697
       },
       "score": 3.4,
       "checkpoints": {
@@ -8300,12 +8300,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 51,
+        "reach": 52,
         "saved": 0,
         "shares": 0,
-        "views": 70,
+        "views": 71,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5557
+        "ig_reels_avg_watch_time": 5491
       },
       "score": 2.5,
       "checkpoints": {
@@ -8418,12 +8418,12 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11933,
+        "views": 11935,
         "likes": 3,
         "replies": 1,
         "reposts": 0
       },
-      "score": 125.3,
+      "score": 125.4,
       "checkpoints": {
         "24h": {
           "views": 11441,
@@ -8456,14 +8456,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 53,
+        "reach": 55,
         "saved": 0,
         "shares": 0,
-        "views": 71,
+        "views": 73,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3600
+        "ig_reels_avg_watch_time": 3514
       },
-      "score": 0.5,
+      "score": 0.6,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -8924,12 +8924,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 17,
+        "reach": 19,
         "saved": 0,
         "shares": 0,
-        "views": 30,
+        "views": 32,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 10297
+        "ig_reels_avg_watch_time": 9656
       },
       "score": 0.2,
       "checkpoints": {
@@ -9014,12 +9014,12 @@
       "chars": 36,
       "has_url": false,
       "metrics": {
-        "views": 3225,
+        "views": 3233,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 35.2,
+      "score": 35.3,
       "checkpoints": {
         "24h": {
           "views": 3205,
@@ -9044,12 +9044,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 18,
+        "reach": 19,
         "saved": 0,
         "shares": 0,
-        "views": 27,
+        "views": 28,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6997
+        "ig_reels_avg_watch_time": 6693
       },
       "score": 2.2,
       "checkpoints": {
@@ -9134,7 +9134,7 @@
       "chars": 25,
       "has_url": false,
       "metrics": {
-        "views": 1766,
+        "views": 1767,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -9150,16 +9150,96 @@
           "at": "2026-12-25T21:30:59.182698+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18424699465085769",
+      "channel": "instagram",
+      "topic": "リール：夜中に目が覚めるのは、「年齢のせい」だけとは限りません。",
+      "first_line": "夜中に目が覚めるのは、「年齢のせい」だけとは限りません。",
+      "scheduled_at": "2026-12-25T09:06:27+09:00",
+      "posted_at": "2026-12-25T09:06:27+09:00",
+      "kind": "reel",
+      "chars": 515,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 12,
+        "saved": 0,
+        "shares": 0,
+        "views": 19,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5681
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1225-x1230",
+      "channel": "threads",
+      "topic": "昼休みの胸まわりの呼吸",
+      "first_line": "昼休み、鎖骨の下が縮こまる冬。",
+      "scheduled_at": "2026-12-25T12:30:00+09:00",
+      "posted_at": "2026-12-25T12:31:31.061651+09:00",
+      "kind": "extra",
+      "chars": 99,
+      "has_url": false,
+      "metrics": {
+        "views": 23,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1225-x2000",
+      "channel": "threads",
+      "topic": "寝る前の吐く息を長くする呼吸",
+      "first_line": "布団に入ったら、頭の重さを枕にあずける。",
+      "scheduled_at": "2026-12-25T20:00:00+09:00",
+      "posted_at": "2026-12-25T20:01:39.022810+09:00",
+      "kind": "extra",
+      "chars": 100,
+      "has_url": false,
+      "metrics": {
+        "views": 52,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.5,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1225-2100",
+      "channel": "threads",
+      "topic": "肌の乾きと肺",
+      "first_line": "洗顔のあと、頬がつっぱる冬の夜。東洋医学では、肌を守るのは肌ではなく、",
+      "scheduled_at": "2026-12-25T21:00:00+09:00",
+      "posted_at": "2026-12-25T21:02:24.355660+09:00",
+      "kind": "main",
+      "chars": 35,
+      "has_url": false,
+      "metrics": {
+        "views": 329,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 6.3,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 41,
+      "ok": 39,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 220,
+      "ok": 214,
       "failed": 0,
       "reasons": []
     }
