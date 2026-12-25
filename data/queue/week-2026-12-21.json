@@ -312,13 +312,14 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-25T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "skip",
       "gbp_mirror": {
         "status": "skip",
         "reason": "転載の設定がオフ"
       },
       "image": "instagram-1225-900-2026.jpg",
-      "improved": "2026-12-23朝 数字から改善"
+      "improved": "2026-12-23朝 数字から改善",
+      "skip_reason": "リール動画のみ（画像は自動公開しない）"
     },
     {
       "id": "threads-1225-x1230",
