@@ -380,12 +380,13 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-26T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "skip",
       "gbp_mirror": {
         "status": "skip",
         "reason": "転載の設定がオフ"
       },
-      "image": "instagram-1226-900-2026.jpg"
+      "image": "instagram-1226-900-2026.jpg",
+      "skip_reason": "リール動画で投稿（定期タスク Crea リール投稿）"
     },
     {
       "id": "threads-1226-x1230",
