@@ -27,6 +27,28 @@
       "status": "pending"
     },
     {
+      "id": "threads-1228-x1230",
+      "channel": "threads",
+      "extra_of": "threads-1228-2100",
+      "topic": "年末の昼にふくらはぎをさする",
+      "title": "",
+      "text": "ふくらはぎが重い、年末の昼。\n\n1. 椅子に座って、足首を左右5回ずつまわす\n2. ふくらはぎを下から上へ、手のひらでさする\n3. 息を長く吐きながら、かかとを床に下ろす\n\n三島で年末まで働いてきた体に、昼のひと息を。\n\nあなたは昼の休憩に、どんなことをしていますか？",
+      "scheduled_at": "2026-12-28T12:30:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
+      "id": "threads-1228-x2000",
+      "channel": "threads",
+      "extra_of": "threads-1228-2100",
+      "topic": "寝る前のお腹の呼吸",
+      "title": "",
+      "text": "布団に入ったら、お腹に両手をのせます。\n\n静かな年末の夜、寝つけない時に。\n\n1. 鼻から4秒かけて吸う\n2. 口から8秒かけて吐く\n3. 3回くり返して、手の重みを感じる\n\n三島駅南口のCreaより。今夜は、眠ろうとしなくて大丈夫です。\n\nあなたは寝つけない夜、どう過ごしていますか？",
+      "scheduled_at": "2026-12-28T20:00:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
       "id": "threads-1228-2100",
       "topic": "年末の緊張がゆるむ重だるさと気の巡り",
       "title": "",
@@ -35,7 +57,8 @@
       "channel": "threads",
       "scheduled_at": "2026-12-28T21:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "extras": 2
     },
     {
       "id": "gbp-1229-1000",
