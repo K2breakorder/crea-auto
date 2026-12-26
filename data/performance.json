@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:03:03.965578+09:00",
+  "updated_at": "2026-12-26T22:00:59.595981+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -495,7 +495,7 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 41,
+        "reach": 42,
         "saved": 0,
         "shares": 0,
         "views": 71,
@@ -1110,7 +1110,7 @@
       "topic": "寝る前の呼吸：お腹に手を当てて",
       "first_line": "「今日も一日おつかれさま」って、誰も言ってくれなかったな。",
       "metrics": {
-        "views": 12,
+        "views": 13,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -2103,7 +2103,7 @@
       "topic": "朝の重だるさに共感",
       "first_line": "起きた瞬間から、もう肩が重い。",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -2177,7 +2177,7 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 32,
+        "reach": 33,
         "saved": 0,
         "shares": 0,
         "views": 46,
@@ -2426,12 +2426,12 @@
       "topic": "寝る前の呼吸",
       "first_line": "布団に入っても、頭が止まらない夜。",
       "metrics": {
-        "views": 15,
+        "views": 16,
         "likes": 1,
         "replies": 0,
         "reposts": 0
       },
-      "score": 1.1,
+      "score": 1.2,
       "scheduled_at": "2026-12-01T22:30:00+09:00",
       "posted_at": "2026-12-01T22:31:26.804346+09:00",
       "kind": "extra",
@@ -4367,7 +4367,7 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 28,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
         "views": 45,
@@ -8446,7 +8446,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11947,
+        "views": 11948,
         "likes": 3,
         "replies": 1,
         "reposts": 0
@@ -8804,12 +8804,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 37,
+        "reach": 38,
         "saved": 0,
         "shares": 0,
-        "views": 46,
+        "views": 49,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4095
+        "ig_reels_avg_watch_time": 4099
       },
       "score": 0.4,
       "checkpoints": {
@@ -9116,12 +9116,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 19,
+        "reach": 20,
         "saved": 0,
         "shares": 0,
-        "views": 28,
+        "views": 29,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6693
+        "ig_reels_avg_watch_time": 6412
       },
       "score": 2.2,
       "checkpoints": {
@@ -9206,7 +9206,7 @@
       "chars": 25,
       "has_url": false,
       "metrics": {
-        "views": 1768,
+        "views": 1774,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -9236,12 +9236,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 16,
+        "reach": 18,
         "saved": 0,
         "shares": 0,
-        "views": 23,
+        "views": 25,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4893
+        "ig_reels_avg_watch_time": 4442
       },
       "score": 0.2,
       "checkpoints": {
@@ -9342,16 +9342,96 @@
           "at": "2026-12-26T21:31:10.462387+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18137457625771600",
+      "channel": "instagram",
+      "topic": "リール：鍼灸って、結局なにをしているの？",
+      "first_line": "鍼灸って、結局なにをしているの？",
+      "scheduled_at": "2026-12-26T09:01:11+09:00",
+      "posted_at": "2026-12-26T09:01:11+09:00",
+      "kind": "reel",
+      "chars": 382,
+      "has_url": true,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 16,
+        "saved": 0,
+        "shares": 0,
+        "views": 25,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8968
+      },
+      "score": 1.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1226-x1230",
+      "channel": "threads",
+      "topic": "大掃除の合間のふくらはぎ",
+      "first_line": "大掃除の合間、立ちっぱなしのふくらはぎが張る。",
+      "scheduled_at": "2026-12-26T12:30:00+09:00",
+      "posted_at": "2026-12-26T12:31:32.872732+09:00",
+      "kind": "extra",
+      "chars": 92,
+      "has_url": false,
+      "metrics": {
+        "views": 33,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.3,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1226-x2000",
+      "channel": "threads",
+      "topic": "寝る前の腰まわりをゆらす",
+      "first_line": "布団に入ったら、両ひざをそろえて左右にゆらす。",
+      "scheduled_at": "2026-12-26T20:00:00+09:00",
+      "posted_at": "2026-12-26T20:01:46.466796+09:00",
+      "kind": "extra",
+      "chars": 118,
+      "has_url": false,
+      "metrics": {
+        "views": 52,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.5,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1226-2100",
+      "channel": "threads",
+      "topic": "手の甲のツボ 合谷",
+      "first_line": "画面の見すぎで、顔まで重い夜。東洋医学で昔から手をあててきたのは、顔ではなく、",
+      "scheduled_at": "2026-12-26T21:00:00+09:00",
+      "posted_at": "2026-12-26T21:02:18.206012+09:00",
+      "kind": "main",
+      "chars": 39,
+      "has_url": false,
+      "metrics": {
+        "views": 206,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 5.1,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 42,
+      "ok": 39,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 223,
+      "ok": 217,
       "failed": 0,
       "reasons": []
     }
