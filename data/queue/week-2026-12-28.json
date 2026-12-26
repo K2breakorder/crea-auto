@@ -75,6 +75,28 @@
       "image": "gbp-1229-1000-2026.jpg"
     },
     {
+      "id": "threads-1229-x1230",
+      "channel": "threads",
+      "extra_of": "threads-1229-2100",
+      "topic": "昼休みに座ったままできるふくらはぎのケア",
+      "title": "",
+      "text": "ふくらはぎが重い、年末の昼休み。\n\n椅子に座ったまま、かかとを上げて、ゆっくり下ろす。\nこれを10回。\n呼吸は止めずに、足先から動かします。\n\n三島で働く方も、午後の前に足をひと休み。\n今日の昼休み、足を動かす時間はとれそうですか？",
+      "scheduled_at": "2026-12-29T12:30:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
+      "id": "threads-1229-x2000",
+      "channel": "threads",
+      "extra_of": "threads-1229-2100",
+      "topic": "寝る前の足指と呼吸",
+      "title": "",
+      "text": "布団に入ったら、足の指を1本ずつ動かしてみる。\n\n明日の予定が浮かんでくる夜に。\n\n1. 足の指をぐーっと握って3秒\n2. ぱっとひらく\n3. 吐く息を長めに、3回\n\nできる範囲で大丈夫です。\n三島で一日動いた足に、おつかれさま。\n\nあなたは寝る前、体のどこに「おつかれさま」を言いたいですか？",
+      "scheduled_at": "2026-12-29T20:00:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
       "id": "threads-1229-2100",
       "topic": "考えすぎと食欲の関係（脾）",
       "title": "",
@@ -83,7 +105,8 @@
       "channel": "threads",
       "scheduled_at": "2026-12-29T21:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "extras": 2
     },
     {
       "id": "threads-1230-2100",
