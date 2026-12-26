@@ -8936,12 +8936,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 20,
+        "reach": 22,
         "saved": 0,
         "shares": 0,
-        "views": 33,
+        "views": 35,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 9272
+        "ig_reels_avg_watch_time": 8591
       },
       "score": 0.2,
       "checkpoints": {
@@ -8956,6 +8956,18 @@
           "ig_reels_avg_watch_time": 8974,
           "elapsed_h": 24.2,
           "at": "2026-12-24T09:30:57.374124+09:00"
+        },
+        "72h": {
+          "likes": 0,
+          "comments": 0,
+          "reach": 22,
+          "saved": 0,
+          "shares": 0,
+          "views": 35,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 8591,
+          "elapsed_h": 72.2,
+          "at": "2026-12-26T09:31:11.405954+09:00"
         }
       }
     },
@@ -9176,15 +9188,28 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 13,
+        "reach": 16,
         "saved": 0,
         "shares": 0,
-        "views": 20,
+        "views": 23,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5486
+        "ig_reels_avg_watch_time": 4893
       },
-      "score": 0.1,
-      "checkpoints": {}
+      "score": 0.2,
+      "checkpoints": {
+        "24h": {
+          "likes": 0,
+          "comments": 0,
+          "reach": 16,
+          "saved": 0,
+          "shares": 0,
+          "views": 23,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 4893,
+          "elapsed_h": 24.4,
+          "at": "2026-12-26T09:31:11.405954+09:00"
+        }
+      }
     },
     {
       "id": "threads-1225-x1230",
@@ -9246,7 +9271,7 @@
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 40,
+      "ok": 42,
       "failed": 0,
       "reasons": []
     },
