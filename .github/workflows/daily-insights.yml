@@ -26,6 +26,7 @@ jobs:
       NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }  # 待たされた実行も最新の記録から始める
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
@@ -37,4 +38,4 @@ jobs:
           git config user.email "crea-bot@users.noreply.github.com"
           git add data/performance.json data/gbp_daily.json data/fetch_alert.json
           git diff --cached --quiet || git commit -m "auto: 毎日の反応集め $(date +%F)"
-          for i in 1 2 3 4 5; do git pull --rebase && git push && break; [ "$i" = 5 ] && exit 1; echo "保存に失敗（${i}回目・通信エラーなど）。$((i*20))秒後にやり直し"; git rebase --abort 2>/dev/null || true; sleep $((i*20)); done
+          git config merge.jsonunion.driver "python3 .github/json_merge.py %O %A %B"; for i in 1 2 3 4 5; do git pull --rebase && git push && break; [ "$i" = 5 ] && exit 1; echo "保存に失敗（${i}回目・通信エラーなど）。$((i*20))秒後にやり直し"; git rebase --abort 2>/dev/null || true; sleep $((i*20)); done
