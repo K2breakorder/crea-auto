@@ -419,6 +419,16 @@ def mock_plan(slots):
     return {"week_theme": "（テスト）冬の冷え", "research_notes": "テストモード", "items": items}
 
 
+def failure_note(errors: list[str]) -> str:
+    """作れなかった理由を、院長がすぐ分かる形にする（2026-12-27 残高不足で来週分が2件だけになった）。"""
+    head = []
+    if any("credit balance is too low" in e for e in errors):
+        head = ["Anthropic API の残高（クレジット）が足りず、AIで投稿を作れませんでした。",
+                "院長がやること：console.anthropic.com の Plans & Billing でクレジットを追加し、",
+                "そのあと GitHub の Actions で「毎週の投稿づくり」を force=1 で1回動かしてください（空いている枠だけ作ります・料金がかかります）。", ""]
+    return "\n".join(head + errors)
+
+
 def main():
     cfg = config()
     today = now().date()
@@ -449,7 +459,7 @@ def main():
             except Exception as e:
                 errors.append(str(e))
         if errors:
-            notify("一部の媒体の投稿を作れませんでした", "\n".join(errors))
+            notify("一部の媒体の投稿を作れませんでした", failure_note(errors))
         plan = {"week_theme": theme, "research_notes": notes, "items": items_all}
 
     by_id = {it.get("id"): it for it in plan["items"]}
