@@ -114,6 +114,28 @@
       "improved": "2026-12-27朝 数字から改善"
     },
     {
+      "id": "threads-1230-x1230",
+      "channel": "threads",
+      "extra_of": "threads-1230-2100",
+      "topic": "年末の買い出し後に腰をさする",
+      "title": "",
+      "text": "腰のあたりが重い、おせちの買い出しのあと。\n\n①両手を腰の後ろに当てる\n②手のひらで、上から下へゆっくりさする\n③息を長めに吐く\n\n三島の昼さがり、さする手のぬくもりだけで足ります。\n\n買い出しのあと、あなたはどこが重くなりますか？",
+      "scheduled_at": "2026-12-30T12:30:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
+      "id": "threads-1230-x2000",
+      "channel": "threads",
+      "extra_of": "threads-1230-2100",
+      "topic": "夜中に目が覚める夜の下腹呼吸",
+      "title": "",
+      "text": "布団に入ったら、両手を下腹に重ねます。\n\n夜中に目が覚めて、時計を見てしまう夜に。\n\n①鼻から4秒吸う\n②口から8秒かけて吐く\n③3回くり返す\n\n三島の冬の夜、目が覚めてもあわてなくて大丈夫です。\n\nあなたは夜中に目が覚めたとき、どうしていますか？",
+      "scheduled_at": "2026-12-30T20:00:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
       "id": "threads-1230-2100",
       "topic": "冬の夜中の目覚めと腎",
       "title": "",
@@ -122,7 +144,8 @@
       "channel": "threads",
       "scheduled_at": "2026-12-30T21:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "extras": 2
     },
     {
       "id": "hpb_blog-1231-800",
