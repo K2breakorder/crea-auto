@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:51:05.596591+09:00",
+  "updated_at": "2026-12-27T22:01:02.817212+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -7349,12 +7349,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 72,
+        "reach": 73,
         "saved": 0,
         "shares": 0,
-        "views": 88,
+        "views": 89,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 4754
+        "ig_reels_avg_watch_time": 4717
       },
       "score": 2.7,
       "checkpoints": {
@@ -8303,9 +8303,9 @@
         "reach": 52,
         "saved": 0,
         "shares": 0,
-        "views": 71,
+        "views": 72,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5491
+        "ig_reels_avg_watch_time": 5427
       },
       "score": 2.5,
       "checkpoints": {
@@ -8446,7 +8446,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11951,
+        "views": 11955,
         "likes": 3,
         "replies": 1,
         "reposts": 0
@@ -8684,12 +8684,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 65,
+        "reach": 66,
         "saved": 0,
         "shares": 0,
-        "views": 82,
+        "views": 83,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6281
+        "ig_reels_avg_watch_time": 6233
       },
       "score": 0.7,
       "checkpoints": {
@@ -8840,12 +8840,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 38,
+        "reach": 39,
         "saved": 0,
         "shares": 0,
-        "views": 49,
+        "views": 50,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4099
+        "ig_reels_avg_watch_time": 4058
       },
       "score": 0.4,
       "checkpoints": {
@@ -9313,7 +9313,7 @@
         "shares": 0,
         "views": 25,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4442
+        "ig_reels_avg_watch_time": 4339
       },
       "score": 0.2,
       "checkpoints": {
@@ -9398,7 +9398,7 @@
       "chars": 35,
       "has_url": false,
       "metrics": {
-        "views": 570,
+        "views": 574,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -9428,12 +9428,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 17,
+        "reach": 18,
         "saved": 0,
         "shares": 0,
-        "views": 26,
+        "views": 27,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 8417
+        "ig_reels_avg_watch_time": 8232
       },
       "score": 1.2,
       "checkpoints": {
@@ -9534,16 +9534,96 @@
           "at": "2026-12-27T21:30:54.699695+09:00"
         }
       }
+    },
+    {
+      "id": "threads-1227-x1230",
+      "channel": "threads",
+      "topic": "買い物帰りの腕のセルフケア",
+      "first_line": "年末の買い物帰り、袋をさげた腕がだるい。",
+      "scheduled_at": "2026-12-27T12:30:00+09:00",
+      "posted_at": "2026-12-27T12:31:38.273988+09:00",
+      "kind": "extra",
+      "chars": 100,
+      "has_url": false,
+      "metrics": {
+        "views": 21,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1227-x2000",
+      "channel": "threads",
+      "topic": "寝る前の足首まわしと呼吸",
+      "first_line": "布団に入ったら、足首をゆっくり回す。",
+      "scheduled_at": "2026-12-27T20:00:00+09:00",
+      "posted_at": "2026-12-27T20:01:36.311037+09:00",
+      "kind": "extra",
+      "chars": 107,
+      "has_url": false,
+      "metrics": {
+        "views": 171,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.7,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1227-2100",
+      "channel": "threads",
+      "topic": "陰陽と夜の過ごし方",
+      "first_line": "朝、起きたのにもう疲れている。東洋医学では、足りないのは",
+      "scheduled_at": "2026-12-27T21:00:00+09:00",
+      "posted_at": "2026-12-27T21:02:18.494770+09:00",
+      "kind": "main",
+      "chars": 28,
+      "has_url": false,
+      "metrics": {
+        "views": 710,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 10.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-media-18102021314423538",
+      "channel": "instagram",
+      "topic": "リール：揉んでも3日で戻るなら、揉む場所が違うかも。",
+      "first_line": "揉んでも3日で戻るなら、揉む場所が違うかも。",
+      "scheduled_at": "2026-12-27T21:16:40+09:00",
+      "posted_at": "2026-12-27T21:16:40+09:00",
+      "kind": "reel",
+      "chars": 657,
+      "has_url": false,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 7497
+      },
+      "score": 0.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 42,
+      "ok": 39,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 226,
+      "ok": 220,
       "failed": 0,
       "reasons": []
     }

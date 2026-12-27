@@ -322,11 +322,11 @@
     },
     "2026-12-24": {
       "maps": 3,
-      "search": 0,
+      "search": 19,
       "calls": 0,
       "directions": 0,
-      "website": 0,
-      "impressions": 3
+      "website": 1,
+      "impressions": 22
     },
     "2026-12-25": {
       "maps": 0,
@@ -853,11 +853,11 @@
         },
         {
           "maps": 3,
-          "search": 0,
+          "search": 19,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 3,
+          "website": 1,
+          "impressions": 22,
           "date": "2026-12-24",
           "offset": -1
         },
@@ -890,8 +890,64 @@
           "offset": 3
         }
       ],
-      "before_avg": 11.0,
+      "before_avg": 17.3,
       "after_avg": 0.0,
+      "complete": false
+    },
+    "gbp-meo-1227-1000": {
+      "date": "2026-12-27",
+      "kind": "meo-night",
+      "topic": "三島 ホットペッパー クーポン 整体 鍼灸",
+      "days": [
+        {
+          "maps": 3,
+          "search": 19,
+          "calls": 0,
+          "directions": 0,
+          "website": 1,
+          "impressions": 22,
+          "date": "2026-12-24",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-25",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-26",
+          "offset": -1
+        },
+        {
+          "date": "2026-12-27",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-28",
+          "offset": 1
+        },
+        {
+          "date": "2026-12-29",
+          "offset": 2
+        },
+        {
+          "date": "2026-12-30",
+          "offset": 3
+        }
+      ],
+      "before_avg": 7.3,
+      "after_avg": null,
       "complete": false
     },
     "gbp-1110-1000": {
@@ -3237,11 +3293,11 @@
         },
         {
           "maps": 3,
-          "search": 0,
+          "search": 19,
           "calls": 0,
           "directions": 0,
-          "website": 0,
-          "impressions": 3,
+          "website": 1,
+          "impressions": 22,
           "date": "2026-12-24",
           "offset": 2
         },
@@ -3257,14 +3313,14 @@
         }
       ],
       "before_avg": 13.0,
-      "after_avg": 8.2,
+      "after_avg": 13.0,
       "complete": true
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-27T02:52:46.508508+09:00",
+    "at": "2026-12-27T22:02:51.423851+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-27T02:52:46.510735+09:00"
+  "updated_at": "2026-12-27T22:02:51.427415+09:00"
 }
