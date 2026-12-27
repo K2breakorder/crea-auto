@@ -9373,10 +9373,23 @@
         "shares": 0,
         "views": 26,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 8656
+        "ig_reels_avg_watch_time": 8417
       },
       "score": 1.2,
-      "checkpoints": {}
+      "checkpoints": {
+        "24h": {
+          "likes": 1,
+          "comments": 0,
+          "reach": 17,
+          "saved": 0,
+          "shares": 0,
+          "views": 26,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 8417,
+          "elapsed_h": 24.2,
+          "at": "2026-12-27T09:14:54.503746+09:00"
+        }
+      }
     },
     {
       "id": "threads-1226-x1230",
@@ -9438,7 +9451,7 @@
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 40,
+      "ok": 41,
       "failed": 0,
       "reasons": []
     },
