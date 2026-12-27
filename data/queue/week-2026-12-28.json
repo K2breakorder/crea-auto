@@ -29,8 +29,12 @@
       "channel": "ameblo",
       "scheduled_at": "2026-12-28T08:05:00+09:00",
       "compliance": [],
-      "status": "pending",
-      "improved": "2026-12-28朝 数字から改善"
+      "status": "posted",
+      "improved": "2026-12-28朝 数字から改善",
+      "posted_at": "2026-12-28T08:31:00.223892+09:00",
+      "result": {
+        "emailed": true
+      }
     },
     {
       "id": "threads-1228-x1230",
