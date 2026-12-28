@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:12:27.191198+09:00",
+  "updated_at": "2026-12-28T22:01:14.711863+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -2708,12 +2708,12 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 85,
+        "reach": 86,
         "saved": 0,
         "shares": 0,
-        "views": 127,
+        "views": 128,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 5975
+        "ig_reels_avg_watch_time": 5926
       },
       "score": 3.9,
       "checkpoints": {}
@@ -7259,7 +7259,7 @@
       "chars": 132,
       "has_url": false,
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -7529,12 +7529,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 55,
+        "reach": 56,
         "saved": 0,
         "shares": 0,
-        "views": 77,
+        "views": 78,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7291
+        "ig_reels_avg_watch_time": 7202
       },
       "score": 1.6,
       "checkpoints": {
@@ -7619,7 +7619,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 138,
+        "views": 139,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7709,12 +7709,12 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 70,
+        "reach": 72,
         "saved": 0,
         "shares": 1,
-        "views": 94,
+        "views": 96,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 4867
+        "ig_reels_avg_watch_time": 4998
       },
       "score": 8.7,
       "checkpoints": {
@@ -8492,12 +8492,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 55,
+        "reach": 56,
         "saved": 0,
         "shares": 0,
-        "views": 73,
+        "views": 74,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3514
+        "ig_reels_avg_watch_time": 4163
       },
       "score": 0.6,
       "checkpoints": {
@@ -8638,7 +8638,7 @@
       "chars": 38,
       "has_url": false,
       "metrics": {
-        "views": 309,
+        "views": 311,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -9032,12 +9032,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 22,
+        "reach": 23,
         "saved": 0,
         "shares": 0,
-        "views": 35,
+        "views": 36,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 8591
+        "ig_reels_avg_watch_time": 8376
       },
       "score": 0.2,
       "checkpoints": {
@@ -9188,12 +9188,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 20,
+        "reach": 21,
         "saved": 0,
         "shares": 0,
-        "views": 29,
+        "views": 30,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6412
+        "ig_reels_avg_watch_time": 6264
       },
       "score": 2.2,
       "checkpoints": {
@@ -9344,7 +9344,7 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 18,
+        "reach": 19,
         "saved": 0,
         "shares": 0,
         "views": 25,
@@ -9726,16 +9726,96 @@
           "at": "2026-12-28T21:30:54.817799+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18085526936767468",
+      "channel": "instagram",
+      "topic": "リール：健診の結果票、どこから見ていますか？",
+      "first_line": "健診の結果票、どこから見ていますか？",
+      "scheduled_at": "2026-12-28T09:02:55+09:00",
+      "posted_at": "2026-12-28T09:02:55+09:00",
+      "kind": "reel",
+      "chars": 840,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 40,
+        "saved": 1,
+        "shares": 0,
+        "views": 63,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7973
+      },
+      "score": 5.4,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1228-x1230",
+      "channel": "threads",
+      "topic": "おせちの支度で丸まった背中",
+      "first_line": "おせちの支度で、背中が丸まったままの昼。",
+      "scheduled_at": "2026-12-28T12:30:00+09:00",
+      "posted_at": "2026-12-28T12:31:36.567034+09:00",
+      "kind": "extra",
+      "chars": 101,
+      "has_url": false,
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1228-x2000",
+      "channel": "threads",
+      "topic": "寝る前の眉間の力をぬく",
+      "first_line": "布団に入ったら、眉をぎゅっと上げて、すとんと下ろす。",
+      "scheduled_at": "2026-12-28T20:00:00+09:00",
+      "posted_at": "2026-12-28T20:01:39.530247+09:00",
+      "kind": "extra",
+      "chars": 113,
+      "has_url": false,
+      "metrics": {
+        "views": 21,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1228-2100",
+      "channel": "threads",
+      "topic": "年末の緊張がゆるむ重だるさと気の巡り",
+      "first_line": "休みに入った途端、体が重くなる。東洋医学では、急に疲れたからではなく、",
+      "scheduled_at": "2026-12-28T21:00:00+09:00",
+      "posted_at": "2026-12-28T21:02:10.926025+09:00",
+      "kind": "main",
+      "chars": 35,
+      "has_url": false,
+      "metrics": {
+        "views": 1127,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 14.3,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 42,
+      "ok": 39,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 229,
+      "ok": 223,
       "failed": 0,
       "reasons": []
     }
