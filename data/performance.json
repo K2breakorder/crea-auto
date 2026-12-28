@@ -8852,6 +8852,14 @@
           "reposts": 0,
           "elapsed_h": 72.5,
           "at": "2026-12-24T21:31:00.287517+09:00"
+        },
+        "7d": {
+          "views": 516,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "elapsed_h": 168.5,
+          "at": "2026-12-28T21:30:54.817799+09:00"
         }
       }
     },
@@ -9468,6 +9476,14 @@
           "reposts": 0,
           "elapsed_h": 24.5,
           "at": "2026-12-26T21:31:10.462387+09:00"
+        },
+        "72h": {
+          "views": 574,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "elapsed_h": 72.5,
+          "at": "2026-12-28T21:30:54.817799+09:00"
         }
       }
     },
@@ -9658,13 +9674,22 @@
       "chars": 28,
       "has_url": false,
       "metrics": {
-        "views": 1091,
+        "views": 1387,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 13.9,
-      "checkpoints": {}
+      "score": 16.9,
+      "checkpoints": {
+        "24h": {
+          "views": 1387,
+          "likes": 0,
+          "replies": 1,
+          "reposts": 0,
+          "elapsed_h": 24.5,
+          "at": "2026-12-28T21:30:54.817799+09:00"
+        }
+      }
     },
     {
       "id": "instagram-media-18102021314423538",
@@ -9679,25 +9704,38 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 12,
+        "reach": 27,
         "saved": 0,
         "shares": 0,
-        "views": 18,
+        "views": 34,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 12330
+        "ig_reels_avg_watch_time": 6743
       },
-      "score": 0.1,
-      "checkpoints": {}
+      "score": 0.3,
+      "checkpoints": {
+        "24h": {
+          "likes": 0,
+          "comments": 0,
+          "reach": 27,
+          "saved": 0,
+          "shares": 0,
+          "views": 34,
+          "total_interactions": 0,
+          "ig_reels_avg_watch_time": 6743,
+          "elapsed_h": 24.2,
+          "at": "2026-12-28T21:30:54.817799+09:00"
+        }
+      }
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 41,
+      "ok": 42,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 226,
+      "ok": 229,
       "failed": 0,
       "reasons": []
     }
