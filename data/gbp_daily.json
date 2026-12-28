@@ -337,6 +337,14 @@
       "impressions": 8
     },
     "2026-12-26": {
+      "maps": 5,
+      "search": 0,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 5
+    },
+    "2026-12-27": {
       "maps": 0,
       "search": 0,
       "calls": 0,
@@ -344,7 +352,7 @@
       "website": 0,
       "impressions": 0
     },
-    "2026-12-27": {
+    "2026-12-28": {
       "maps": 0,
       "search": 0,
       "calls": 0,
@@ -880,12 +888,12 @@
           "offset": 0
         },
         {
-          "maps": 0,
+          "maps": 5,
           "search": 0,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 0,
+          "impressions": 5,
           "date": "2026-12-26",
           "offset": 1
         },
@@ -900,13 +908,19 @@
           "offset": 2
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-28",
           "offset": 3
         }
       ],
       "before_avg": 17.3,
-      "after_avg": 2.7,
-      "complete": false
+      "after_avg": 3.2,
+      "complete": true
     },
     "gbp-meo-1227-1000": {
       "date": "2026-12-27",
@@ -934,12 +948,12 @@
           "offset": -2
         },
         {
-          "maps": 0,
+          "maps": 5,
           "search": 0,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 0,
+          "impressions": 5,
           "date": "2026-12-26",
           "offset": -1
         },
@@ -954,6 +968,12 @@
           "offset": 0
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-28",
           "offset": 1
         },
@@ -966,7 +986,7 @@
           "offset": 3
         }
       ],
-      "before_avg": 10.0,
+      "before_avg": 11.7,
       "after_avg": 0.0,
       "complete": false
     },
@@ -3339,8 +3359,8 @@
   },
   "status": {
     "ok": true,
-    "at": "2026-12-28T22:02:29.767101+09:00",
+    "at": "2026-12-29T07:44:43.390285+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-28T22:02:29.770150+09:00"
+  "updated_at": "2026-12-29T07:44:43.394559+09:00"
 }

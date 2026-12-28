@@ -143,7 +143,59 @@
           }
         }
       ]
+    },
+    {
+      "title": "追加投稿の末尾に答えやすい一言",
+      "channel": "threads",
+      "dim": "stage",
+      "value": "追加投稿",
+      "change": "追加投稿の最後の行に「肩と首、今夜はどちらが重いですか」のように、一言で答えられる二択の問いを1つ足す。本文の長さや事実の内容は変えない。",
+      "metric": {
+        "name": "replies",
+        "checkpoint": "72h"
+      },
+      "slot_move": null,
+      "baseline": {
+        "value": 0,
+        "n": 126
+      },
+      "evidence": {
+        "claude": "追加投稿は7dで160件ありreplies=0だが、stage=Aは7件でreplies=0.43、stage=Cは7件でreplies=0.43と、本投稿側にだけ返信がある。",
+        "numbers": "threads の stage=追加投稿: replies（72h）平均 0（126件）／threads全体 平均 0.09（150件）"
+      },
+      "id": "imp-20261229-5",
+      "created": "2026-12-29",
+      "started": "2026-12-29",
+      "status": "試し中",
+      "judge_on": "2027-01-12",
+      "history": []
+    },
+    {
+      "title": "追加投稿の1行目にねぎらいを試す",
+      "channel": "threads",
+      "dim": "first_line_style",
+      "value": "ねぎらい",
+      "change": "追加投稿の一部で、1行目を「今日もおつかれさまでした。」のようなねぎらいの一言にし、2行目から体の話に入る。まず少数で試す。",
+      "metric": {
+        "name": "likes",
+        "checkpoint": "7d"
+      },
+      "slot_move": null,
+      "baseline": {
+        "value": 0.67,
+        "n": 6
+      },
+      "evidence": {
+        "claude": "7dでねぎらいは6件でlikes=0.67、全体は184件でlikes=0.43、【見出し】は25件でlikes=0.36だった(件数が少ないので偶然の可能性あり)。",
+        "numbers": "threads の first_line_style=ねぎらい: likes（7d）平均 0.67（6件）／threads全体 平均 0.43（184件）"
+      },
+      "id": "imp-20261229-6",
+      "created": "2026-12-29",
+      "started": "2026-12-29",
+      "status": "試し中",
+      "judge_on": "2027-01-12",
+      "history": []
     }
   ],
-  "updated_at": "2026-12-28T01:15:05.041107+09:00"
+  "updated_at": "2026-12-29T07:45:02.837014+09:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:01:14.711863+09:00",
+  "updated_at": "2026-12-29T07:43:26.100276+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -2593,7 +2593,7 @@
       "topic": "脱衣所の寒さで体が力む気づき",
       "first_line": "お風呂は好きなのに、服を脱ぐ瞬間だけが憂うつ。",
       "metrics": {
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -7709,12 +7709,12 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 72,
+        "reach": 73,
         "saved": 0,
         "shares": 1,
-        "views": 96,
+        "views": 97,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 4998
+        "ig_reels_avg_watch_time": 4965
       },
       "score": 8.7,
       "checkpoints": {
@@ -8300,12 +8300,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 52,
+        "reach": 53,
         "saved": 0,
         "shares": 0,
-        "views": 72,
+        "views": 75,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5427
+        "ig_reels_avg_watch_time": 5402
       },
       "score": 2.5,
       "checkpoints": {
@@ -8876,12 +8876,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 39,
+        "reach": 40,
         "saved": 0,
         "shares": 0,
-        "views": 50,
+        "views": 51,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4058
+        "ig_reels_avg_watch_time": 3985
       },
       "score": 0.4,
       "checkpoints": {
@@ -9032,12 +9032,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 23,
+        "reach": 24,
         "saved": 0,
         "shares": 0,
-        "views": 36,
+        "views": 38,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 8376
+        "ig_reels_avg_watch_time": 8521
       },
       "score": 0.2,
       "checkpoints": {
@@ -9188,12 +9188,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 21,
+        "reach": 22,
         "saved": 0,
         "shares": 0,
-        "views": 30,
+        "views": 33,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 6264
+        "ig_reels_avg_watch_time": 6273
       },
       "score": 2.2,
       "checkpoints": {
@@ -9344,12 +9344,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 19,
+        "reach": 20,
         "saved": 0,
         "shares": 0,
-        "views": 25,
+        "views": 26,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4339
+        "ig_reels_avg_watch_time": 4194
       },
       "score": 0.2,
       "checkpoints": {
@@ -9500,12 +9500,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 18,
+        "reach": 19,
         "saved": 0,
         "shares": 0,
-        "views": 27,
+        "views": 28,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 8232
+        "ig_reels_avg_watch_time": 7709
       },
       "score": 1.2,
       "checkpoints": {
@@ -9674,7 +9674,7 @@
       "chars": 28,
       "has_url": false,
       "metrics": {
-        "views": 1387,
+        "views": 1393,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -9704,12 +9704,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 27,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
-        "views": 34,
+        "views": 35,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6743
+        "ig_reels_avg_watch_time": 6645
       },
       "score": 0.3,
       "checkpoints": {
@@ -9740,14 +9740,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 40,
+        "reach": 48,
         "saved": 1,
         "shares": 0,
-        "views": 63,
+        "views": 73,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7973
+        "ig_reels_avg_watch_time": 7776
       },
-      "score": 5.4,
+      "score": 5.5,
       "checkpoints": {}
     },
     {
@@ -9761,7 +9761,7 @@
       "chars": 101,
       "has_url": false,
       "metrics": {
-        "views": 12,
+        "views": 15,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -9780,7 +9780,7 @@
       "chars": 113,
       "has_url": false,
       "metrics": {
-        "views": 21,
+        "views": 22,
         "likes": 0,
         "replies": 0,
         "reposts": 0
@@ -9799,12 +9799,12 @@
       "chars": 35,
       "has_url": false,
       "metrics": {
-        "views": 1127,
+        "views": 3302,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 14.3,
+      "score": 36.0,
       "checkpoints": {}
     }
   ],
