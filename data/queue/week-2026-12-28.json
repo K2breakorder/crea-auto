@@ -96,9 +96,13 @@
       "channel": "gbp",
       "scheduled_at": "2026-12-29T10:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "posted",
       "image": "gbp-1229-1000-2026.jpg",
-      "improved": "2026-12-27朝 数字から改善"
+      "improved": "2026-12-27朝 数字から改善",
+      "posted_at": "2026-12-29T10:01:09.585394+09:00",
+      "result": {
+        "post_name": "accounts/118437616474757454249/locations/10811346000007817870/localPosts/935502603935162700"
+      }
     },
     {
       "id": "threads-1229-x1230",
