@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:43:26.100276+09:00",
+  "updated_at": "2026-12-29T22:01:09.573862+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -1273,7 +1273,7 @@
       "topic": "座ったままできる足元ケア",
       "first_line": "午後の仕事の前に、もう脚がだるい。",
       "metrics": {
-        "views": 6,
+        "views": 7,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -7529,12 +7529,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 56,
+        "reach": 57,
         "saved": 0,
         "shares": 0,
-        "views": 78,
+        "views": 79,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7202
+        "ig_reels_avg_watch_time": 7114
       },
       "score": 1.6,
       "checkpoints": {
@@ -7619,7 +7619,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 139,
+        "views": 140,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -8446,12 +8446,12 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11955,
+        "views": 11956,
         "likes": 3,
         "replies": 1,
         "reposts": 0
       },
-      "score": 125.5,
+      "score": 125.6,
       "checkpoints": {
         "24h": {
           "views": 11441,
@@ -8684,12 +8684,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 66,
+        "reach": 68,
         "saved": 0,
         "shares": 0,
-        "views": 83,
+        "views": 87,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6233
+        "ig_reels_avg_watch_time": 6129
       },
       "score": 0.7,
       "checkpoints": {
@@ -9380,12 +9380,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 20,
+        "reach": 21,
         "saved": 0,
         "shares": 0,
-        "views": 26,
+        "views": 27,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4194
+        "ig_reels_avg_watch_time": 3991
       },
       "score": 0.2,
       "checkpoints": {
@@ -9536,12 +9536,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 19,
+        "reach": 20,
         "saved": 0,
         "shares": 0,
-        "views": 28,
+        "views": 30,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7709
+        "ig_reels_avg_watch_time": 7498
       },
       "score": 1.2,
       "checkpoints": {
@@ -9746,12 +9746,12 @@
       "chars": 28,
       "has_url": false,
       "metrics": {
-        "views": 1393,
+        "views": 1395,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 16.9,
+      "score": 17.0,
       "checkpoints": {
         "24h": {
           "views": 1387,
@@ -9776,12 +9776,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 29,
+        "reach": 30,
         "saved": 0,
         "shares": 0,
-        "views": 35,
+        "views": 37,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 6645
+        "ig_reels_avg_watch_time": 6452
       },
       "score": 0.3,
       "checkpoints": {
@@ -9812,14 +9812,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 54,
-        "saved": 1,
+        "reach": 55,
+        "saved": 0,
         "shares": 0,
-        "views": 81,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7112
+        "views": 83,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 7258
       },
-      "score": 5.5,
+      "score": 0.6,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -9902,7 +9902,7 @@
       "chars": 35,
       "has_url": false,
       "metrics": {
-        "views": 4477,
+        "views": 4478,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -9918,16 +9918,96 @@
           "at": "2026-12-29T21:30:51.849801+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-18154161601565214",
+      "channel": "instagram",
+      "topic": "リール：雑巾、どっちの手でしぼっていますか？",
+      "first_line": "雑巾、どっちの手でしぼっていますか？",
+      "scheduled_at": "2026-12-29T07:47:37+09:00",
+      "posted_at": "2026-12-29T07:47:37+09:00",
+      "kind": "reel",
+      "chars": 348,
+      "has_url": false,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 8,
+        "saved": 0,
+        "shares": 0,
+        "views": 11,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 9943
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1229-x1230",
+      "channel": "threads",
+      "topic": "窓ふきで張った首の後ろ",
+      "first_line": "窓ふきで上を向いて、首の後ろが張る昼。",
+      "scheduled_at": "2026-12-29T12:30:00+09:00",
+      "posted_at": "2026-12-29T12:31:34.200532+09:00",
+      "kind": "extra",
+      "chars": 95,
+      "has_url": false,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.0,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1229-x2000",
+      "channel": "threads",
+      "topic": "寝る前に腕をのばして胸の前をひらく",
+      "first_line": "布団に入ったら、両腕を頭の上へのばす。",
+      "scheduled_at": "2026-12-29T20:00:00+09:00",
+      "posted_at": "2026-12-29T20:02:13.292497+09:00",
+      "kind": "extra",
+      "chars": 114,
+      "has_url": false,
+      "metrics": {
+        "views": 265,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 2.6,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1229-2100",
+      "channel": "threads",
+      "topic": "考えすぎと胃の重さ（脾）",
+      "first_line": "そんなに食べていないのに、胃が重い。東洋医学では、疲れているのは",
+      "scheduled_at": "2026-12-29T21:00:00+09:00",
+      "posted_at": "2026-12-29T21:02:17.792806+09:00",
+      "kind": "main",
+      "chars": 32,
+      "has_url": false,
+      "metrics": {
+        "views": 796,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 11.0,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 42,
+      "ok": 40,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 232,
+      "ok": 226,
       "failed": 0,
       "reasons": []
     }
