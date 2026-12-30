@@ -346,11 +346,11 @@
     },
     "2026-12-27": {
       "maps": 5,
-      "search": 0,
+      "search": 7,
       "calls": 0,
       "directions": 2,
-      "website": 0,
-      "impressions": 5
+      "website": 1,
+      "impressions": 12
     },
     "2026-12-28": {
       "maps": 0,
@@ -467,11 +467,11 @@
         },
         {
           "maps": 5,
-          "search": 0,
+          "search": 7,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 5,
+          "website": 1,
+          "impressions": 12,
           "date": "2026-12-27",
           "offset": -2
         },
@@ -508,8 +508,64 @@
           "offset": 3
         }
       ],
-      "before_avg": 6.3,
+      "before_avg": 8.7,
       "after_avg": 0.0,
+      "complete": false
+    },
+    "gbp-reel-1230": {
+      "date": "2026-12-30",
+      "kind": "gbp",
+      "topic": "帰省の長時間運転×腰と足の1分ケア（リール）",
+      "days": [
+        {
+          "maps": 5,
+          "search": 7,
+          "calls": 0,
+          "directions": 2,
+          "website": 1,
+          "impressions": 12,
+          "date": "2026-12-27",
+          "offset": -3
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-28",
+          "offset": -2
+        },
+        {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
+          "date": "2026-12-29",
+          "offset": -1
+        },
+        {
+          "date": "2026-12-30",
+          "offset": 0
+        },
+        {
+          "date": "2026-12-31",
+          "offset": 1
+        },
+        {
+          "date": "2027-01-01",
+          "offset": 2
+        },
+        {
+          "date": "2027-01-02",
+          "offset": 3
+        }
+      ],
+      "before_avg": 4.0,
+      "after_avg": null,
       "complete": false
     },
     "gbp-meo-1127-1000": {
@@ -969,11 +1025,11 @@
         },
         {
           "maps": 5,
-          "search": 0,
+          "search": 7,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 5,
+          "website": 1,
+          "impressions": 12,
           "date": "2026-12-27",
           "offset": 2
         },
@@ -989,7 +1045,7 @@
         }
       ],
       "before_avg": 17.3,
-      "after_avg": 6.8,
+      "after_avg": 8.5,
       "complete": true
     },
     "gbp-meo-1227-1000": {
@@ -1029,11 +1085,11 @@
         },
         {
           "maps": 5,
-          "search": 0,
+          "search": 7,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 5,
+          "website": 1,
+          "impressions": 12,
           "date": "2026-12-27",
           "offset": 0
         },
@@ -1063,7 +1119,7 @@
         }
       ],
       "before_avg": 14.7,
-      "after_avg": 1.7,
+      "after_avg": 4.0,
       "complete": false
     },
     "gbp-1110-1000": {
@@ -3449,11 +3505,11 @@
         },
         {
           "maps": 5,
-          "search": 0,
+          "search": 7,
           "calls": 0,
           "directions": 2,
-          "website": 0,
-          "impressions": 5,
+          "website": 1,
+          "impressions": 12,
           "date": "2026-12-27",
           "offset": -2
         },
@@ -3490,15 +3546,15 @@
           "offset": 3
         }
       ],
-      "before_avg": 6.3,
+      "before_avg": 8.7,
       "after_avg": 0.0,
       "complete": false
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-30T05:31:16.227606+09:00",
+    "at": "2026-12-30T22:03:04.743656+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-30T05:31:16.232264+09:00"
+  "updated_at": "2026-12-30T22:03:04.747353+09:00"
 }
