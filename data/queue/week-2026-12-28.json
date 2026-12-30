@@ -239,13 +239,14 @@
       "channel": "instagram",
       "scheduled_at": "2026-12-31T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "skip",
       "gbp_mirror": {
         "status": "skip",
         "reason": "転載の設定がオフ"
       },
       "image": "instagram-1231-900-2026.jpg",
-      "improved": "2026-12-28朝 数字から改善"
+      "improved": "2026-12-28朝 数字から改善",
+      "skip_reason": "院長の指示（12/31 7:24）：今日はお絵描きスタイルの動画をClaudeが作って4媒体に出すため、自動のリール作成・転載は使わない"
     },
     {
       "id": "threads-1231-x1230",
