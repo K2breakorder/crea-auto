@@ -32,3 +32,14 @@ def test_extra_prompts_do_not_ask_for_a_question(monkeypatch):
     f = s.fix_prompt("a", ["最後が問いかけで終わっている"], extra=True)
     assert s.EXTRA_RULES in f and "1行を足すだけ" not in f
     assert s.RULES in s.fix_prompt("a", ["x"]) and "1行を足すだけ" in s.fix_prompt("a", ["x"])
+
+
+def test_extra_posts_are_150_chars_or_less():
+    from crea import threads_extra as x
+    end = "\n\n三島の静かな夜に。"
+    assert s.check("あ" * 30 + "\n\n" + "い" * (150 - 32 - len(end)) + end, extra=True) == []
+    long = "あ" * 30 + "\n\n" + "い" * 150 + end
+    assert any("150字超" in i for i in s.check(long, extra=True))
+    assert not any("150字超" in i for i in s.check(long))
+    assert "80〜150字" in s.EXTRA_RULES and "500文字" not in s.EXTRA_RULES
+    assert all("80〜150字" in role for _, _, role in x.EXTRA)

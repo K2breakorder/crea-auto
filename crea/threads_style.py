@@ -24,7 +24,7 @@ RULES = """## Threads投稿の5点チェック（すべて満たす）
 # 24時間後の閲覧で、問いかけ終わりが2週続けて静かな締めを下回ったため（knowledge/improvements.md のルール2）
 EXTRA_RULES = "\n".join(
     "3. 本文の最後は問いかけにしない（「？」「〜ませんか」「〜ですか」で終えない）。地域名を入れた短い静かな一文で締める（例：「三島の冬の夜、のびるところまでで十分。」）"
-    if ln.startswith("3. ") else ln for ln in RULES.split("\n"))
+    if ln.startswith("3. ") else "4. 本文は80〜150字（150字を超えない）" if ln.startswith("4. ") else ln for ln in RULES.split("\n"))
 ASKING = re.compile(r"([？?]|(ません|です|ます|でしょう)か)[。」]*$")
 
 
@@ -55,6 +55,8 @@ def check(text: str, extra: bool = False) -> list[str]:
             out.append("最後が問いかけで終わっている")
     elif not re.search(r"[？?]」?$", lines[-1].strip()):
         out.append("最後が問いかけで終わっていない")
+    if extra and len(body) > 150:  # 150字以下は平均6.1閲覧、151字以上は2.7（improvements.md ルール2。院長の指示 2026-12-30）
+        out.append(f"{len(body)}文字（150字超）")
     if len(text) > 500:
         out.append(f"{len(text)}文字（500字超）")
     hit = [w for w in AI_WORDS if w in body]
@@ -65,7 +67,7 @@ def check(text: str, extra: bool = False) -> list[str]:
 
 def fix_prompt(text: str, issues: list[str], extra: bool = False) -> str:
     if extra:
-        rules, hint = EXTRA_RULES, "「最後が問いかけ」だけなら、最後の問いかけの行を短い静かな締めの一文に置きかえるだけにする。地域名は必ず1つ残す。"
+        rules, hint = EXTRA_RULES, "「最後が問いかけ」だけなら、最後の問いかけの行を短い静かな締めの一文に置きかえるだけにする。地域名は必ず1つ残す。「150字超」なら、場面の説明を削って80〜150字に縮める（ケアの手順は残す）。"
     else:
         rules, hint = RULES, "足りないのが「最後の問いかけ」だけなら、本文の最後に読者に問いかける1行を足すだけにする。"
     return f"""次のThreads投稿を、意味と口調を保ったまま5点チェックに合うよう最小限だけ直してください。
