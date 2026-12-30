@@ -281,13 +281,14 @@
       "channel": "instagram",
       "scheduled_at": "2027-01-01T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "skip",
       "gbp_mirror": {
         "status": "skip",
         "reason": "転載の設定がオフ"
       },
       "image": "instagram-0101-900-2026.jpg",
-      "improved": "2026-12-28朝 数字から改善"
+      "improved": "2026-12-28朝 数字から改善",
+      "skip_reason": "院長の指示（2026-12-30）：12/31は出して、そのあと3日（1/1〜1/3）止める"
     },
     {
       "id": "threads-0101-x1230",
@@ -336,13 +337,14 @@
       "channel": "instagram",
       "scheduled_at": "2027-01-02T09:00:00+09:00",
       "compliance": [],
-      "status": "pending",
+      "status": "skip",
       "gbp_mirror": {
         "status": "skip",
         "reason": "転載の設定がオフ"
       },
       "image": "instagram-0102-900-2026.jpg",
-      "improved": "2026-12-28朝 数字から改善"
+      "improved": "2026-12-28朝 数字から改善",
+      "skip_reason": "院長の指示（2026-12-30）：12/31は出して、そのあと3日（1/1〜1/3）止める"
     },
     {
       "id": "threads-0102-2100",
