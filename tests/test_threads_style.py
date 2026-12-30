@@ -11,3 +11,24 @@ def test_long_block_and_length():
     t = "1行目\n" + "\n".join(["行"] * 7) + "\n\nどうですか？"
     assert "空行なしで6行以上続いている" in s.check(t)
     assert any("500字超" in i for i in s.check("あ" * 501 + "？"))
+
+
+def test_extra_posts_must_not_end_with_question():
+    ok = "布団に入ったら、足首をゆっくり回す。\n\n三島の静かな夜に。"
+    assert s.check(ok, extra=True) == []
+    for end in ("三島の夜、試してみませんか？", "三島の夜、足は冷えていませんか。"):
+        assert s.check("足首を回す。\n\n" + end, extra=True) == ["最後が問いかけで終わっている"]
+    # 追加投稿以外は今までどおり
+    assert "最後が問いかけで終わっていない" in s.check(ok)
+
+
+def test_extra_prompts_do_not_ask_for_a_question(monkeypatch):
+    import datetime as dt
+    from crea import threads_extra as x
+    from crea.common import config
+    assert "問いかけにしない" in s.EXTRA_RULES and "（「？」で終える）" not in s.EXTRA_RULES
+    p = x._prompt(config(), {"text": "a", "reply": "b"}, dt.date(2027, 1, 2), "")
+    assert s.EXTRA_RULES in p and s.RULES not in p
+    f = s.fix_prompt("a", ["最後が問いかけで終わっている"], extra=True)
+    assert s.EXTRA_RULES in f and "1行を足すだけ" not in f
+    assert s.RULES in s.fix_prompt("a", ["x"]) and "1行を足すだけ" in s.fix_prompt("a", ["x"])

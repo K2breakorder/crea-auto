@@ -45,7 +45,7 @@ def _prompt(cfg, main, day, nxt):
 
 {rules_block()}
 
-{threads_style.RULES}
+{threads_style.EXTRA_RULES}
 
 ## 投稿枠
 {roles}
@@ -104,10 +104,10 @@ def fill(cfg=None, days_ahead=2):
                 except Exception:
                     pass
             if not ng:
-                st = threads_style.check(item["text"])
+                st = threads_style.check(item["text"], extra=True)
                 if st:  # 5点チェックに合わなければAIで直す（法規NGになるなら元のまま）
                     try:
-                        fixed = call_claude(threads_style.fix_prompt(item["text"], st),
+                        fixed = call_claude(threads_style.fix_prompt(item["text"], st, extra=True),
                                             cfg["ai"]["review_model"], max_tokens=2000).strip()
                         if fixed and not compliance.check(fixed, "threads"):
                             item["text"] = fixed
