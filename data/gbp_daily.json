@@ -361,6 +361,14 @@
       "impressions": 11
     },
     "2026-12-29": {
+      "maps": 11,
+      "search": 0,
+      "calls": 0,
+      "directions": 0,
+      "website": 0,
+      "impressions": 11
+    },
+    "2026-12-30": {
       "maps": 0,
       "search": 0,
       "calls": 0,
@@ -368,7 +376,7 @@
       "website": 0,
       "impressions": 0
     },
-    "2026-12-30": {
+    "2026-12-31": {
       "maps": 0,
       "search": 0,
       "calls": 0,
@@ -494,12 +502,12 @@
           "offset": -1
         },
         {
-          "maps": 0,
+          "maps": 11,
           "search": 0,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 0,
+          "impressions": 11,
           "date": "2026-12-29",
           "offset": 0
         },
@@ -514,6 +522,12 @@
           "offset": 1
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-31",
           "offset": 2
         },
@@ -523,7 +537,7 @@
         }
       ],
       "before_avg": 12.3,
-      "after_avg": 0.0,
+      "after_avg": 3.7,
       "complete": false
     },
     "gbp-reel-1230": {
@@ -552,12 +566,12 @@
           "offset": -2
         },
         {
-          "maps": 0,
+          "maps": 11,
           "search": 0,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 0,
+          "impressions": 11,
           "date": "2026-12-29",
           "offset": -1
         },
@@ -572,6 +586,12 @@
           "offset": 0
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-31",
           "offset": 1
         },
@@ -584,7 +604,7 @@
           "offset": 3
         }
       ],
-      "before_avg": 7.7,
+      "before_avg": 11.3,
       "after_avg": 0.0,
       "complete": false
     },
@@ -604,12 +624,12 @@
           "offset": -3
         },
         {
-          "maps": 0,
+          "maps": 11,
           "search": 0,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 0,
+          "impressions": 11,
           "date": "2026-12-29",
           "offset": -2
         },
@@ -624,6 +644,12 @@
           "offset": -1
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-31",
           "offset": 0
         },
@@ -640,8 +666,8 @@
           "offset": 3
         }
       ],
-      "before_avg": 3.7,
-      "after_avg": null,
+      "before_avg": 7.3,
+      "after_avg": 0.0,
       "complete": false
     },
     "gbp-reel-1231-v2": {
@@ -660,12 +686,12 @@
           "offset": -3
         },
         {
-          "maps": 0,
+          "maps": 11,
           "search": 0,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 0,
+          "impressions": 11,
           "date": "2026-12-29",
           "offset": -2
         },
@@ -680,6 +706,12 @@
           "offset": -1
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-31",
           "offset": 0
         },
@@ -696,8 +728,8 @@
           "offset": 3
         }
       ],
-      "before_avg": 3.7,
-      "after_avg": null,
+      "before_avg": 7.3,
+      "after_avg": 0.0,
       "complete": false
     },
     "gbp-meo-1127-1000": {
@@ -1236,12 +1268,12 @@
           "offset": 1
         },
         {
-          "maps": 0,
+          "maps": 11,
           "search": 0,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 0,
+          "impressions": 11,
           "date": "2026-12-29",
           "offset": 2
         },
@@ -1257,7 +1289,7 @@
         }
       ],
       "before_avg": 14.7,
-      "after_avg": 5.8,
+      "after_avg": 8.5,
       "complete": true
     },
     "gbp-1110-1000": {
@@ -3662,12 +3694,12 @@
           "offset": -1
         },
         {
-          "maps": 0,
+          "maps": 11,
           "search": 0,
           "calls": 0,
           "directions": 0,
           "website": 0,
-          "impressions": 0,
+          "impressions": 11,
           "date": "2026-12-29",
           "offset": 0
         },
@@ -3682,6 +3714,12 @@
           "offset": 1
         },
         {
+          "maps": 0,
+          "search": 0,
+          "calls": 0,
+          "directions": 0,
+          "website": 0,
+          "impressions": 0,
           "date": "2026-12-31",
           "offset": 2
         },
@@ -3691,14 +3729,14 @@
         }
       ],
       "before_avg": 12.3,
-      "after_avg": 0.0,
+      "after_avg": 3.7,
       "complete": false
     }
   },
   "status": {
     "ok": true,
-    "at": "2026-12-31T22:03:09.206901+09:00",
+    "at": "2027-01-01T05:17:20.663295+09:00",
     "reason": null
   },
-  "updated_at": "2026-12-31T22:03:09.210123+09:00"
+  "updated_at": "2027-01-01T05:17:20.667843+09:00"
 }
