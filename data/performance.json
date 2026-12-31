@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:55:19.269193+09:00",
+  "updated_at": "2026-12-31T22:01:23.235625+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -6566,7 +6566,7 @@
       "chars": 165,
       "has_url": false,
       "metrics": {
-        "views": 8,
+        "views": 9,
         "likes": 1,
         "replies": 0,
         "reposts": 0
@@ -7619,7 +7619,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 141,
+        "views": 143,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -8446,7 +8446,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11962,
+        "views": 11963,
         "likes": 38,
         "replies": 1,
         "reposts": 0
@@ -9260,7 +9260,7 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 22,
+        "reach": 23,
         "saved": 0,
         "shares": 0,
         "views": 33,
@@ -9452,12 +9452,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 22,
+        "reach": 24,
         "saved": 0,
         "shares": 0,
-        "views": 28,
+        "views": 33,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3875
+        "ig_reels_avg_watch_time": 3941
       },
       "score": 0.2,
       "checkpoints": {
@@ -9608,12 +9608,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 20,
+        "reach": 22,
         "saved": 0,
         "shares": 0,
-        "views": 30,
+        "views": 31,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7498
+        "ig_reels_avg_watch_time": 7288
       },
       "score": 1.2,
       "checkpoints": {
@@ -10110,12 +10110,12 @@
       "chars": 95,
       "has_url": false,
       "metrics": {
-        "views": 7,
-        "likes": 0,
+        "views": 8,
+        "likes": 1,
         "replies": 0,
         "reposts": 0
       },
-      "score": 0.1,
+      "score": 1.1,
       "checkpoints": {
         "24h": {
           "views": 5,
@@ -10166,12 +10166,12 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 3110,
+        "views": 3116,
         "likes": 7,
         "replies": 1,
         "reposts": 0
       },
-      "score": 41.1,
+      "score": 41.2,
       "checkpoints": {
         "24h": {
           "views": 3097,
@@ -10196,7 +10196,7 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 16,
+        "reach": 18,
         "saved": 0,
         "shares": 0,
         "views": 32,
@@ -10302,16 +10302,96 @@
           "at": "2026-12-31T21:30:57.251060+09:00"
         }
       }
+    },
+    {
+      "id": "instagram-media-17920261065281474",
+      "channel": "instagram",
+      "topic": "リール：休みに入っても肩が重いのは、休み方が下手だからではありません。",
+      "first_line": "休みに入っても肩が重いのは、休み方が下手だからではありません。",
+      "scheduled_at": "2026-12-31T11:02:19+09:00",
+      "posted_at": "2026-12-31T11:02:19+09:00",
+      "kind": "reel",
+      "chars": 620,
+      "has_url": true,
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 36,
+        "saved": 0,
+        "shares": 0,
+        "views": 50,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5822
+      },
+      "score": 1.4,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1231-x1230",
+      "channel": "threads",
+      "topic": "大晦日のこたつで座りっぱなしのおしり",
+      "first_line": "大晦日のこたつ、座りっぱなしでおしりが重い昼。",
+      "scheduled_at": "2026-12-31T12:30:00+09:00",
+      "posted_at": "2026-12-31T12:31:32.120091+09:00",
+      "kind": "extra",
+      "chars": 110,
+      "has_url": false,
+      "metrics": {
+        "views": 28,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.3,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1231-x2000",
+      "channel": "threads",
+      "topic": "寝る前に片ひざを胸へ引き寄せる",
+      "first_line": "布団に入ったら、片ひざをゆっくり胸へ引き寄せる。",
+      "scheduled_at": "2026-12-31T20:00:00+09:00",
+      "posted_at": "2026-12-31T20:02:00.878329+09:00",
+      "kind": "extra",
+      "chars": 116,
+      "has_url": false,
+      "metrics": {
+        "views": 84,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.8,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-1231-2100",
+      "channel": "threads",
+      "topic": "大晦日の夜と心の働き",
+      "first_line": "大晦日の夜、頭が冴えて落ち着かない。東洋医学では、気持ちの居場所は、",
+      "scheduled_at": "2026-12-31T21:00:00+09:00",
+      "posted_at": "2026-12-31T21:02:18.216153+09:00",
+      "kind": "main",
+      "chars": 34,
+      "has_url": false,
+      "metrics": {
+        "views": 490,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 7.9,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 44,
+      "ok": 42,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 238,
+      "ok": 232,
       "failed": 0,
       "reasons": []
     }
