@@ -30,6 +30,28 @@
       "status": "pending"
     },
     {
+      "id": "threads-0104-x1230",
+      "channel": "threads",
+      "extra_of": "threads-0104-2100",
+      "topic": "座ったまま首の後ろをのばす",
+      "title": "",
+      "text": "座ったまま、あごを軽く引いて首の後ろをのばす。\nデスクでひと息つく、昼休みに。\n\n1. あごを引いたまま3秒\n2. ゆっくり息を吐く\n3. 顔を元の位置にもどす\n\n三島の昼、ひと呼吸ぶんの休みで十分。",
+      "scheduled_at": "2027-01-04T12:30:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
+      "id": "threads-0104-x2000",
+      "channel": "threads",
+      "extra_of": "threads-0104-2100",
+      "topic": "寝る前の腕のばし",
+      "title": "",
+      "text": "布団に入ったら、両腕を頭の上にのばす。\n夜中に目が覚めやすい夜に。\n\n1. 息を吸いながら、指先を遠くへ\n2. 吐きながら、腕をぽとんと落とす\n3. これを3回くり返す\n\n三島の冬の夜、腕の重さを布団にあずけて。",
+      "scheduled_at": "2027-01-04T20:00:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
       "id": "threads-0104-2100",
       "topic": "休み明けの腰の重さと腎（更年期）",
       "title": "",
@@ -41,7 +63,8 @@
       "channel": "threads",
       "scheduled_at": "2027-01-04T21:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "extras": 2
     },
     {
       "id": "gbp-0105-1000",
