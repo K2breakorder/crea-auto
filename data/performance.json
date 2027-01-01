@@ -10340,15 +10340,28 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 39,
+        "reach": 52,
         "saved": 0,
         "shares": 0,
-        "views": 53,
+        "views": 68,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6117
+        "ig_reels_avg_watch_time": 5009
       },
-      "score": 1.4,
-      "checkpoints": {}
+      "score": 1.5,
+      "checkpoints": {
+        "24h": {
+          "likes": 1,
+          "comments": 0,
+          "reach": 52,
+          "saved": 0,
+          "shares": 0,
+          "views": 68,
+          "total_interactions": 1,
+          "ig_reels_avg_watch_time": 5009,
+          "elapsed_h": 24.5,
+          "at": "2027-01-01T11:30:54.536335+09:00"
+        }
+      }
     },
     {
       "id": "threads-1231-x1230",
@@ -10410,7 +10423,7 @@
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 44,
+      "ok": 45,
       "failed": 0,
       "reasons": []
     },
