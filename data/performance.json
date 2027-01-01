@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:15:11.284836+09:00",
+  "updated_at": "2027-01-01T22:00:58.737615+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -7439,7 +7439,7 @@
       "chars": 35,
       "has_url": false,
       "metrics": {
-        "views": 73,
+        "views": 74,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7529,12 +7529,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 57,
+        "reach": 58,
         "saved": 0,
         "shares": 0,
-        "views": 79,
+        "views": 80,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7114
+        "ig_reels_avg_watch_time": 7025
       },
       "score": 1.6,
       "checkpoints": {
@@ -8446,12 +8446,12 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11964,
+        "views": 11966,
         "likes": 38,
         "replies": 1,
         "reposts": 0
       },
-      "score": 160.6,
+      "score": 160.7,
       "checkpoints": {
         "24h": {
           "views": 11441,
@@ -8876,12 +8876,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 40,
+        "reach": 41,
         "saved": 0,
         "shares": 0,
-        "views": 51,
+        "views": 52,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3985
+        "ig_reels_avg_watch_time": 4749
       },
       "score": 0.4,
       "checkpoints": {
@@ -9068,14 +9068,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 25,
+        "reach": 26,
         "saved": 0,
         "shares": 0,
-        "views": 39,
+        "views": 41,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 10891
+        "ig_reels_avg_watch_time": 10335
       },
-      "score": 0.2,
+      "score": 0.3,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -9870,7 +9870,7 @@
       "chars": 28,
       "has_url": false,
       "metrics": {
-        "views": 1397,
+        "views": 1398,
         "likes": 4,
         "replies": 1,
         "reposts": 0
@@ -10302,12 +10302,12 @@
       "chars": 108,
       "has_url": false,
       "metrics": {
-        "views": 15,
+        "views": 16,
         "likes": 1,
         "replies": 0,
         "reposts": 0
       },
-      "score": 1.1,
+      "score": 1.2,
       "checkpoints": {
         "24h": {
           "views": 15,
@@ -10358,12 +10358,12 @@
       "chars": 37,
       "has_url": false,
       "metrics": {
-        "views": 3221,
+        "views": 3231,
         "likes": 4,
         "replies": 1,
         "reposts": 0
       },
-      "score": 39.2,
+      "score": 39.3,
       "checkpoints": {
         "24h": {
           "views": 3216,
@@ -10388,12 +10388,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 52,
+        "reach": 53,
         "saved": 0,
         "shares": 0,
-        "views": 68,
+        "views": 69,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 5009
+        "ig_reels_avg_watch_time": 4936
       },
       "score": 1.5,
       "checkpoints": {
@@ -10494,16 +10494,96 @@
           "at": "2027-01-01T21:30:49.822545+09:00"
         }
       }
+    },
+    {
+      "id": "threads-0101-x1230",
+      "channel": "threads",
+      "topic": "初詣のあとの太もものばし",
+      "first_line": "初詣の石段のあと、太ももが張る元日の昼。",
+      "scheduled_at": "2027-01-01T12:30:00+09:00",
+      "posted_at": "2027-01-01T12:31:25.271014+09:00",
+      "kind": "extra",
+      "chars": 94,
+      "has_url": false,
+      "metrics": {
+        "views": 121,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-media-18092874215324923",
+      "channel": "instagram",
+      "topic": "リール：あけましておめでとうございます。",
+      "first_line": "あけましておめでとうございます。",
+      "scheduled_at": "2027-01-01T17:36:12+09:00",
+      "posted_at": "2027-01-01T17:36:12+09:00",
+      "kind": "reel",
+      "chars": 526,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 14,
+        "saved": 0,
+        "shares": 0,
+        "views": 27,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5876
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-0101-x2000",
+      "channel": "threads",
+      "topic": "ごちそうが続いた夜のおなかの呼吸",
+      "first_line": "布団に入ったら、おへその下に両手を重ねる。",
+      "scheduled_at": "2027-01-01T20:00:00+09:00",
+      "posted_at": "2027-01-01T20:01:36.334742+09:00",
+      "kind": "extra",
+      "chars": 111,
+      "has_url": false,
+      "metrics": {
+        "views": 120,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 1.2,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-0101-2100",
+      "channel": "threads",
+      "topic": "元日の夜の足の冷えと上熱下寒",
+      "first_line": "元日の夜、足だけがいつまでも冷たい。東洋医学では、熱が足りないのではなく、",
+      "scheduled_at": "2027-01-01T21:00:00+09:00",
+      "posted_at": "2027-01-01T21:02:15.428874+09:00",
+      "kind": "main",
+      "chars": 37,
+      "has_url": false,
+      "metrics": {
+        "views": 1369,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 16.7,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 45,
+      "ok": 41,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 241,
+      "ok": 235,
       "failed": 0,
       "reasons": []
     }
