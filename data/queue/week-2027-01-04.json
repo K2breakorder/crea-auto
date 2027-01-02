@@ -85,6 +85,28 @@
       "image": "gbp-0105-1000-2027.jpg"
     },
     {
+      "id": "threads-0105-x1230",
+      "channel": "threads",
+      "extra_of": "threads-0105-2100",
+      "topic": "昼休みに座ったまま胸をひらく",
+      "title": "",
+      "text": "座ったまま、胸をそっと開く。\n冷えた席で、固まりがちな昼休みに。\n\n1. 両手を背中で軽く組む\n2. 息を吸いながら、胸を前へ\n3. 吐きながら、力をぬく\n\n三島の冬のお昼、三回ほどで十分。",
+      "scheduled_at": "2027-01-05T12:30:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
+      "id": "threads-0105-x2000",
+      "channel": "threads",
+      "extra_of": "threads-0105-2100",
+      "topic": "寝つけない夜の足首まわし",
+      "title": "",
+      "text": "布団に入ったら、足首をゆっくり回す。\n頭が冴えて、寝つけない冬の夜に。\n\n1. あおむけで、右足首を外へ5回\n2. 内へ5回。左も同じように\n3. 最後に、ふっと息を吐く\n\n三島の冷える夜、回せるぶんだけで十分。",
+      "scheduled_at": "2027-01-05T20:00:00+09:00",
+      "status": "pending",
+      "compliance": []
+    },
+    {
       "id": "threads-0105-2100",
       "topic": "小寒と肺・首元",
       "title": "",
@@ -96,7 +118,8 @@
       "channel": "threads",
       "scheduled_at": "2027-01-05T21:00:00+09:00",
       "compliance": [],
-      "status": "pending"
+      "status": "pending",
+      "extras": 2
     },
     {
       "id": "threads-0106-2100",
