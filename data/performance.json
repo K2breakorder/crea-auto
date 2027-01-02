@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:31:56.749952+09:00",
+  "updated_at": "2027-01-02T22:00:56.574418+09:00",
   "posts": [
     {
       "id": "instagram-1109-1210",
@@ -4233,12 +4233,12 @@
       "chars": 151,
       "has_url": false,
       "metrics": {
-        "views": 4,
+        "views": 5,
         "likes": 1,
         "replies": 0,
         "reposts": 0
       },
-      "score": 1.0,
+      "score": 1.1,
       "checkpoints": {
         "24h": {
           "views": 4,
@@ -7349,12 +7349,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 73,
+        "reach": 74,
         "saved": 0,
         "shares": 0,
-        "views": 89,
+        "views": 90,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 4717
+        "ig_reels_avg_watch_time": 4692
       },
       "score": 2.7,
       "checkpoints": {
@@ -7529,12 +7529,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 58,
+        "reach": 59,
         "saved": 0,
         "shares": 0,
-        "views": 80,
+        "views": 81,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 7025
+        "ig_reels_avg_watch_time": 6960
       },
       "score": 1.6,
       "checkpoints": {
@@ -7619,7 +7619,7 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 143,
+        "views": 144,
         "likes": 0,
         "replies": 1,
         "reposts": 0
@@ -7709,14 +7709,14 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 74,
+        "reach": 75,
         "saved": 1,
         "shares": 1,
-        "views": 102,
+        "views": 103,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 5246
+        "ig_reels_avg_watch_time": 5298
       },
-      "score": 13.7,
+      "score": 13.8,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -7901,14 +7901,14 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 34,
+        "reach": 35,
         "saved": 0,
         "shares": 0,
-        "views": 46,
+        "views": 47,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5119
+        "ig_reels_avg_watch_time": 5078
       },
-      "score": 0.3,
+      "score": 0.4,
       "checkpoints": {
         "24h": {
           "likes": 0,
@@ -8108,12 +8108,12 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 41,
+        "reach": 42,
         "saved": 0,
         "shares": 0,
-        "views": 50,
+        "views": 51,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 6251
+        "ig_reels_avg_watch_time": 6753
       },
       "score": 3.4,
       "checkpoints": {
@@ -8300,7 +8300,7 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 53,
+        "reach": 54,
         "saved": 0,
         "shares": 0,
         "views": 75,
@@ -8446,7 +8446,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 11966,
+        "views": 11968,
         "likes": 38,
         "replies": 1,
         "reposts": 0
@@ -9260,7 +9260,7 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 24,
+        "reach": 25,
         "saved": 0,
         "shares": 0,
         "views": 35,
@@ -9452,12 +9452,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 24,
+        "reach": 25,
         "saved": 0,
         "shares": 0,
-        "views": 33,
+        "views": 35,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 3941
+        "ig_reels_avg_watch_time": 3962
       },
       "score": 0.2,
       "checkpoints": {
@@ -9906,7 +9906,7 @@
       "chars": 28,
       "has_url": false,
       "metrics": {
-        "views": 1398,
+        "views": 1399,
         "likes": 4,
         "replies": 1,
         "reposts": 0
@@ -10266,7 +10266,7 @@
       "chars": 32,
       "has_url": false,
       "metrics": {
-        "views": 3116,
+        "views": 3118,
         "likes": 7,
         "replies": 1,
         "reposts": 0
@@ -10304,12 +10304,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 19,
+        "reach": 20,
         "saved": 0,
         "shares": 0,
-        "views": 33,
+        "views": 34,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 4052
+        "ig_reels_avg_watch_time": 3898
       },
       "score": 0.2,
       "checkpoints": {
@@ -10460,14 +10460,14 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 53,
+        "reach": 56,
         "saved": 0,
         "shares": 0,
-        "views": 71,
+        "views": 76,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4880
+        "ig_reels_avg_watch_time": 4930
       },
-      "score": 1.5,
+      "score": 1.6,
       "checkpoints": {
         "24h": {
           "likes": 1,
@@ -10550,12 +10550,12 @@
       "chars": 34,
       "has_url": false,
       "metrics": {
-        "views": 1014,
+        "views": 1016,
         "likes": 1,
         "replies": 1,
         "reposts": 0
       },
-      "score": 14.1,
+      "score": 14.2,
       "checkpoints": {
         "24h": {
           "views": 1011,
@@ -10608,12 +10608,12 @@
       "metrics": {
         "likes": 2,
         "comments": 0,
-        "reach": 38,
+        "reach": 39,
         "saved": 0,
         "shares": 0,
-        "views": 62,
+        "views": 63,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5338
+        "ig_reels_avg_watch_time": 5260
       },
       "score": 2.4,
       "checkpoints": {
@@ -10670,12 +10670,12 @@
       "chars": 37,
       "has_url": false,
       "metrics": {
-        "views": 18031,
+        "views": 18154,
         "likes": 11,
         "replies": 1,
         "reposts": 0
       },
-      "score": 194.3,
+      "score": 195.5,
       "checkpoints": {
         "24h": {
           "views": 18031,
@@ -10686,16 +10686,96 @@
           "at": "2027-01-02T21:30:52.090812+09:00"
         }
       }
+    },
+    {
+      "id": "threads-0102-x1230",
+      "channel": "threads",
+      "topic": "座ったまま両手をうしろで組んで胸をひらく",
+      "first_line": "ソファに座ったまま、両手をうしろで組む。",
+      "scheduled_at": "2027-01-02T12:30:00+09:00",
+      "posted_at": "2027-01-02T12:31:29.297414+09:00",
+      "kind": "extra",
+      "chars": 113,
+      "has_url": false,
+      "metrics": {
+        "views": 153,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 2.5,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-0102-x2000",
+      "channel": "threads",
+      "topic": "寝る前に両足をワイパーのようにゆらす",
+      "first_line": "布団に入ったら、両足をワイパーのようにゆらす。",
+      "scheduled_at": "2027-01-02T20:00:00+09:00",
+      "posted_at": "2027-01-02T20:01:53.111493+09:00",
+      "kind": "extra",
+      "chars": 122,
+      "has_url": false,
+      "metrics": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "score": 0.1,
+      "checkpoints": {}
+    },
+    {
+      "id": "instagram-media-18084140747426424",
+      "channel": "instagram",
+      "topic": "リール：健診が正常でも、安心しきるのは早い？",
+      "first_line": "健診が正常でも、安心しきるのは早い？",
+      "scheduled_at": "2027-01-02T20:38:47+09:00",
+      "posted_at": "2027-01-02T20:38:47+09:00",
+      "kind": "reel",
+      "chars": 418,
+      "has_url": true,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 29,
+        "saved": 0,
+        "shares": 0,
+        "views": 38,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 2733
+      },
+      "score": 0.3,
+      "checkpoints": {}
+    },
+    {
+      "id": "threads-0102-2100",
+      "channel": "threads",
+      "topic": "お正月の気づかい疲れと肝",
+      "first_line": "お正月、人に会って笑ったあと、どっと疲れる。東洋医学では、休みたがっているのは",
+      "scheduled_at": "2027-01-02T21:00:00+09:00",
+      "posted_at": "2027-01-02T21:02:07.816871+09:00",
+      "kind": "main",
+      "chars": 39,
+      "has_url": false,
+      "metrics": {
+        "views": 626,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 9.3,
+      "checkpoints": {}
     }
   ],
   "fetch_status": {
     "instagram": {
-      "ok": 44,
+      "ok": 41,
       "failed": 0,
       "reasons": []
     },
     "threads": {
-      "ok": 244,
+      "ok": 238,
       "failed": 0,
       "reasons": []
     }
